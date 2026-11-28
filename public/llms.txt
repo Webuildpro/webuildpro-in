@@ -13,6 +13,8 @@ An engineering project centre is a professional lab that builds working academic
 - [Final Year Projects](https://webuildpro.in/final-year-projects-bangalore): IEEE and non-IEEE final year projects for CSE, ECE, EEE, Mechanical and Civil/Mining — hardware, embedded, software and hybrid.
 - [Mini Projects](https://webuildpro.in/mini-projects): Ready-to-submit mini projects for 1st–6th semester students. Starting ₹3,500. Built and tested, not just code files.
 - [Engineering Internships](https://webuildpro.in/internships): Hands-on lab internships with a verifiable completion certificate earned on a real build — not attendance.
+- [MATLAB & Simulink Projects](https://webuildpro.in/matlab-projects-bangalore): IEEE-based MATLAB, Simulink, Proteus, LTspice, NS-3 and Vivado simulation projects for ECE, EEE, CSE, MCA and MTech — code, result graphs, report, PPT and viva support. Mini simulation projects from ₹3,500.
+- [Research Paper Writing](https://webuildpro.in/research-paper-writing-bangalore): IEEE, Springer and Elsevier-format research paper writing from the student's own project work — literature survey, figures, references, similarity check and genuine journal/conference selection. No guaranteed-acceptance claims.
 - [Industrial Prototyping](https://webuildpro.in/industrial): Custom drones, IoT systems, PLC automation, robotics, AI vision, and warehouse management systems for companies. NDA signed, IP transfers to client.
 - [Online / Remote Projects](https://webuildpro.in/final-year-projects-bangalore): Pan-India delivery — hardware couriered, video walkthroughs, screen-share mentoring, milestone demo calls.
 

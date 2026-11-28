@@ -117,7 +117,7 @@ function renderContent(content: string) {
           {items.map((item, j) => (
             <li key={j} className="flex items-start gap-2 text-sm text-muted-foreground">
               <Icon name="ChevronRightIcon" size={12} className="text-accent flex-shrink-0 mt-1" />
-              <span dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong class="text-foreground">$1</strong>') }} />
+              <span dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong class="text-foreground">$1</strong>').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="text-accent hover:text-accent/80 underline transition-colors">$1</a>') }} />
             </li>
           ))}
         </ul>

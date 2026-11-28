@@ -16,6 +16,8 @@ const popularLinks = [
   { label: 'Best Project Centre in Bangalore', href: '/project-centre-bangalore' },
   { label: 'Final Year Projects in Bangalore', href: '/final-year-projects-bangalore' },
   { label: 'Engineering Internship in Bangalore', href: '/internship-bangalore' },
+  { label: 'MATLAB Projects in Bangalore', href: '/matlab-projects-bangalore' },
+  { label: 'Research Paper Writing', href: '/research-paper-writing-bangalore' },
 ];
 
 const areaLinks = [
@@ -49,6 +51,7 @@ const guideLinks = [
   { label: 'BCA Projects', href: '/blog/bca-final-year-projects' },
   { label: 'MCA Projects', href: '/blog/mca-final-year-projects' },
   { label: 'IEEE Projects in Bangalore', href: '/blog/ieee-projects-in-bangalore' },
+  { label: 'MATLAB Simulation Projects', href: '/blog/matlab-projects-for-engineering-students' },
   { label: 'Final Year Project Cost', href: '/blog/final-year-project-cost-bangalore-2026' },
   { label: 'Drone Development in India', href: '/blog/drone-development-india-2026' },
   { label: 'Hardware Prototyping for Startups', href: '/blog/startups-bangalore-hardware-prototype' },

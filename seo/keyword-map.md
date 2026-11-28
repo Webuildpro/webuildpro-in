@@ -52,3 +52,18 @@ The sitewide footer "Popular Guides" strip links every high-volume owner page ab
 - "arduino projects" (10K–100K) — hobbyist intent; covered indirectly by the engineering-students page.
 - Civil construction / contractor terms — different business.
 - Internship tracks WEBUILDPRO doesn't run (VLSI, data science, HR, MBA, etc.).
+| matlab projects / matlab simulation projects / simulink projects (hub) | 1K–10K (est.) | /blog/matlab-projects-for-engineering-students · service: /matlab-projects-bangalore |
+| matlab projects for eee / simulink power electronics projects | 100–1K (est.) | /blog/matlab-projects-for-eee |
+| matlab projects for ece / communication / 5g matlab projects | 100–1K (est.) | /blog/matlab-projects-for-ece |
+| image processing projects using matlab | 1K–10K (est.) | /blog/matlab-image-processing-projects |
+| ev / electric vehicle matlab simulink projects | 100–1K (est.) | /blog/matlab-simulink-electric-vehicle-projects |
+| renewable energy / solar mppt matlab projects | 100–1K (est.) | /blog/renewable-energy-matlab-simulink-projects |
+| control system projects using matlab | 100–1K (est.) | /blog/control-system-projects-using-matlab |
+| matlab projects for mtech / me | 100–1K (est.) | /blog/matlab-projects-for-mtech |
+| matlab projects for mca / cse | 10–100 (est.) | /blog/matlab-projects-for-mca-cse |
+| matlab mini projects | 100–1K (est.) | /blog/matlab-mini-projects |
+| proteus / ltspice / multisim / ns3 simulation projects | 100–1K (est.) | /blog/electronics-circuit-simulation-projects |
+| research paper writing services bangalore / ieee paper writing | 100–1K (est.) | /research-paper-writing-bangalore |
+| how to write research paper / ieee paper format | 1K–10K (est.) | /blog/how-to-write-ieee-research-paper-for-final-year-project |
+
+_Nov 2026 MATLAB/paper rows are estimates — verify in Keyword Planner and replace._

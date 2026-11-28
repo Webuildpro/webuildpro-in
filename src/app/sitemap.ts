@@ -11,7 +11,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 
 // Bump when page content changes. Search engines only trust lastmod that reflects real edits,
 // so this is a manual date rather than the build time.
-const SITE_UPDATED = new Date('2026-11-24');
+const SITE_UPDATED = new Date('2026-11-29');
 
 type Entry = MetadataRoute.Sitemap[number];
 const page = (
@@ -59,6 +59,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/mini-projects', 0.9, 'weekly'),
     page('/internships', 0.9, 'weekly'),
     page('/industrial', 0.9, 'weekly'),
+    page('/matlab-projects-bangalore', 0.9, 'weekly'),
+    page('/research-paper-writing-bangalore', 0.9, 'weekly'),
     ...branches.map((b) => page(`/projects/${b}`, 0.9, 'weekly')),
     ...locations.map((l) => page(`/engineering-projects-${l}`, 0.8)),
     ...subPages.flatMap(([branch, slugs]) => slugs.map((s) => page(`/projects/${branch}/${s}`, 0.8))),

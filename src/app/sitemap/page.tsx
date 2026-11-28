@@ -25,6 +25,8 @@ const mainPages = [
   { label: 'Projects Hub — All Engineering Branches', href: '/projects' },
   { label: 'Mini Projects — 1st to 6th Semester, All Branches', href: '/mini-projects' },
   { label: 'Industrial Prototype Development in Bangalore', href: '/industrial' },
+  { label: 'MATLAB & Simulink Projects in Bangalore', href: '/matlab-projects-bangalore' },
+  { label: 'Research Paper Writing in Bangalore', href: '/research-paper-writing-bangalore' },
   { label: 'Engineering Internship in Bangalore', href: '/internships' },
   { label: 'About WEBUILDPRO India — Engineering Company in Bangalore', href: '/about' },
   { label: 'Contact — Project Centre Near Me Bangalore', href: '/contact' },
