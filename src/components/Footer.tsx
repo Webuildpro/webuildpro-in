@@ -52,6 +52,8 @@ const guideLinks = [
   { label: 'MCA Projects', href: '/blog/mca-final-year-projects' },
   { label: 'IEEE Projects in Bangalore', href: '/blog/ieee-projects-in-bangalore' },
   { label: 'MATLAB Simulation Projects', href: '/blog/matlab-projects-for-engineering-students' },
+  { label: 'Capstone Project Ideas', href: '/blog/capstone-project-ideas' },
+  { label: 'Java Projects', href: '/blog/java-projects-for-final-year' },
   { label: 'Final Year Project Cost', href: '/blog/final-year-project-cost-bangalore-2026' },
   { label: 'Drone Development in India', href: '/blog/drone-development-india-2026' },
   { label: 'Hardware Prototyping for Startups', href: '/blog/startups-bangalore-hardware-prototype' },

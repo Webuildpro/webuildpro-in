@@ -52,18 +52,26 @@ The sitewide footer "Popular Guides" strip links every high-volume owner page ab
 - "arduino projects" (10K–100K) — hobbyist intent; covered indirectly by the engineering-students page.
 - Civil construction / contractor terms — different business.
 - Internship tracks WEBUILDPRO doesn't run (VLSI, data science, HR, MBA, etc.).
-| matlab projects / matlab simulation projects / simulink projects (hub) | 1K–10K (est.) | /blog/matlab-projects-for-engineering-students · service: /matlab-projects-bangalore |
-| matlab projects for eee / simulink power electronics projects | 100–1K (est.) | /blog/matlab-projects-for-eee |
-| matlab projects for ece / communication / 5g matlab projects | 100–1K (est.) | /blog/matlab-projects-for-ece |
-| image processing projects using matlab | 1K–10K (est.) | /blog/matlab-image-processing-projects |
-| ev / electric vehicle matlab simulink projects | 100–1K (est.) | /blog/matlab-simulink-electric-vehicle-projects |
-| renewable energy / solar mppt matlab projects | 100–1K (est.) | /blog/renewable-energy-matlab-simulink-projects |
-| control system projects using matlab | 100–1K (est.) | /blog/control-system-projects-using-matlab |
-| matlab projects for mtech / me | 100–1K (est.) | /blog/matlab-projects-for-mtech |
-| matlab projects for mca / cse | 10–100 (est.) | /blog/matlab-projects-for-mca-cse |
-| matlab mini projects | 100–1K (est.) | /blog/matlab-mini-projects |
-| proteus / ltspice / multisim / ns3 simulation projects | 100–1K (est.) | /blog/electronics-circuit-simulation-projects |
-| research paper writing services bangalore / ieee paper writing | 100–1K (est.) | /research-paper-writing-bangalore |
-| how to write research paper / ieee paper format | 1K–10K (est.) | /blog/how-to-write-ieee-research-paper-for-final-year-project |
+| matlab projects / matlab simulation (+900% 3-mo & YoY) / matlab simu (1K–10K) / matlab simulation online | 100–1K each; "matlab simu" 1K–10K | /blog/matlab-projects-for-engineering-students · service: /matlab-projects-bangalore |
+| matlab projects for eee / simulink projects (10–100) / simscape (100–1K) | 100–1K | /blog/matlab-projects-for-eee |
+| matlab projects for ece / 5g / communication | 100–1K | /blog/matlab-projects-for-ece |
+| image processing projects | 100–1K | /blog/matlab-image-processing-projects |
+| ev project / electric vehicle project / electric car project | 100–1K each | /blog/matlab-simulink-electric-vehicle-projects |
+| solar charging stations for electric cars (+900% YoY) / ev charging station project (+900% YoY) | 1K–10K / 100–1K | /blog/solar-ev-charging-station-project |
+| renewable energy / solar mppt matlab | 100–1K | /blog/renewable-energy-matlab-simulink-projects |
+| control system projects using matlab | 100–1K | /blog/control-system-projects-using-matlab |
+| mtech projects / thesis for m tech | 100–1K each | /blog/matlab-projects-for-mtech |
+| matlab projects for mca / cse | 10–100 | /blog/matlab-projects-for-mca-cse |
+| matlab mini projects | 100–1K | /blog/matlab-mini-projects |
+| proteus simulation / proteus online simulation / proteus circuit simulator | 100–1K each (proteus design 1K–10K is navigational) | /blog/electronics-circuit-simulation-projects |
+| research paper writing (+900% 3-mo) / making research paper (+900%) / research writing services (+900% YoY) / help writing research paper | 1K–10K / 1K–10K / 100–1K / 100–1K | /research-paper-writing-bangalore |
+| abstract for research paper / how to write research paper / structuring a research paper | 1K–10K / 100–1K | /blog/how-to-write-ieee-research-paper-for-final-year-project |
+| capstone project / capstones / capstone project ideas | 10K–100K / 10K–100K / 100–1K | /blog/capstone-project-ideas |
+| student management system project (+900% 3-mo) / student management project | 1K–10K | /blog/student-management-system-project |
+| hospital management system project (+900% 3-mo) | 1K–10K | /blog/hospital-management-system-project |
+| java projects / java project topics list / spring boot project | 1K–10K each | /blog/java-projects-for-final-year |
+| pbl / pbl project based learning / pbl projects | 1K–10K / 1K–10K / 100–1K | /blog/pbl-project-ideas-for-engineering-students |
+| deep learning projects (declining −90%) | 1K–10K | /blog/deep-learning-projects-for-final-year |
+| cyber security projects / data science projects | 1K–10K each | existing: /projects/cse/cybersecurity-projects-in-bangalore · /projects/cse/data-science-projects-in-bangalore (strengthen, don't duplicate) |
 
-_Nov 2026 MATLAB/paper rows are estimates — verify in Keyword Planner and replace._
+_Nov 29 2026 rows: Google Ads Keyword Planner, India, Nov 2025–Oct 2026 (bucketed ranges — no active spend)._

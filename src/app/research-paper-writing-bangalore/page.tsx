@@ -17,9 +17,9 @@ const PATH = '/research-paper-writing-bangalore';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: 'Research Paper Writing in Bangalore | IEEE, Scopus Paper Help',
+  title: 'Research Paper Writing Services in Bangalore',
   description:
-    'Research paper writing for engineering, MCA and MTech students in Bangalore — IEEE, Springer and Elsevier format, literature survey, results, plagiarism check and journal selection.',
+    'Research paper writing services in Bangalore for engineering, MCA and MTech — IEEE/Springer format, literature survey, plagiarism check and journal selection.',
   alternates: { canonical: `${BASE_URL}${PATH}` },
   openGraph: {
     url: `${BASE_URL}${PATH}`,

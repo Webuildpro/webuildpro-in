@@ -1,6 +1,7 @@
 import { folderArticles, topicArticles } from './topic-pages';
 import { internshipArticles } from './internship-pages';
 import { simulationArticles } from './simulation-pages';
+import { trendingArticles } from './trending-pages';
 
 export interface BlogArticle {
   slug: string;
@@ -1759,7 +1760,7 @@ A project that works, that you can defend, and that comes with full documentatio
   },
 ];
 
-blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles);
+blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles, ...trendingArticles);
 
 export function getBlogArticle(slug: string): BlogArticle | undefined {
   return blogArticles.find((a) => a.slug === slug);

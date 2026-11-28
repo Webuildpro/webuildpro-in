@@ -28,10 +28,10 @@ export const simulationArticles: BlogArticle[] = [
   // ─── Hub: matlab projects / matlab simulation projects ───
   {
     slug: 'matlab-projects-for-engineering-students',
-    title: 'MATLAB Projects for Engineering Students (2026): 60+ Simulation Project Ideas',
-    seoTitle: 'MATLAB Projects for Engineering Students: 60+ Ideas (2026)',
+    title: 'MATLAB Projects for Engineering Students (2026): 60+ MATLAB Simulation Project Ideas',
+    seoTitle: 'MATLAB Projects for Students: 60+ Ideas (2026)',
     description:
-      '60+ MATLAB and Simulink simulation project ideas for ECE, EEE, CSE, MCA and MTech students — power, signal, image processing, EV, control and AI. Built in Bangalore.',
+      '60+ MATLAB and Simulink simulation project ideas for ECE, EEE, CSE, MCA and MTech — power, DSP, image processing, EV and control. Built in Bangalore.',
     datePublished: D,
     dateModified: D,
     readTime: '14 min read',
@@ -115,9 +115,9 @@ ${CTA}
   {
     slug: 'matlab-projects-for-eee',
     title: 'MATLAB Projects for EEE Students (2026): 30 Simulink Power & Drives Ideas',
-    seoTitle: 'MATLAB Projects for EEE Students: 30 Simulink Ideas (2026)',
+    seoTitle: 'MATLAB Projects for EEE: 30 Simulink Ideas',
     description:
-      '30 MATLAB Simulink projects for EEE students — power electronics, motor drives, power systems, FACTS and smart grid. IEEE-based, with code and report. Bangalore.',
+      '30 MATLAB Simulink projects for EEE — power electronics, motor drives, power systems, FACTS and smart grid. IEEE-based, with code and report.',
     datePublished: D,
     dateModified: D,
     readTime: '12 min read',
@@ -198,7 +198,7 @@ ${CTA}`.trim(),
   {
     slug: 'matlab-projects-for-ece',
     title: 'MATLAB Projects for ECE Students (2026): 30 Communication, 5G & DSP Ideas',
-    seoTitle: 'MATLAB Projects for ECE: 30 Communication & DSP Ideas (2026)',
+    seoTitle: 'MATLAB Projects for ECE: 5G, DSP & Comm Ideas',
     description:
       '30 MATLAB projects for ECE students — wireless communication, 5G, MIMO-OFDM, radar, DSP and biomedical signal processing. IEEE-based, code and report included.',
     datePublished: D,
@@ -278,8 +278,8 @@ ${CTA}`.trim(),
   // ─── Image processing ───
   {
     slug: 'matlab-image-processing-projects',
-    title: 'MATLAB Image Processing Projects (2026): 30 Ideas for Final Year Students',
-    seoTitle: 'MATLAB Image Processing Projects: 30 Final Year Ideas (2026)',
+    title: 'Image Processing Projects Using MATLAB (2026): 30 Final Year Ideas',
+    seoTitle: 'Image Processing Projects Using MATLAB (2026)',
     description:
       '30 MATLAB image processing and computer vision projects — medical imaging, agriculture, security, OCR and deep learning. For ECE, CSE, MCA and MTech students.',
     datePublished: D,
@@ -365,9 +365,9 @@ ${CTA}`.trim(),
   {
     slug: 'matlab-simulink-electric-vehicle-projects',
     title: 'Electric Vehicle Projects in MATLAB Simulink (2026): 22 EV Simulation Ideas',
-    seoTitle: 'Electric Vehicle MATLAB Simulink Projects: 22 Ideas (2026)',
+    seoTitle: 'Electric Vehicle Projects in MATLAB Simulink',
     description:
-      '22 MATLAB Simulink electric vehicle projects — battery SOC estimation, BMS, motor control, regenerative braking, EV charging and V2G. For EEE, ECE and Mechanical.',
+      '22 MATLAB Simulink EV projects — battery SOC estimation, BMS, motor control, regenerative braking, EV charging and V2G. For EEE, ECE and Mechanical.',
     datePublished: D,
     dateModified: D,
     readTime: '10 min read',
@@ -433,10 +433,10 @@ ${CTA}`.trim(),
   // ─── MTech ───
   {
     slug: 'matlab-projects-for-mtech',
-    title: 'MATLAB Projects for MTech Students (2026): 25 Research-Grade Simulation Topics',
-    seoTitle: 'MATLAB Projects for MTech: 25 Research Topics (2026)',
+    title: 'MTech Projects in MATLAB (2026): 25 Research & Thesis Topics',
+    seoTitle: 'MTech Projects in MATLAB: 25 Thesis Topics',
     description:
-      '25 research-grade MATLAB projects for MTech and ME students — power electronics, communication, signal processing, AI and optimisation. IEEE base paper + novelty + paper writing.',
+      '25 MTech projects in MATLAB — power, communication, signal processing and AI thesis topics. IEEE base paper, novelty, thesis and paper writing support.',
     datePublished: D,
     dateModified: D,
     readTime: '12 min read',
@@ -510,9 +510,9 @@ ${CTA}`.trim(),
   {
     slug: 'matlab-projects-for-mca-cse',
     title: 'MATLAB Projects for MCA, CSE & BCA Students (2026): 24 Ideas',
-    seoTitle: 'MATLAB Projects for MCA & CSE Students: 24 Ideas (2026)',
+    seoTitle: 'MATLAB Projects for MCA & CSE: 24 Ideas',
     description:
-      '24 MATLAB projects for MCA, CSE, ISE and BCA students — machine learning, deep learning, image processing, cryptography, networks and data analytics, with code and report.',
+      '24 MATLAB projects for MCA, CSE and BCA — machine learning, image processing, cryptography and network simulation, with code and report.',
     datePublished: D,
     dateModified: D,
     readTime: '9 min read',
@@ -585,9 +585,9 @@ ${CTA}`.trim(),
   {
     slug: 'matlab-mini-projects',
     title: 'MATLAB Mini Projects for Engineering Students (2026): 30 Simple Ideas',
-    seoTitle: 'MATLAB Mini Projects: 30 Simple Ideas for Students (2026)',
+    seoTitle: 'MATLAB Mini Projects: 30 Simple Ideas (2026)',
     description:
-      '30 simple MATLAB and Simulink mini projects for 3rd–6th semester ECE, EEE, CSE and Mechanical students — signals, circuits, images, control and GUIs. From ₹3,500.',
+      '30 simple MATLAB and Simulink mini projects for 3rd–6th sem ECE, EEE, CSE and Mechanical — signals, circuits, images and control. From ₹3,500.',
     datePublished: D,
     dateModified: D,
     readTime: '8 min read',
@@ -664,9 +664,9 @@ ${CTA}`.trim(),
   {
     slug: 'control-system-projects-using-matlab',
     title: 'Control System Projects Using MATLAB Simulink (2026): 22 Ideas',
-    seoTitle: 'Control System Projects Using MATLAB: 22 Ideas (2026)',
+    seoTitle: 'Control System Projects Using MATLAB (2026)',
     description:
-      '22 control system projects in MATLAB Simulink — PID, LQR, MPC, fuzzy logic, sliding mode, drones and robotic arms. For EEE, ECE, Mechanical and Mechatronics students.',
+      '22 control system projects in MATLAB Simulink — PID, LQR, MPC, fuzzy, sliding mode, drones and robotic arms. For EEE, ECE and Mechanical.',
     datePublished: D,
     dateModified: D,
     readTime: '9 min read',
@@ -730,9 +730,9 @@ ${CTA}`.trim(),
   {
     slug: 'renewable-energy-matlab-simulink-projects',
     title: 'Renewable Energy MATLAB Simulink Projects (2026): 22 Solar, Wind & Microgrid Ideas',
-    seoTitle: 'Renewable Energy MATLAB Projects: 22 Solar & Wind Ideas',
+    seoTitle: 'Solar & Wind MATLAB Simulink Projects (2026)',
     description:
-      '22 renewable energy projects in MATLAB Simulink — solar PV MPPT, wind turbine, hybrid microgrid, grid-tied inverter, fuel cell and storage. For EEE and MTech students.',
+      '22 renewable energy MATLAB Simulink projects — solar MPPT, wind turbines, hybrid microgrids, grid-tied inverters and storage. For EEE and MTech.',
     datePublished: D,
     dateModified: D,
     readTime: '9 min read',
@@ -800,10 +800,10 @@ ${CTA}`.trim(),
   // ─── Other simulators ───
   {
     slug: 'electronics-circuit-simulation-projects',
-    title: 'Electronics Circuit Simulation Projects (2026): Proteus, LTspice, Multisim, NS-3 & Vivado',
-    seoTitle: 'Circuit Simulation Projects: Proteus, LTspice, Multisim (2026)',
+    title: 'Proteus Simulation Projects (2026): Plus LTspice, Multisim, NS-3 & Vivado',
+    seoTitle: 'Proteus Simulation Projects + LTspice & NS-3',
     description:
-      'Simulation projects beyond MATLAB — Proteus Arduino, LTspice, Multisim, PSIM, Cisco Packet Tracer, NS-3 and Xilinx Vivado VLSI projects for ECE, EEE and CSE students.',
+      'Proteus simulation projects plus LTspice, Multisim, PSIM, Packet Tracer, NS-3 and Vivado VLSI simulation ideas for ECE, EEE and CSE students.',
     datePublished: D,
     dateModified: D,
     readTime: '10 min read',
@@ -886,10 +886,10 @@ ${CTA}`.trim(),
   // ─── Paper-writing blog ───
   {
     slug: 'how-to-write-ieee-research-paper-for-final-year-project',
-    title: 'How to Write an IEEE Research Paper from Your Final Year Project (2026 Guide)',
-    seoTitle: 'How to Write an IEEE Research Paper from Your Project',
+    title: 'How to Write a Research Paper from Your Final Year Project (IEEE Format, 2026)',
+    seoTitle: 'How to Write a Research Paper (IEEE Format)',
     description:
-      'Step-by-step guide to turning your final year or MTech project into an IEEE-format research paper — structure, abstract, results, references, plagiarism and choosing a genuine journal.',
+      'How to write a research paper from your project — IEEE structure, abstract example, results, references, plagiarism and choosing a genuine journal.',
     datePublished: D,
     dateModified: D,
     readTime: '11 min read',
@@ -924,6 +924,19 @@ Most IEEE conference papers are 4 to 6 pages in the two-column IEEE template. Jo
 - **Methodology:** a block diagram plus a flowchart or algorithm box. Define every symbol in your equations.
 - **Results:** every graph needs labelled axes and units. Compare against at least one existing method in a table.
 - **References:** use recent sources (last 5 years where possible) and the exact IEEE style.
+
+## How to write an abstract for a research paper
+
+The abstract is the most-read part of your paper — reviewers decide in seconds whether to keep reading. Use four sentences in this order:
+
+| Sentence | Job | Example (solar MPPT project) |
+| --- | --- | --- |
+| 1. Problem | Why this matters | PV output drops sharply under partial shading, and conventional MPPT methods get stuck at local peaks. |
+| 2. Method | What you did | This paper proposes a PSO-based MPPT controller for a boost converter, simulated in MATLAB Simulink and validated on a 50 W prototype. |
+| 3. Result | Your key number | The proposed method tracks the global peak within 0.4 s and improves energy yield by 6.8% over Perturb & Observe. |
+| 4. Impact | Why it is useful | The approach suits low-cost rooftop systems with frequent shading. |
+
+Keep it to 150–250 words, avoid citations and abbreviations, and write it last, after your results are final.
 
 ## Plagiarism and originality
 

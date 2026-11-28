@@ -17,9 +17,9 @@ const PATH = '/matlab-projects-bangalore';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: 'MATLAB Projects in Bangalore | Simulink & Simulation Projects',
+  title: 'MATLAB Simulation Projects in Bangalore',
   description:
-    'MATLAB and Simulink simulation projects in Bangalore for ECE, EEE, CSE, MCA and MTech — IEEE base paper, code, results, report and research paper. Online across India.',
+    'MATLAB simulation projects in Bangalore for ECE, EEE, CSE, MCA and MTech — IEEE base paper, Simulink code, results, report and viva support. Online across India.',
   alternates: { canonical: `${BASE_URL}${PATH}` },
   openGraph: {
     url: `${BASE_URL}${PATH}`,
