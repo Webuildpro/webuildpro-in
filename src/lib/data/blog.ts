@@ -3,6 +3,7 @@ import { internshipArticles } from './internship-pages';
 import { simulationArticles } from './simulation-pages';
 import { trendingArticles } from './trending-pages';
 import { industrialArticles } from './industrial-pages';
+import { queryArticles } from './query-pages';
 
 export interface BlogArticle {
   slug: string;
@@ -1761,7 +1762,7 @@ A project that works, that you can defend, and that comes with full documentatio
   },
 ];
 
-blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles, ...trendingArticles, ...industrialArticles);
+blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles, ...trendingArticles, ...industrialArticles, ...queryArticles);
 
 export function getBlogArticle(slug: string): BlogArticle | undefined {
   return blogArticles.find((a) => a.slug === slug);

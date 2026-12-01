@@ -205,6 +205,13 @@ export default function MechanicalFinalYearProjectsPage() {
             </div>
             <FaqSection faqs={FAQS} />
             <MoreGuides
+              heading="More mechanical project guides"
+              links={[
+                { href: '/blog/final-year-project-ideas-for-mechanical-engineering-students', label: 'Final year project ideas for mechanical engineering students' },
+              ]}
+            />
+
+            <MoreGuides
               heading="For industries, companies, startups & labs"
               links={[
                   { href: '/blog/rapid-prototyping-companies-in-bangalore', label: 'Rapid prototyping companies in Bangalore' },

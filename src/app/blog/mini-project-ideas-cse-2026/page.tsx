@@ -550,6 +550,21 @@ export default function MiniProjectIdeasCSEPage() {
               </div>
 
               <MoreGuides
+                heading="More CSE mini and final year project guides"
+                links={[
+                  { href: '/blog/mini-project-ideas-for-cse-students-3rd-year', label: 'Mini project ideas for CSE students, 3rd year' },
+                  { href: '/blog/mini-project-ideas-for-cse-students-2nd-year', label: 'Mini project ideas for CSE students, 2nd year' },
+                  { href: '/blog/mini-project-ideas-for-cse-students-5th-sem', label: 'Mini project ideas for CSE students, 5th sem' },
+                  { href: '/blog/simple-mini-project-ideas-for-cse-students-with-source-code', label: 'Simple mini projects with source code' },
+                  { href: '/blog/mini-project-topics-for-cse-3rd-year-with-source-code', label: 'Mini project topics for CSE 3rd year with source code' },
+                  { href: '/blog/topics-for-mini-project-for-computer-science-students', label: 'Topics for mini project for computer science students' },
+                  { href: '/blog/final-year-projects-for-computer-science-with-source-code', label: 'Final year projects for computer science with source code' },
+                  { href: '/blog/final-year-projects-for-computer-science-in-python', label: 'Final year projects for computer science in Python' },
+                  { href: '/blog/final-year-project-ideas-for-computer-science-students-in-android', label: 'Final year project ideas in Android' },
+                ]}
+              />
+
+              <MoreGuides
 
                 heading="For industries, companies, startups & labs"
 

@@ -625,6 +625,15 @@ export default function MiniProjectIdeasECEPage() {
               </div>
 
               <MoreGuides
+                heading="More ECE mini project guides"
+                links={[
+                  { href: '/blog/simple-mini-projects-for-ece-3rd-year-students', label: 'Simple mini projects for ECE 3rd year students' },
+                  { href: '/blog/simple-mini-projects-for-ece-2nd-year-students', label: 'Simple mini projects for ECE 2nd year students' },
+                  { href: '/blog/simple-mini-projects-for-ece-students-with-low-cost', label: 'Low cost mini projects for ECE students' },
+                ]}
+              />
+
+              <MoreGuides
 
                 heading="For industries, companies, startups & labs"
 

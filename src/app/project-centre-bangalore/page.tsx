@@ -341,6 +341,14 @@ export default function ProjectCentreBangalorePage() {
         </div>
       <section className="max-w-4xl mx-auto px-4 sm:px-6 pb-12">
           <MoreGuides
+            heading="Choosing a project centre in Bangalore"
+            links={[
+              { href: '/blog/best-final-year-projects-and-it-training-in-bengaluru', label: 'Final year projects and IT training in Bengaluru' },
+              { href: '/blog/best-final-year-projects-and-it-training-in-btm-layout-bangalore', label: 'Final year projects near BTM Layout, Bangalore' },
+            ]}
+          />
+
+          <MoreGuides
             heading="For industries, companies, startups & labs"
             links={[
                   { href: '/blog/rapid-prototyping-companies-in-bangalore', label: 'Rapid prototyping companies in Bangalore' },
