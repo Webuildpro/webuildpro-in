@@ -317,6 +317,7 @@ Robotics projects impress panels because they move — and fail in front of pane
 Robotics final year projects at WEBUILDPRO typically cost ₹12,000–₹20,000 with hardware; beginner robots for mini projects start around ₹3,500. Every robot is tested in our Peenya lab before handover.
 
 **Related:**
+- [Robotics development company in Bangalore](/blog/robotics-development-company-bangalore)
 - [Robotics projects in Bangalore](/projects/ece/robotics-projects-in-bangalore)
 - [Arduino projects for engineering students](/blog/arduino-projects-for-engineering-students)
 - [Internship for mechanical engineering students](/blog/internship-for-mechanical-engineering-students-bangalore)
@@ -387,6 +388,7 @@ Good electronics projects teach a principle you can explain at the board: why th
 Electronics mini projects at WEBUILDPRO start around ₹3,500 with components; final year electronics projects typically cost ₹12,000–₹20,000. Every circuit is built and tested in our Peenya, Bangalore lab and comes with the circuit diagram, report and a viva walkthrough.
 
 **Related:**
+- [PCB design & manufacturing in Bangalore](/blog/pcb-design-and-manufacturing-bangalore)
 - [Mini project ideas for ECE students](/blog/mini-project-ideas-ece-2026)
 - [Arduino projects for engineering students](/blog/arduino-projects-for-engineering-students)
 - [Embedded systems projects for final year](/blog/embedded-systems-projects-for-final-year)

@@ -438,6 +438,17 @@ export default function FinalYearProjectMakersBangalorePage() {
 
               <div className="mt-10">
                 <MoreGuides
+                  heading="For industries, companies, startups & labs"
+                  links={[
+                  { href: '/blog/rapid-prototyping-companies-in-bangalore', label: 'Rapid prototyping companies in Bangalore' },
+                  { href: '/blog/instant-prototyping-bangalore', label: 'Instant / fast prototyping in Bangalore' },
+                  { href: '/blog/pcb-design-and-manufacturing-bangalore', label: 'PCB design & manufacturing in Bangalore' },
+                  { href: '/blog/iot-product-development-company-bangalore', label: 'IoT product development company' },
+                  { href: '/blog/industrial-automation-company-bangalore', label: 'Industrial automation company in Bangalore' },
+                  { href: '/blog/robotics-development-company-bangalore', label: 'Robotics development company in Bangalore' },
+                ]}
+                />
+                <MoreGuides
                   heading="Internships, guides and answers"
                   links={[
                     { href: '/blog/internship-for-cse-students-bangalore', label: 'Internship for CSE students in Bangalore' },

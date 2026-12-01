@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import MoreGuides from '@/components/MoreGuides';
 import Header from '@/components/Header';
 import dynamic from 'next/dynamic';
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
@@ -203,6 +204,17 @@ export default function MechanicalFinalYearProjectsPage() {
               </ul>
             </div>
             <FaqSection faqs={FAQS} />
+            <MoreGuides
+              heading="For industries, companies, startups & labs"
+              links={[
+                  { href: '/blog/rapid-prototyping-companies-in-bangalore', label: 'Rapid prototyping companies in Bangalore' },
+                  { href: '/blog/instant-prototyping-bangalore', label: 'Instant / fast prototyping in Bangalore' },
+                  { href: '/blog/pcb-design-and-manufacturing-bangalore', label: 'PCB design & manufacturing in Bangalore' },
+                  { href: '/blog/iot-product-development-company-bangalore', label: 'IoT product development company' },
+                  { href: '/blog/industrial-automation-company-bangalore', label: 'Industrial automation company in Bangalore' },
+                  { href: '/blog/robotics-development-company-bangalore', label: 'Robotics development company in Bangalore' },
+                ]}
+            />
           </article>
 
           <aside className="hidden lg:block lg:col-span-1">

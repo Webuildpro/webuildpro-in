@@ -216,6 +216,16 @@ export default function HomePage() {
                 <Link href="/blog/pbl-project-ideas-for-engineering-students" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">PBL project ideas</Link>
                 <Link href="/blog/solar-ev-charging-station-project" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">Solar EV charging station project</Link>
             </div>
+            <h3 className="text-sm font-bold text-foreground mt-6 mb-3">For industries, companies, startups &amp; labs</h3>
+            <div className="flex flex-wrap gap-2">
+                <Link href="/industrial" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">Industrial prototype development</Link>
+                <Link href="/blog/rapid-prototyping-companies-in-bangalore" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">Rapid prototyping in Bangalore</Link>
+                <Link href="/blog/instant-prototyping-bangalore" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">Instant prototyping</Link>
+                <Link href="/blog/pcb-design-and-manufacturing-bangalore" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">PCB design & manufacturing</Link>
+                <Link href="/blog/iot-product-development-company-bangalore" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">IoT product development</Link>
+                <Link href="/blog/industrial-automation-company-bangalore" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">Industrial automation</Link>
+                <Link href="/blog/robotics-development-company-bangalore" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">Robotics development company</Link>
+            </div>
             <h3 className="text-sm font-bold text-foreground mt-6 mb-3">MATLAB, simulation &amp; research papers</h3>
             <div className="flex flex-wrap gap-2">
                 <Link href="/matlab-projects-bangalore" className="bg-card border border-border rounded px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors">MATLAB projects in Bangalore</Link>

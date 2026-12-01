@@ -16,6 +16,9 @@ const popularLinks = [
   { label: 'Best Project Centre in Bangalore', href: '/project-centre-bangalore' },
   { label: 'Final Year Projects in Bangalore', href: '/final-year-projects-bangalore' },
   { label: 'Engineering Internship in Bangalore', href: '/internship-bangalore' },
+  { label: 'Rapid Prototyping in Bangalore', href: '/blog/rapid-prototyping-companies-in-bangalore' },
+  { label: 'Robotics Development Company', href: '/blog/robotics-development-company-bangalore' },
+  { label: 'PCB Design & Manufacturing', href: '/blog/pcb-design-and-manufacturing-bangalore' },
   { label: 'MATLAB Projects in Bangalore', href: '/matlab-projects-bangalore' },
   { label: 'Research Paper Writing', href: '/research-paper-writing-bangalore' },
 ];

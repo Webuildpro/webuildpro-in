@@ -546,6 +546,7 @@ The ideas below are grouped by domain. Each lists the main controller and connec
 Final year IoT projects at WEBUILDPRO typically cost ₹12,000–₹20,000 with hardware, depending on sensors, PCB and app. Every project is tested in our Peenya lab before handover.
 
 **Related reading:**
+- [IoT product development company in Bangalore](/blog/iot-product-development-company-bangalore)
 - [IoT projects in Bangalore](/blog/iot-projects-in-bangalore-2026)
 - [IoT based mini projects](/blog/iot-based-mini-projects)
 - [Embedded systems projects for final year](/blog/embedded-systems-projects-for-final-year)
@@ -632,6 +633,8 @@ The strongest projects use a microcontroller beyond Arduino (STM32, ESP32 with F
 Embedded final year projects typically cost ₹12,000–₹20,000; advanced PCB or automotive projects can go higher. See also our [embedded systems projects in Bangalore](/projects/ece/embedded-systems-projects-in-bangalore) page.
 
 **Related reading:**
+- [PCB design & manufacturing in Bangalore](/blog/pcb-design-and-manufacturing-bangalore)
+- [IoT product development company in Bangalore](/blog/iot-product-development-company-bangalore)
 - [IoT projects for final year](/blog/iot-projects-for-final-year)
 - [Arduino projects for engineering students](/blog/arduino-projects-for-engineering-students)
 - [Final year projects for ECE](/blog/final-year-project-ideas-for-ece)
@@ -712,6 +715,7 @@ For a final year project, combine Arduino with something extra — a mobile app,
 Arduino mini projects at WEBUILDPRO start around ₹3,500; final year Arduino projects typically cost ₹10,000–₹15,000 with hardware. Delivered pan-India or in person in Bangalore.
 
 **Related reading:**
+- [Instant / fast prototyping in Bangalore](/blog/instant-prototyping-bangalore)
 - [Diploma final year projects](/blog/diploma-final-year-projects)
 - [Mini project ideas for ECE students](/blog/mini-project-ideas-ece-2026)
 - [Embedded systems projects for final year](/blog/embedded-systems-projects-for-final-year)

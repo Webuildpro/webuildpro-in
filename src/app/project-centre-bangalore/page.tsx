@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import MoreGuides from '@/components/MoreGuides';
 import Header from '@/components/Header';
 import JsonLdScript from '@/components/JsonLdScript';
 import { breadcrumbSchema, faqSchema, serviceSchema } from '@/lib/jsonld';
@@ -338,6 +339,19 @@ export default function ProjectCentreBangalorePage() {
             </div>
           </section>
         </div>
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 pb-12">
+          <MoreGuides
+            heading="For industries, companies, startups & labs"
+            links={[
+                  { href: '/blog/rapid-prototyping-companies-in-bangalore', label: 'Rapid prototyping companies in Bangalore' },
+                  { href: '/blog/instant-prototyping-bangalore', label: 'Instant / fast prototyping in Bangalore' },
+                  { href: '/blog/pcb-design-and-manufacturing-bangalore', label: 'PCB design & manufacturing in Bangalore' },
+                  { href: '/blog/iot-product-development-company-bangalore', label: 'IoT product development company' },
+                  { href: '/blog/industrial-automation-company-bangalore', label: 'Industrial automation company in Bangalore' },
+                  { href: '/blog/robotics-development-company-bangalore', label: 'Robotics development company in Bangalore' },
+                ]}
+          />
+        </section>
       </main>
       <Footer />
       <LazyPageExtras />

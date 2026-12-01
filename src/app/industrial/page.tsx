@@ -80,6 +80,36 @@ export default function IndustrialPage() {
           </h2>
           <ul className="space-y-2 text-sm">
             <li>
+              <Link href="/blog/rapid-prototyping-companies-in-bangalore" className="text-accent hover:underline">
+                Rapid prototyping companies in Bangalore — how to choose
+              </Link>
+            </li>
+            <li>
+              <Link href="/blog/instant-prototyping-bangalore" className="text-accent hover:underline">
+                Instant prototyping: what can be built in days
+              </Link>
+            </li>
+            <li>
+              <Link href="/blog/pcb-design-and-manufacturing-bangalore" className="text-accent hover:underline">
+                PCB design and manufacturing in Bangalore
+              </Link>
+            </li>
+            <li>
+              <Link href="/blog/iot-product-development-company-bangalore" className="text-accent hover:underline">
+                IoT product development in Bangalore
+              </Link>
+            </li>
+            <li>
+              <Link href="/blog/industrial-automation-company-bangalore" className="text-accent hover:underline">
+                Industrial automation for SMEs in Bangalore
+              </Link>
+            </li>
+            <li>
+              <Link href="/blog/robotics-development-company-bangalore" className="text-accent hover:underline">
+                Robotics development company in Bangalore
+              </Link>
+            </li>
+            <li>
               <Link href="/blog/drone-development-india-2026" className="text-accent hover:underline">
                 Drone development in India: rules and costs
               </Link>
