@@ -89,3 +89,28 @@ Each `/blog/*-2027` post targets the "<topic> 2027" modifier with **different id
 | iot / ai ml / agentic ai / embedded / robotics / drone / matlab / ev / ieee / python / vlsi projects 2027 | /blog/{topic}-projects-2027 (drone: drone-projects-for-engineering-students-2027; vlsi: vlsi-projects-for-ece-2027) |
 
 GSC snapshot used (28 days to 1 Dec 2026): 810 clicks, 22.5k impressions, avg pos 9.4. Striking-distance fixes on 2026-12-04: embedded (pos 17.5), IoT final year (12.3), electronics (11.6), Python (10.5), CSE final year (11.1), ECE "ece project ideas" (13.9), capstone CTR 1.3%, mini CSE CTR 2.4%, "electrical design ideas 2026" (188 impr, 0 clicks → EEE title).
+
+## MVP / product development / prototyping (added 2026-12-04, Keyword Planner India Nov 2025–Oct 2026)
+| Cluster | Volume / mo | Owner page |
+| --- | --- | --- |
+| mvp development / mvp development companies / mvp development for startups / startup mvp development | 100–1K each (mvp software 1K–10K, mostly software intent) | /blog/mvp-development-company-bangalore |
+| hardware mvp / building an mvp (hardware) | — | /blog/hardware-mvp-for-startups |
+| mvp app development / mobile app development mvp | 100–1K | /blog/mvp-app-development-bangalore |
+| hardware prototyping / prototype development services / building prototypes | 10–100 / 100–1K | /blog/hardware-prototyping-company-bangalore |
+| electronics prototyping / pcb prototype design | 10–100 / 100–1K | /blog/electronics-prototyping-bangalore (PCB stays on pcb-design page) |
+| mechanical prototyping / 3d printing bangalore (1K–10K, partly retail) | 10–100 | /blog/mechanical-prototyping-3d-printing-bangalore |
+| product development company / services / agency / npd | 100–1K | /blog/product-development-company-bangalore |
+| embedded product development | 10–100 | /blog/embedded-product-development-bangalore |
+| where can i make a prototype of my invention / companies that make prototypes for inventions | 10–100 | /blog/how-to-make-a-prototype-of-your-invention |
+Rule: never position as cheap — fast, full-stack (mech + electronics + firmware + app), one lab.
+
+## College labs (added 2026-12-04)
+| Cluster | Volume / mo | Owner page |
+| --- | --- | --- |
+| iot trainer kit / trainer kit | 100–1K | /blog/iot-trainer-kit-for-engineering-colleges |
+| embedded trainer kit | — | /blog/embedded-systems-trainer-kit-custom |
+| drone lab setup | 100–1K | /blog/drone-lab-setup-for-engineering-colleges |
+| robotics lab for colleges | — | /blog/robotics-lab-setup-for-engineering-colleges |
+| iot lab setup / centre of excellence lab | 10–100 | /blog/iot-lab-setup-centre-of-excellence |
+| working models / demonstration kits for labs | — | /blog/custom-working-models-for-engineering-labs |
+Not targeted: "<branch> lab equipment (list)" (100–1K) — catalogue-supplier intent; we build, we don't supply components.

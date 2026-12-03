@@ -1,4 +1,5 @@
 import type { BlogArticle } from './blog';
+import { moreIndustrialPages } from './industrial-pages-2';
 
 /**
  * Commercial / industrial pages (Dec 2026). Each renders through components/industrial/IndustrialArticle
@@ -43,6 +44,10 @@ const COMMON_RELATED = [
   { href: '/blog/robotics-development-company-bangalore', label: 'Robotics development' },
   { href: '/blog/startups-bangalore-hardware-prototype', label: 'Hardware prototypes for startups' },
   { href: '/blog/drone-development-india-2026', label: 'Drone development in India' },
+  { href: '/blog/mvp-development-company-bangalore', label: 'MVP development in Bangalore' },
+  { href: '/blog/hardware-prototyping-company-bangalore', label: 'Hardware prototyping company' },
+  { href: '/blog/product-development-company-bangalore', label: 'Product development company' },
+  { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom kits for college labs' },
 ];
 const related = (self: string) => COMMON_RELATED.filter((r) => !r.href.endsWith(self));
 
@@ -633,6 +638,8 @@ See what people say on our [Google Business Profile](https://g.co/kgs/zgjqv4M), 
 ];
 
 /** Listing entries so these pages reach the sitemap, blog index and llms files. */
+industrialPages.push(...moreIndustrialPages);
+
 export const industrialArticles: BlogArticle[] = industrialPages.map((p) => ({
   slug: p.slug,
   title: p.title,

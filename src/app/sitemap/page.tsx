@@ -146,6 +146,21 @@ const blogArticles = [
   { label: 'IEEE Projects 2027: 30 New IEEE Project Titles for CSE, ECE & EEE', href: '/blog/ieee-projects-2027' },
   { label: 'Python Projects 2027: 30 New Python Project Ideas for Students', href: '/blog/python-projects-2027' },
   { label: 'VLSI Projects for ECE 2027: 20 New VLSI & FPGA Project Ideas', href: '/blog/vlsi-projects-for-ece-2027' },
+  { label: 'MVP Development Company in Bangalore: Hardware, IoT & App MVPs Built Fast', href: '/blog/mvp-development-company-bangalore' },
+  { label: 'Hardware MVP for Startups: How to Build a Working MVP in Weeks (Bangalore)', href: '/blog/hardware-mvp-for-startups' },
+  { label: 'Hardware Prototyping Company in Bangalore: Electronics, Mechanical & Firmware in One Lab', href: '/blog/hardware-prototyping-company-bangalore' },
+  { label: 'Electronics Prototyping in Bangalore: Circuit, PCB & Firmware Prototypes', href: '/blog/electronics-prototyping-bangalore' },
+  { label: 'Mechanical Prototyping & 3D Printing in Bangalore: Parts, Enclosures & Mechanisms', href: '/blog/mechanical-prototyping-3d-printing-bangalore' },
+  { label: 'Product Development Company in Bangalore: Idea to Working Product, End to End', href: '/blog/product-development-company-bangalore' },
+  { label: 'Embedded Product Development in Bangalore: Firmware, Boards & Connected Devices', href: '/blog/embedded-product-development-bangalore' },
+  { label: 'MVP App Development in Bangalore: Apps & Dashboards for Products and Startups', href: '/blog/mvp-app-development-bangalore' },
+  { label: 'How to Make a Prototype of Your Invention (and Where to Get It Built in Bangalore)', href: '/blog/how-to-make-a-prototype-of-your-invention' },
+  { label: 'Custom IoT Trainer Kits for Engineering Colleges & Labs (Built in Bangalore)', href: '/blog/iot-trainer-kit-for-engineering-colleges' },
+  { label: 'Custom Embedded Systems Trainer Kits for College Labs', href: '/blog/embedded-systems-trainer-kit-custom' },
+  { label: 'Drone Lab Setup for Engineering Colleges: Kits, Builds & Training', href: '/blog/drone-lab-setup-for-engineering-colleges' },
+  { label: 'Robotics Lab Setup for Engineering Colleges: Custom Robots, Kits & Curriculum', href: '/blog/robotics-lab-setup-for-engineering-colleges' },
+  { label: 'IoT Lab & Centre of Excellence Setup for Engineering Colleges', href: '/blog/iot-lab-setup-centre-of-excellence' },
+  { label: 'Custom Working Models & Demonstration Kits for Engineering Labs', href: '/blog/custom-working-models-for-engineering-labs' },
 ];
 
 export default function SitemapPage() {
