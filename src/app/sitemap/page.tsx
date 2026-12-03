@@ -169,6 +169,7 @@ const blogArticles = [
   { label: 'Arduino & Embedded Systems Workshop: Hands-On Training for Engineering Students', href: '/blog/arduino-embedded-systems-workshop' },
   { label: 'Coding Workshop for College Students: Python, Web & App Development (Hands-On)', href: '/blog/coding-workshop-for-college-students' },
   { label: 'Faculty Development Programme (FDP) on IoT, AI, Drones & Robotics — Hands-On', href: '/blog/faculty-development-programme-fdp-iot-ai-robotics' },
+  { label: 'Case Study: 5-Day Hands-On IoT Workshop at Coorg Institute of Technology', href: '/blog/iot-workshop-coorg-institute-of-technology' },
 ];
 
 export default function SitemapPage() {

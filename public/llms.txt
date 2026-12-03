@@ -98,6 +98,8 @@ WEBUILDPRO engineers conduct hands-on workshops (1, 2–3 and 5 days), seminars 
 - [Coding Workshop](https://webuildpro.in/blog/coding-workshop-for-college-students): Hands-on coding workshops for college students — Python programming, web development, app development and Git in 1, 3 or 5 days. Students build and deploy real projects. WEBUILDPRO.
 - [Faculty Development Programme](https://webuildpro.in/blog/faculty-development-programme-fdp-iot-ai-robotics): Hands-on faculty development programmes (FDP) for engineering colleges on IoT, AI/ML, drones, robotics and embedded systems — 3 to 5 days, lab-ready material and certificates. WEBUILDPRO.
 
+- [Case study: 5-day IoT workshop at Coorg Institute of Technology](https://webuildpro.in/blog/iot-workshop-coorg-institute-of-technology): September 2026 — 5-day hands-on IoT workshop at Coorg Institute of Technology (CIT); students built 5+ working IoT projects with live cloud dashboards. Photos and videos on the page.
+
 ## Who We Serve
 
 Engineering students across India (CSE/ISE/AI-ML/BCA/MCA, ECE, EEE, Mechanical, Civil/Mining) needing final year or mini projects built and tested, plus companies in Karnataka and across India needing industrial prototypes, custom drones, or automation systems built under NDA.

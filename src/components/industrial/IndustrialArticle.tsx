@@ -12,6 +12,7 @@ import JsonLdScript from '@/components/JsonLdScript';
 import { faqSchema, serviceSchema } from '@/lib/jsonld';
 import type { IndustrialArticleData } from '@/lib/data/industrial-pages';
 import IndustrialEnquiryForm from './IndustrialEnquiryForm';
+import WorkshopProof from './WorkshopProof';
 
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
 
@@ -172,6 +173,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
               <p className="text-muted-foreground leading-relaxed">{a.whoFor}</p>
             </div>
             <Body content={a.content} images={a.images} />
+            {a.proof && <WorkshopProof variant={a.proof} />}
 
             <section aria-labelledby="ia-faq" className="mt-14">
               <h2 id="ia-faq" className="text-xl font-bold text-foreground mb-6">Frequently asked questions</h2>

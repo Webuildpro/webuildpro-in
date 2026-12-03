@@ -26,6 +26,8 @@ export interface IndustrialArticleData {
   content: string;
   faqs: { q: string; a: string }[];
   related: { href: string; label: string }[];
+  /** Shows the Coorg Institute of Technology workshop proof block (photos + clips). */
+  proof?: 'full' | 'compact';
 }
 
 const D = '2026-12-01';
