@@ -86,7 +86,7 @@ export default function IeeeProjectMakersBangalorePage() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               IEEE Project Makers in Bangalore (2026): Who Actually Builds Working Projects?
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: October 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               Looking for a trusted IEEE project maker in Bangalore? WEBUILDPRO, based in Peenya, Bengaluru, builds
               fully working IEEE 2026 final year projects for ECE, CSE, EEE, AI-ML, Mechanical, and Civil students —

@@ -23,6 +23,7 @@ const SLUG = 'final-year-project-ideas-for-aeronautical';
 const PAGE_TITLE = 'Final Year Projects for Aeronautical Engineering (2026): 17 Ideas';
 const PAGE_DESCRIPTION = '17 final year project ideas for Aeronautical Engineering students in Bangalore: CFD, composites, UAV, propulsion, avionics, with simulation & report support.';
 const PAGE_DATE = '2026-10-01';
+const PAGE_MODIFIED = '2026-12-04';
 const WA_BASE = 'https://wa.me/919538208573?text=';
 
 function FinalYearProjectCard({ title, description, techStack, difficulty }: { title: string; description: string; techStack: string; difficulty: 'Intermediate' | 'Advanced' }) {
@@ -54,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'article', title: PAGE_TITLE, description: PAGE_DESCRIPTION,
     url: `${BASE_URL}/blog/${SLUG}`, siteName: 'WeBuildPro',
-    publishedTime: PAGE_DATE, modifiedTime: PAGE_DATE,
+    publishedTime: PAGE_DATE, modifiedTime: PAGE_MODIFIED,
     authors: ['WeBuildPro Bangalore'],
     images: [{ url: `${BASE_URL}/og/final-year-projects-aeronautical.jpg`, width: 1200, height: 630, alt: PAGE_TITLE }],
   },
@@ -84,7 +85,7 @@ export default function AeronauticalFinalYearProjectsPage() {
       ]} />
       <BlogPostingJsonLd
         headline={PAGE_TITLE} description={PAGE_DESCRIPTION}
-        slug={SLUG} datePublished={PAGE_DATE} dateModified={PAGE_DATE}
+        slug={SLUG} datePublished={PAGE_DATE} dateModified={PAGE_MODIFIED}
       />
       <LazyPageExtras />
       <Header />

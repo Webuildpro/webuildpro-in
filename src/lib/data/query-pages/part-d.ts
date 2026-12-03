@@ -10,7 +10,7 @@ export const queryPartD: BlogArticle[] = [
     description:
       'Simple mini projects for ECE students with low cost: 18 budget builds using common parts, where to save on components, and what not to cheap out on.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'ECE', 'Low Cost', 'Electronics'],
     content: `
@@ -90,7 +90,7 @@ ${CTA}
     description:
       'Mini project ideas for 3rd year CSE students with a week by week plan, from idea and database design to testing, report and viva, so you finish before the deadline.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'CSE', '3rd Year', 'Project Plan'],
     content: `
@@ -175,7 +175,7 @@ ${CTA}
     description:
       'Final year projects for computer science in Python: 20 ideas with libraries, dataset types and the results to report, from machine learning to Flask and Django apps.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Final Year Projects', 'Python', 'Computer Science', 'Machine Learning'],
     content: `
@@ -269,7 +269,7 @@ ${CTA}
     description:
       'Mini project ideas for college students in computer science that solve real campus problems: attendance, notes, events, mess, transport and more, with build tips.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '7 min read',
     tags: ['Mini Projects', 'Computer Science', 'College', 'Campus'],
     content: `
@@ -352,7 +352,7 @@ ${CTA}
     description:
       'Final year project ideas for computer science students in Android: 20 app ideas with Kotlin or Flutter, backend choices, key features and what to demonstrate in the viva.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Final Year Projects', 'Android', 'Computer Science', 'Mobile App'],
     content: `

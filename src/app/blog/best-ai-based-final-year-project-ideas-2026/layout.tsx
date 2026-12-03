@@ -8,6 +8,7 @@ const PAGE_TITLE = 'Best AI-Based Final Year Project Ideas (2026)';
 const PAGE_DESCRIPTION =
   '30+ best AI projects & AI-based final year project ideas for 2026 — machine learning, deep learning, computer vision & generative AI. Built by WEBUILDPRO Bangalore. WhatsApp 9538208573.';
 const PAGE_DATE = '2026-08-07';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['Chyavan'],
     images: [
       {
@@ -48,7 +49,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <BlogPostingJsonLd
         headline="Best AI-Based Final Year Project Ideas (2026)"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />

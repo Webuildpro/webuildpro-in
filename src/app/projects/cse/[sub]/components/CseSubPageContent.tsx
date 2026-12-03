@@ -160,7 +160,7 @@ export default function CseSubPageContent({ entry, siblings }: Props) {
               {entry.keyword}
             </h1>
             <p className="text-xs text-muted-foreground mb-5">
-              Last updated: August 2026
+              Last updated: December 2026
             </p>
             <p className="text-muted-foreground leading-relaxed text-base sm:text-lg mb-8 max-w-3xl">
               {entry.intro}

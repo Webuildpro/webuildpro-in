@@ -21,6 +21,7 @@ const FAQS = [
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'final-year-project-ideas-for-ise';
 const PAGE_DATE = '2026-10-01';
+const PAGE_MODIFIED = '2026-12-04';
 const WA_BASE = 'https://wa.me/919538208573?text=';
 
 const PAGE_TITLE = 'Final Year Projects for ISE: 36 Project Ideas (2026)';
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['WeBuildPro'],
     images: [
       {
@@ -140,7 +141,7 @@ export default function ISEFinalYearProjectsPage() {
         headline={PAGE_TITLE}
         description={PAGE_DESCRIPTION}
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         image={`${BASE_URL}/og/final-year-projects-ise.jpg`}
       />
       <LazyPageExtras />
@@ -190,7 +191,7 @@ export default function ISEFinalYearProjectsPage() {
               Final Year Projects for ISE Students: 36 Project Ideas (2026)
             </h1>
             <p className="text-muted-foreground mb-6 text-sm">
-              By <span className="font-medium text-foreground">WeBuildPro</span> &nbsp;·&nbsp; Updated October 2026 &nbsp;·&nbsp; 14 min read
+              By <span className="font-medium text-foreground">WeBuildPro</span> &nbsp;·&nbsp; Updated December 2026 &nbsp;·&nbsp; 14 min read
             </p>
 
             <p className="text-muted-foreground mb-6">

@@ -16,6 +16,7 @@ const PAGE_TITLE = 'Mini Project Ideas: Mechanical, EEE & Civil (2026)';
 const PAGE_DESCRIPTION =
   'Simple, working mini project ideas for Mechanical, EEE and Civil students in Bangalore. 1st–6th sem builds with fabrication & guidance. Online & offline.';
 const PAGE_DATE = '2026-08-03';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['WEBUILDPRO India'],
     images: [
       {
@@ -106,7 +107,7 @@ export default function MiniProjectIdeasMechanicalEEECivilPage() {
       <BlogPostingJsonLd
         headline="Mini Project Ideas: Mechanical, EEE & Civil (2026)"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />
@@ -158,7 +159,7 @@ export default function MiniProjectIdeasMechanicalEEECivilPage() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               Mini Project Ideas for Mechanical, EEE &amp; Civil Students (2026)
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: August 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               Simple, working mini project ideas for Mechanical, EEE and Civil students in Bangalore. 1st–6th sem
               builds with fabrication &amp; guidance. Online &amp; offline.

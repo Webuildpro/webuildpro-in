@@ -12,12 +12,12 @@ export const topicArticles: BlogArticle[] = [
   // ─── Cluster: diploma final year projects (100–1K/mo) ───
   {
     slug: 'diploma-final-year-projects',
-    title: 'Diploma Final Year Projects (2026): 24 Ideas for ECE, EEE, Mechanical & CS',
-    seoTitle: 'Diploma Final Year Projects (2026): 24 Project Ideas',
+    title: 'Diploma Final Year Projects (2026–27): 32 Ideas for ECE, EEE, Mechanical & CS',
+    seoTitle: 'Diploma Final Year Projects (2026–27): 32 Project Ideas',
     description:
-      '24 diploma final year project ideas for Electronics, Electrical, Mechanical and CS students, with components, difficulty and cost. WEBUILDPRO, Bangalore.',
+      '32 diploma final year projects for ECE, EEE, Mechanical & Computer Science students — simple, working, low-cost ideas with components. Built & tested in Bangalore, delivered across India.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Diploma Projects', 'Polytechnic', 'Final Year Projects', 'Bangalore'],
     content: `
@@ -86,6 +86,23 @@ Most diploma projects fall between ₹3,500 and ₹10,000 including components, 
 - Viva walkthrough — we explain every component until you can defend it
 - Online delivery pan-India (hardware couriered) or pick-up in Bangalore
 
+## New diploma project ideas for 2026–27
+
+Eight new diploma final year projects that are low-cost, reliable on demo day and easy to explain:
+
+| Project | Branch | Main parts |
+| --- | --- | --- |
+| Automatic Side-Stand Retrieval for Bikes | Mechanical | Gear/lever mechanism |
+| Pedal-Powered Water Pump | Mechanical | Chain drive, reciprocating pump |
+| Solar Grass Cutter | Mechanical / EEE | Solar panel, DC motor, blade |
+| Automatic Street Light with LDR & Fault Alert | EEE | LDR, relay, GSM |
+| Smart Dustbin with Auto-Lid & Fill Alert | ECE | Ultrasonic, servo, ESP8266 |
+| Fire-Fighting Robot | ECE | Flame sensors, pump, motors |
+| Library Book Tracking with RFID | Computer Science | RFID, Arduino, PC app |
+| Canteen Token & Order App | Computer Science | Python/PHP, MySQL |
+
+Diploma projects are judged mostly on a working model and how clearly you explain it, so pick something you can demonstrate in under three minutes.
+
 **Related reading:**
 - [Mini project ideas for ECE students](/blog/mini-project-ideas-ece-2026)
 - [IoT based mini projects](/blog/iot-based-mini-projects)
@@ -93,6 +110,7 @@ Most diploma projects fall between ₹3,500 and ₹10,000 including components, 
 - [Final year projects in Bangalore](/final-year-projects-bangalore)
     `.trim(),
     faqs: [
+      { q: 'Which project is best for diploma final year?', a: 'For diploma final year, simple working models score best: a solar grass cutter or pedal-powered pump for Mechanical, an automatic street light with fault alert for EEE, a smart dustbin or fire-fighting robot for ECE, and an RFID library tracker for Computer Science.' },
       { q: 'Which is the best diploma final year project for ECE students?', a: 'For diploma ECE, projects with a visible output and a clear sensor-to-action chain score best: RFID attendance with SMS, vehicle accident alert with GPS, or a fire-fighting robot. They are simple to demonstrate and easy to explain in viva.' },
       { q: 'How much does a diploma final year project cost in Bangalore?', a: 'Most diploma final year projects cost between ₹3,500 and ₹10,000 including components. Software-only projects are cheaper; mechanical fabrication projects (pneumatic, hydraulic) cost more. WEBUILDPRO gives a fixed quote before starting.' },
       { q: 'How long does it take to build a diploma project?', a: 'A typical diploma project takes 1 to 3 weeks to build and test, plus a few days for the report and PPT. Start at least 4 weeks before your first review.' },
@@ -104,12 +122,12 @@ Most diploma projects fall between ₹3,500 and ₹10,000 including components, 
   // ─── Cluster: BCA final year projects (100–1K/mo) ───
   {
     slug: 'bca-final-year-projects',
-    title: 'BCA Final Year Projects (2026): 22 Ideas with Source Code',
-    seoTitle: 'BCA Final Year Projects (2026): 22 Ideas with Source Code',
+    title: 'BCA Final Year Projects (2026–27): Topics with Source Code',
+    seoTitle: 'BCA Final Year Projects (2026–27): Topics & Source Code',
     description:
-      '22 BCA final year project ideas for 2026 — web, Python, Java, Android and AI projects with tech stack and difficulty. Source code, report and viva support from WEBUILDPRO, Bangalore.',
+      'BCA final year project topics for 2026–27 — web, Python, Java, Android & AI projects with source code, report and viva prep. BCA minor project ideas too. WEBUILDPRO Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['BCA Projects', 'Final Year Projects', 'Source Code', 'Python', 'Web Development'],
     content: `
@@ -170,6 +188,21 @@ Pick a project that has real users (students, shopkeepers, clinics), at least 3�
 
 BCA projects at WEBUILDPRO typically cost ₹3,500–₹12,000 depending on scope. See the [cost guide](/blog/final-year-project-cost-bangalore-2026) for details.
 
+## New BCA project topics for 2026–27
+
+BCA final year project topics that colleges are accepting this year, with a modern feature that makes each stand out:
+
+| Topic | Stack | Modern feature |
+| --- | --- | --- |
+| Online Exam System | PHP/Laravel, MySQL | AI-generated question bank |
+| Hostel Management System | Django, PostgreSQL | QR-based attendance |
+| E-Commerce Store for Local Shops | MERN | UPI payment flow (test mode) |
+| Job Portal with Resume Matching | Python, Flask | Skill-match score |
+| Blood Bank Finder | Android (Kotlin), Firebase | Live donor location |
+| Event Ticketing System | Java Spring Boot | QR ticket check-in |
+| Personal Finance Tracker | Flutter, SQLite | Spending insights chart |
+| College Chatbot | Python, RAG | Answers from college PDFs |
+
 **Related reading:**
 - [MCA final year projects](/blog/mca-final-year-projects)
 - [Python projects for final year](/blog/python-projects-for-final-year)
@@ -177,6 +210,7 @@ BCA projects at WEBUILDPRO typically cost ₹3,500–₹12,000 depending on scop
 - [CSE & BCA projects in Bangalore](/projects/cse)
     `.trim(),
     faqs: [
+      { q: 'What are the best BCA final year project topics for 2026–27?', a: 'Strong BCA final year project topics for 2026–27 include an online exam system with an AI question bank, a job portal with resume matching, a college chatbot that answers from college PDFs, a hostel management system with QR attendance and a blood bank finder app.' },
       { q: 'Which language is best for a BCA final year project?', a: 'Python and PHP/MySQL are the safest choices for BCA final year projects — both are easy to set up for the demo and easy to explain in viva. Choose MERN or Flutter if you want a project that also strengthens your placement profile.' },
       { q: 'Do BCA final year projects come with source code?', a: 'Yes. WEBUILDPRO delivers the full source code, sets it up on your laptop, and walks you through every module so you can explain and modify it during viva.' },
       { q: 'How many modules should a BCA project have?', a: 'Aim for 3 to 5 modules with at least two user roles (for example admin and user). That gives enough depth for the report and a confident live demo.' },
@@ -193,7 +227,7 @@ BCA projects at WEBUILDPRO typically cost ₹3,500–₹12,000 depending on scop
     description:
       '20 MCA final year project ideas for 2026: full-stack, cloud, AI/ML, cybersecurity and DevOps, with source code and viva support from WEBUILDPRO, Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['MCA Projects', 'Final Year Projects', 'Full Stack', 'AI/ML', 'Cloud'],
     content: `
@@ -269,12 +303,12 @@ MCA projects typically cost ₹8,000–₹20,000 depending on scope. Get a fixed
   // ─── Cluster: python projects for final year (100–1K) + python mini projects (1K–10K) ───
   {
     slug: 'python-projects-for-final-year',
-    title: 'Python Projects for Final Year (2026): 25 Mini & Major Project Ideas',
-    seoTitle: 'Python Projects for Final Year (2026): 25 Ideas',
+    title: 'Python Projects for Final Year (2026–27): 33 Mini & Major Project Ideas',
+    seoTitle: 'Python Projects for Final Year (2026–27): 33 Ideas',
     description:
-      '25 Python project ideas for final year and mini projects: AI/ML, computer vision, Django/Flask apps and automation, with libraries and source code support.',
+      '33 Python projects for final year & mini projects — AI agents, LLM/RAG, computer vision, Django & Flask apps with source code. Built and explained by WEBUILDPRO Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Python Projects', 'Python Mini Projects', 'Final Year Projects', 'Machine Learning'],
     content: `
@@ -338,6 +372,27 @@ Below are 25 Python project ideas split into **Python mini projects** (2–4 wee
 
 WEBUILDPRO delivers Python projects with full source code, setup on your laptop, report, PPT and a viva walkthrough. Mini projects start around ₹3,500; final year projects typically cost ₹8,000–₹15,000.
 
+## New Python project ideas for 2026–27
+
+Python final year projects that use large language models, agents and real-time computer vision are what examiners want to see now. Eight new ideas added this year:
+
+| Project | Libraries / stack | Difficulty |
+| --- | --- | --- |
+| College Notes Chatbot with RAG | LangChain, FAISS, Streamlit | Medium |
+| AI Agent that Books Lab Slots and Sends Reminders | LangGraph, Google Calendar API | Hard |
+| Resume Screener with Explainable Scores | spaCy, sentence-transformers, Flask | Medium |
+| Real-Time Helmet & Triple-Riding Detection | YOLOv8, OpenCV | Hard |
+| Deepfake Image Detector | PyTorch, EfficientNet | Hard |
+| Voice-Based Expense Tracker | Whisper, SQLite, Streamlit | Easy |
+| Stock Sentiment Dashboard from News | BeautifulSoup, FinBERT, Plotly | Medium |
+| Smart Attendance with Face Recognition + Liveness | face_recognition, OpenCV, Django | Medium |
+
+## Python mini project vs major project — how to scope it
+
+- **Mini project (3rd–6th sem):** one clear feature, one dataset or API, a simple Streamlit or Tkinter UI. Two to four weeks.
+- **Major / final year project:** a complete system — data pipeline, model or core logic, a web front end, a database and measured results. Three to five months.
+- **Same idea, two sizes:** a face-recognition attendance script is a mini project; adding liveness detection, a Django admin panel and accuracy reports makes it a major project.
+
 **Related reading:**
 - [Machine learning projects for final year](/blog/machine-learning-projects-for-final-year)
 - [Mini project ideas for CSE students](/blog/mini-project-ideas-cse-2026)
@@ -345,6 +400,8 @@ WEBUILDPRO delivers Python projects with full source code, setup on your laptop,
 - [Final year projects for CSE](/blog/final-year-project-ideas-for-cse)
     `.trim(),
     faqs: [
+      { q: 'Which Python project is best for final year in 2027?', a: 'Projects that use LLMs or agents (RAG chatbots, task-automating agents) and real-time computer vision (YOLO-based detection) are the strongest Python picks for 2026–27, because they are current, have measurable results and are easy to demo.' },
+      { q: 'Is Python enough for a final year project?', a: 'Yes. Python covers the model, the back end (Django, Flask or FastAPI) and even a quick UI (Streamlit). Add a database and measured results, and it is a complete final year project.' },
       { q: 'Which Python project is best for a final year student?', a: 'Computer vision and ML projects with a live demo work best — face recognition attendance, driver drowsiness detection, or crop disease detection. They are visual, practical and easy to defend in viva.' },
       { q: 'What are some easy Python mini projects?', a: 'Good beginner Python mini projects include an expense tracker with charts, a password manager with encryption, a weather app using an API, a quiz game with leaderboard, and a URL shortener in Flask.' },
       { q: 'Do I get source code for Python projects?', a: 'Yes. WEBUILDPRO delivers full source code, sets it up on your laptop and explains every module so you can modify and defend it.' },
@@ -361,7 +418,7 @@ WEBUILDPRO delivers Python projects with full source code, setup on your laptop,
     description:
       '20 machine learning project ideas for final year, each with dataset, algorithm and metric. Healthcare, finance, NLP and vision, built by WEBUILDPRO, Bangalore.',
     datePublished: UPDATED,
-    dateModified: '2026-11-24',
+    dateModified: '2026-12-04',
     readTime: '13 min read',
     tags: ['Machine Learning Projects', 'AI Projects', 'Final Year Projects', 'Python'],
     content: `
@@ -475,12 +532,12 @@ ML final year projects typically cost ₹8,000–₹18,000 depending on dataset 
   // ─── Cluster: iot projects for final year / for engineering students (100–1K each) ───
   {
     slug: 'iot-projects-for-final-year',
-    title: 'IoT Projects for Final Year Engineering Students (2026): 22 Ideas',
-    seoTitle: 'IoT Projects for Final Year Students (2026): 22 Ideas',
+    title: 'IoT Projects for Final Year Engineering Students (2026–27): 30 Ideas',
+    seoTitle: 'IoT Projects for Final Year (2026–27): 30 Ideas',
     description:
-      '22 IoT project ideas for final year students: ESP32, Raspberry Pi and LoRa builds for healthcare, agriculture and smart city. WEBUILDPRO, Bangalore.',
+      '30 IoT projects for final year ECE, EEE, CSE & Mechanical — ESP32, LoRa, Blynk, MQTT & AIoT ideas with components and difficulty. Working IoT projects built in Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['IoT Projects', 'Final Year Projects', 'ESP32', 'Raspberry Pi', 'ECE', 'EEE'],
     content: `
@@ -545,6 +602,28 @@ The ideas below are grouped by domain. Each lists the main controller and connec
 
 Final year IoT projects at WEBUILDPRO typically cost ₹12,000–₹20,000 with hardware, depending on sensors, PCB and app. Every project is tested in our Peenya lab before handover.
 
+## New IoT final year projects for 2026–27 (AIoT and LoRa)
+
+The 2026–27 shift in IoT projects is towards AIoT — devices that sense, decide and act locally — and long-range, low-power networks. Eight new additions:
+
+| Project | Stack | Branch fit |
+| --- | --- | --- |
+| AIoT Crop Disease Camera with Spray Alert | ESP32-CAM, TFLite, Blynk | ECE / CSE |
+| LoRaWAN Smart Farm with Solar Node | LoRa, soil NPK, solar | ECE / EEE |
+| Predictive Maintenance for Motors | Vibration + current sensing, MQTT, ML | EEE / Mech |
+| Smart Parking with Live Slot Map | Ultrasonic/IR, ESP32, web dashboard | CSE / ECE |
+| Cold-Chain Vaccine Box Monitor | DS18B20, GSM, GPS | ECE |
+| Gas Leak Shut-Off with Auto Exhaust | MQ-6, servo valve, fan, app | Mech / ECE |
+| Women Safety Wearable with Live Location | ESP32, GPS, SOS button | ECE / CSE |
+| Smart Classroom Energy Saver | PIR, mmWave, relay, dashboard | EEE |
+
+## Which IoT platform to use
+
+- **Blynk:** fastest phone app + email alerts; ideal for demos.
+- **ThingSpeak:** free charts and MATLAB analysis; good for data-heavy projects.
+- **MQTT + Node-RED:** the most "industrial" choice; strong for EEE and IIoT projects.
+- **Firebase:** best when you also build your own Android or web app.
+
 **Related reading:**
 - [IoT product development company in Bangalore](/blog/iot-product-development-company-bangalore)
 - [IoT projects in Bangalore](/blog/iot-projects-in-bangalore-2026)
@@ -553,6 +632,8 @@ Final year IoT projects at WEBUILDPRO typically cost ₹12,000–₹20,000 with 
 - [Final year projects for ECE](/blog/final-year-project-ideas-for-ece)
     `.trim(),
     faqs: [
+      { q: 'What are the latest IoT projects for final year 2027?', a: 'The latest IoT projects for 2026–27 are AIoT and long-range ideas: an AI crop-disease camera with spray alerts, LoRaWAN smart farms, motor predictive maintenance, cold-chain vaccine monitoring and smart parking with a live slot map.' },
+      { q: 'Which IoT platform is best for a final year project?', a: 'Blynk is fastest for a phone app and alerts, ThingSpeak is best for charts and analysis, MQTT with Node-RED looks most industrial, and Firebase suits projects with your own app. Choose based on what you want to demonstrate.' },
       { q: 'Which IoT project is best for final year engineering?', a: 'Strong final year IoT projects go beyond a single sensor and dashboard — for example a LoRa farm monitoring network, remote patient monitoring with alerts, or machine health monitoring with edge ML.' },
       { q: 'Is ESP32 or Raspberry Pi better for an IoT project?', a: 'Use ESP32 for most sensor-based IoT projects because it has Wi-Fi and Bluetooth built in and runs on low power. Use Raspberry Pi when you need a camera, machine learning or a local server.' },
       { q: 'How much does an IoT final year project cost?', a: 'IoT final year projects at WEBUILDPRO typically cost ₹12,000–₹20,000 including hardware, depending on sensors, PCB and mobile app requirements.' },
@@ -564,12 +645,12 @@ Final year IoT projects at WEBUILDPRO typically cost ₹12,000–₹20,000 with 
   // ─── Cluster: embedded systems projects for final year (100–1K) ───
   {
     slug: 'embedded-systems-projects-for-final-year',
-    title: 'Embedded Systems Projects for Final Year (2026): 20 Ideas',
-    seoTitle: 'Embedded Systems Projects for Final Year (2026): 20 Ideas',
+    title: 'Embedded Systems Projects for Final Year (2026–27): 28 Ideas',
+    seoTitle: 'Embedded Systems Projects (2026–27): 28 Final Year Ideas',
     description:
-      '20 embedded systems project ideas for final year ECE, EEE and CSE students — STM32, ARM, ESP32, RTOS and custom PCB projects with difficulty levels. Built and tested in Bangalore by WEBUILDPRO.',
+      '28 embedded systems projects for final year ECE, EEE & CSE — STM32, ESP32, RTOS, TinyML, CAN & custom PCB embedded projects with difficulty levels. Built & tested in Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Embedded Systems', 'Final Year Projects', 'ECE', 'STM32', 'RTOS'],
     content: `
@@ -632,6 +713,28 @@ The strongest projects use a microcontroller beyond Arduino (STM32, ESP32 with F
 
 Embedded final year projects typically cost ₹12,000–₹20,000; advanced PCB or automotive projects can go higher. See also our [embedded systems projects in Bangalore](/projects/ece/embedded-systems-projects-in-bangalore) page.
 
+## New embedded projects for 2026–27: edge AI and connected devices
+
+Panels in 2026–27 are rewarding embedded projects that run intelligence on the device itself instead of sending everything to the cloud. These eight are new additions to our list and are the strongest picks if you want your project to look current:
+
+| Project | Platform / protocol | Difficulty |
+| --- | --- | --- |
+| TinyML Keyword Spotting Door Lock | ESP32-S3, TensorFlow Lite Micro | Hard |
+| Vibration-Based Motor Fault Detection (edge ML) | STM32, MPU6050, Edge Impulse | Hard |
+| mmWave Radar Fall Detector for Elderly Care | HLK-LD2410, ESP32, alerts | Medium |
+| LoRa Water-Level Network for Villages | STM32/ESP32, SX1276 LoRa | Medium |
+| Smart Helmet with Crash Detection & SOS | Accelerometer, GPS, GSM | Medium |
+| Matter-Compatible Smart Switch | ESP32-C6, Thread/Matter | Hard |
+| Battery-Swapping Station Controller | STM32, CAN, RFID | Hard |
+| OTA-Updatable Industrial Sensor Node | ESP32, MQTT, OTA firmware | Medium |
+
+## How to make an embedded project stand out in the viva
+
+- **Show the architecture, not just the board.** A block diagram with interrupts, timers and communication buses explains your design in one slide.
+- **Measure something.** Response time in milliseconds, current draw in sleep mode, detection accuracy — numbers turn a demo into an engineering result.
+- **Go one level below Arduino.** Even if you prototype on Arduino, porting the final version to STM32 or ESP-IDF shows register-level understanding.
+- **Plan a failure case.** Examiners like asking "what happens if the sensor fails?" — a watchdog timer or fallback mode is an easy, strong answer.
+
 **Related reading:**
 - [PCB design & manufacturing in Bangalore](/blog/pcb-design-and-manufacturing-bangalore)
 - [IoT product development company in Bangalore](/blog/iot-product-development-company-bangalore)
@@ -641,6 +744,8 @@ Embedded final year projects typically cost ₹12,000–₹20,000; advanced PCB 
 - [Final year projects for EEE](/blog/final-year-project-ideas-for-eee)
     `.trim(),
     faqs: [
+      { q: 'What are the best embedded systems projects for 2027?', a: 'For 2026–27 the strongest embedded projects combine a microcontroller with on-device intelligence or long-range connectivity — TinyML keyword spotting, edge-ML motor fault detection, mmWave radar fall detection and LoRa sensor networks. They are current, demonstrable in minutes and easy to defend in a viva.' },
+      { q: 'Can CSE students do an embedded systems project?', a: 'Yes. CSE students can take the firmware, RTOS and edge-AI side (for example a TinyML or OTA-update project) while using ready modules for the hardware. WEBUILDPRO supplies the tested hardware so CSE teams can focus on the software and results.' },
       { q: 'Which microcontroller is best for an embedded final year project?', a: 'STM32 (ARM Cortex-M) is the strongest choice for a final year embedded project because it shows you can work beyond Arduino. ESP32 with FreeRTOS is a good alternative when you also need Wi-Fi or Bluetooth.' },
       { q: 'Is Arduino acceptable for an embedded systems final year project?', a: 'It is acceptable for simpler projects, but panels value register-level understanding, RTOS use or a custom PCB. Use Arduino for prototyping and move to STM32 or ESP32 for the final build if you can.' },
       { q: 'What protocols should I know for embedded systems viva?', a: 'Be ready to explain I2C, SPI and UART, plus CAN if your project is automotive. Also know how interrupts, timers and PWM work in your chosen microcontroller.' },
@@ -651,12 +756,12 @@ Embedded final year projects typically cost ₹12,000–₹20,000; advanced PCB 
   // ─── Cluster: arduino projects for engineering students (100–1K) ───
   {
     slug: 'arduino-projects-for-engineering-students',
-    title: 'Arduino Projects for Engineering Students (2026): 24 Mini & Final Year Ideas',
-    seoTitle: 'Arduino Projects for Engineering Students (2026): 24 Ideas',
+    title: 'Arduino Projects for Engineering Students (2026–27): 32 Mini & Final Year Ideas',
+    seoTitle: 'Arduino Projects for Engineering Students (2026–27): 32 Ideas',
     description:
-      '24 Arduino project ideas for engineering students — beginner mini projects to final year builds, with components and difficulty. Kits, code and viva support from WEBUILDPRO, Bangalore.',
+      '32 Arduino projects for engineering students — mini projects and final year ideas with sensors, IoT (ESP-01/ESP32), LCD & motors. Working Arduino projects with code, built in Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Arduino Projects', 'Mini Projects', 'Final Year Projects', 'ECE', 'EEE'],
     content: `
@@ -714,6 +819,21 @@ For a final year project, combine Arduino with something extra — a mobile app,
 
 Arduino mini projects at WEBUILDPRO start around ₹3,500; final year Arduino projects typically cost ₹10,000–₹15,000 with hardware. Delivered pan-India or in person in Bangalore.
 
+## New Arduino project ideas for 2026–27
+
+Eight new Arduino projects added this year — each runs on an Arduino Uno (with an ESP-01 or ESP32 where IoT is needed) and uses an I2C LCD for on-board readout:
+
+| Project | Key parts | Use as |
+| --- | --- | --- |
+| Earthquake Detector with App Alert | Accelerometer, buzzer, ESP-01 | Mini / final year |
+| Smart Solar Panel Cleaner | Servo/wiper, pump, LDR | Final year |
+| Driver Drowsiness Alarm | Eye-blink IR sensor, buzzer, relay | Mini project |
+| Footstep Power Generation Meter | Piezo array, voltage sensor | Mini / final year |
+| Smart Farm Monitor with Timed Pump | DHT11, soil sensor, relay | Final year |
+| Automatic Medicine Reminder Box | RTC, buzzer, servo lids | Mini project |
+| Seed-Sowing Bluetooth Rover | HC-05, motor driver, servo | Final year |
+| Windmill Voltage & Power Logger | Voltage sensor, LCD, IoT | Mini project |
+
 **Related reading:**
 - [Instant / fast prototyping in Bangalore](/blog/instant-prototyping-bangalore)
 - [Diploma final year projects](/blog/diploma-final-year-projects)
@@ -722,6 +842,7 @@ Arduino mini projects at WEBUILDPRO start around ₹3,500; final year Arduino pr
 - [Mini projects in Bangalore](/mini-projects)
     `.trim(),
     faqs: [
+      { q: 'Is Arduino good for a final year engineering project?', a: 'Yes, if the project solves a real problem and includes IoT, measured results or a mechanical build. Arduino with an ESP module and an LCD readout is a reliable, explainable choice for ECE, EEE and Mechanical final year projects.' },
       { q: 'Is Arduino good enough for a final year engineering project?', a: 'Yes, if you add depth: a GSM/GPS module, a mobile app, a control algorithm such as PID, or a custom enclosure. A plain starter-kit project is better suited to a mini project.' },
       { q: 'Which Arduino board should engineering students buy?', a: 'Start with an Arduino Uno for learning. Use a Nano for compact builds, a Mega when you need more pins, and switch to ESP32 when your project needs Wi-Fi or Bluetooth.' },
       { q: 'How much does an Arduino project cost?', a: 'Arduino mini projects start around ₹3,500 with components. Final year Arduino projects typically cost ₹10,000–₹15,000 with hardware, report and PPT.' },
@@ -745,7 +866,7 @@ const folderPage = (
   title,
   description,
   datePublished,
-  dateModified: UPDATED,
+  dateModified: '2026-12-04',
   readTime: '10 min read',
   tags,
   content: description,

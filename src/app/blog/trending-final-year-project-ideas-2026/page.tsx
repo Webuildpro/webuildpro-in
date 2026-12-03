@@ -18,7 +18,7 @@ const PAGE_TITLE = 'Trending Final Year Project Ideas 2026 (AI, IoT, Drones)';
 const PAGE_DESCRIPTION =
   '50+ trending final year project ideas for 2026 across AI/ML, IoT, robotics, drones, embedded & blockchain. Built and tested in Bangalore — online & offline.';
 const PAGE_DATE = '2026-08-03';
-const PAGE_MODIFIED = '2026-11-24';
+const PAGE_MODIFIED = '2026-12-04';
 
 const faqs = [
   { q: 'Which final year project topic is trending in 2026?', a: 'AI and ML (computer vision, RAG chatbots, generative AI), IoT with edge processing, drones and robotics, embedded systems on ESP32 and STM32, and blockchain for verification are the topics this page covers. Pick the one that matches your branch and that you can finish.' },
@@ -161,7 +161,7 @@ export default function TrendingFinalYearProjectIdeas2026Page() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               Trending Final Year Project Ideas for 2026 (AI, IoT, Robotics, Drones &amp; More)
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: November 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               50+ trending final year project ideas for 2026 across AI/ML, IoT, robotics, drones, embedded &amp;
               blockchain. Built and tested in Bangalore — online &amp; offline.

@@ -9,6 +9,7 @@ const PAGE_TITLE = 'IoT Based Mini Projects (2026) — Ideas, Steps & Kits';
 const PAGE_DESCRIPTION =
   '30+ IoT based mini projects for engineering students with steps, components & descriptions. Buy working IoT mini projects in Bangalore. WhatsApp +91 95382 08573.';
 const PAGE_DATE = '2026-09-11';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['Chyavan'],
     images: [
       {
@@ -49,7 +50,7 @@ export default function IoTMiniProjectsLayout({ children }: { children: ReactNod
       <BlogPostingJsonLd
         headline="IoT Based Mini Projects (2026) — Ideas, Steps & Kits"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />

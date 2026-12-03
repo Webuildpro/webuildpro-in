@@ -311,7 +311,7 @@ export default function GenerativeAIProjectsPage() {
       <BlogPostingJsonLd
         headline="Generative AI Projects for Final Year (2026)"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-04"
         description="20+ generative AI project ideas for final year with descriptions & steps. Text, image, code & voice GenAI projects built in Bangalore. WhatsApp +91 95382 08573."
         slug={SLUG}
       />
@@ -364,7 +364,7 @@ export default function GenerativeAIProjectsPage() {
               <h1 className="text-3xl sm:text-4xl font-extrabold text-foreground leading-tight mb-3">
                 Generative AI Projects for Final Year Students (2026)
               </h1>
-              <p className="text-xs text-muted-foreground mb-6 font-mono">Last updated: September 2026</p>
+              <p className="text-xs text-muted-foreground mb-6 font-mono">Last updated: December 2026</p>
 
               {/* Mobile TOC toggle */}
               <div className="lg:hidden mb-6">

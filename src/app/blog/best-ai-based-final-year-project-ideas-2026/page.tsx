@@ -101,7 +101,7 @@ export default function AIProjectIdeasPage() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               Best AI-Based Final Year Project Ideas (2026)
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: August 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               30+ best AI projects &amp; AI-based final year project ideas for 2026 — machine learning, deep learning,
               computer vision &amp; generative AI. Built by WEBUILDPRO Bangalore.{' '}

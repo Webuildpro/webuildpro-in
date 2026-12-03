@@ -15,6 +15,7 @@ const SLUG = 'mini-projects-for-aiml';
 const PAGE_TITLE = 'Mini Project Ideas for AIML Students (2026): 15 Simple Projects';
 const PAGE_DESCRIPTION = '15 mini project ideas for AIML students in Bangalore: ML, computer vision, NLP and deep learning projects with expert guidance at WEBUILDPRO.';
 const PAGE_DATE = '2026-10-01';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     siteName: 'WEBUILDPRO',
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['WEBUILDPRO Bangalore'],
     tags: ['AIML mini projects', 'mini projects for AIML', 'AI ML projects Bangalore', 'machine learning mini projects'],
   },
@@ -96,7 +97,7 @@ export default function AimlMiniProjectsPage() {
         description={PAGE_DESCRIPTION}
         slug={SLUG}
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
       />
       <LazyPageExtras />
       <Header />

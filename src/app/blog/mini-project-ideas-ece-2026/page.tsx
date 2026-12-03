@@ -16,12 +16,12 @@ import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'mini-project-ideas-ece-2026';
-const PAGE_TITLE = '30 Mini Project Ideas for ECE Students (2026)';
+const PAGE_TITLE = '30+ Mini Project Ideas for ECE Students (2026–27)';
 const PAGE_DESCRIPTION =
   '30+ simple, working mini project ideas for ECE students in Bangalore. Arduino, IoT, sensors & communication — with source code & guidance. 1st–6th sem.';
 const PAGE_DATE = '2026-08-03';
-const PAGE_MODIFIED = '2026-11-24';
-const PAGE_UPDATED_LABEL = 'November 2026';
+const PAGE_MODIFIED = '2026-12-04';
+const PAGE_UPDATED_LABEL = 'December 2026';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),

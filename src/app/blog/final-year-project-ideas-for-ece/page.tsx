@@ -23,10 +23,11 @@ const FAQS = [
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'final-year-project-ideas-for-ece';
-const PAGE_TITLE = 'Final Year Projects for ECE: 40+ Project Ideas (2026)';
+const PAGE_TITLE = 'ECE Project Ideas (2026–27): 40+ Final Year Projects for ECE Students';
 const PAGE_DESCRIPTION =
-  '40+ final year project ideas for ECE students in 2026 — IoT, Embedded, Robotics, VLSI & Biomedical. Built in Bangalore by WEBUILDPRO, online & offline.';
+  '40+ ECE project ideas for final year students (2026–27) — IoT, embedded, robotics, VLSI, drones & biomedical ECE projects with circuit, code and report. Built in Bangalore.';
 const PAGE_DATE = '2026-08-01';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -37,11 +38,11 @@ export const metadata: Metadata = {
     languages: { 'en-IN': `${BASE_URL}/blog/${SLUG}` },
   },
   openGraph: {
-    title: 'Final Year Project Ideas for ECE (2026) — 40+ Topics',
+    title: 'ECE Project Ideas (2026–27): 40+ Final Year Projects for ECE Students',
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['WEBUILDPRO India'],
     images: [
       {
@@ -119,7 +120,7 @@ export default function ECEProjectIdeasPage() {
       <BlogPostingJsonLd
         headline="Final Year Project Ideas for ECE (2026)"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />
@@ -150,7 +151,7 @@ export default function ECEProjectIdeasPage() {
               Final Year Projects for ECE Students: 40+ Project Ideas (2026)
             </h1>
             <p className="text-muted-foreground text-sm mb-4">
-              Last updated: August 2026
+              Last updated: December 2026
             </p>
             <p className="text-muted-foreground text-base mb-6">{article.description}</p>
             <div className="flex items-center gap-4 text-xs text-muted-foreground font-mono border-t border-border pt-4">

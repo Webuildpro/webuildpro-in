@@ -329,7 +329,7 @@ export default function AgenticAIBlogPage() {
       <BlogPostingJsonLd
         headline="Agentic AI Projects for Final Year (2026)"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-04"
         description="20+ agentic AI project ideas for final year students with descriptions & how-to steps. AI agents, LLM & RAG projects built in Bangalore. WhatsApp +91 95382 08573."
         slug={SLUG}
       />
@@ -415,7 +415,7 @@ export default function AgenticAIBlogPage() {
               <h1 className="text-3xl sm:text-4xl font-extrabold text-foreground leading-tight mb-2">
                 Agentic AI Projects for Final Year Students (2026)
               </h1>
-              <p className="text-sm text-muted-foreground mb-6">Last updated: September 2026</p>
+              <p className="text-sm text-muted-foreground mb-6">Last updated: December 2026</p>
             {/* Quick Answer — answers the search intent in the first 100 words */}
             <div className="bg-card border-l-4 border-primary rounded-lg p-5 mb-8">
               <p className="text-xs font-bold text-primary uppercase tracking-wider mb-2">Quick Answer</p>

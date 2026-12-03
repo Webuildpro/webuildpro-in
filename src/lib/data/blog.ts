@@ -4,6 +4,7 @@ import { simulationArticles } from './simulation-pages';
 import { trendingArticles } from './trending-pages';
 import { industrialArticles } from './industrial-pages';
 import { queryArticles } from './query-pages';
+import { year2027Articles } from './year-2027-pages';
 
 export interface BlogArticle {
   slug: string;
@@ -29,7 +30,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '20+ generative AI project ideas for final year with descriptions & steps. Text, image, code & voice GenAI projects built in Bangalore. WhatsApp +91 95382 08573.',
     datePublished: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Generative AI', 'AI Projects', 'Final Year Projects', 'LLM', 'GPT', 'Bangalore'],
     content: `20+ generative AI project ideas for final year students with descriptions and how-to steps. Text, image, code and voice GenAI projects built and tested in Bangalore by WEBUILDPRO — with source code, documentation and viva walkthrough.`,
@@ -40,7 +41,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '20+ agentic AI project ideas for final year students with descriptions & how-to steps. AI agents, LLM & RAG projects built in Bangalore. WhatsApp +91 95382 08573.',
     datePublished: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-04',
     readTime: '12 min read',
     tags: ['Agentic AI', 'AI Projects', 'Final Year Projects', 'LLM', 'RAG', 'Bangalore'],
     content: `20+ agentic AI project ideas for final year students with descriptions and how-to steps. AI agents, LLM and RAG projects built and tested in Bangalore by WEBUILDPRO — with source code, documentation and viva walkthrough.`,
@@ -52,7 +53,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '50+ IoT final-year project ideas in Bangalore with components, descriptions & cost. WEBUILDPRO, Peenya, delivers fully-built IoT projects for ECE students. WhatsApp +91 95382 08573.',
     datePublished: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-04',
     readTime: '18 min read',
     tags: ['IoT Projects', 'IoT Projects in Bangalore', 'ECE Projects', 'ESP32', 'Arduino', 'Final Year Projects', 'Bangalore'],
     content: `50+ IoT project ideas for ECE final year students in Bangalore. Covers smart home, agriculture, healthcare, industrial IoT and more — with components, cost, and step-by-step build guide. WEBUILDPRO, Peenya, delivers fully built IoT projects with hardware, source code, dashboard and documentation.`,
@@ -63,7 +64,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '30+ IoT based mini projects for engineering students with steps, components & descriptions. Buy working IoT mini projects in Bangalore. WhatsApp +91 95382 08573.',
     datePublished: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-04',
     readTime: '15 min read',
     tags: ['IoT Projects', 'Mini Projects', 'ECE Projects', 'Arduino', 'ESP32', 'Bangalore'],
     content: `30+ IoT based mini projects for engineering students with step-by-step guide, components list and descriptions. Buy ready-made, tested IoT mini projects in Bangalore from WEBUILDPRO — with source code, circuit diagram and documentation.`,
@@ -74,7 +75,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       'Trusted final year engineering project makers in Bangalore for BE, BTech, ME, MTech & Diploma — CSE, ECE, EEE, Mechanical, Civil. Built & tested by WEBUILDPRO. WhatsApp 9538208573.',
     datePublished: '2026-08-07',
-    dateModified: '2026-08-07',
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Project Makers', 'Final Year Projects', 'Engineering Projects', 'Bangalore', 'All Branches'],
     content: `Trusted final year engineering project makers in Bangalore for BE, BTech, ME, MTech & Diploma — CSE, ECE, EEE, Mechanical, Civil. WEBUILDPRO builds every project in-house, tests before delivery, and provides source code, documentation and a viva walkthrough.`,
@@ -85,7 +86,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '30+ best AI projects & AI-based final year project ideas for 2026 — machine learning, deep learning, computer vision & generative AI. Built by WEBUILDPRO Bangalore. WhatsApp 9538208573.',
     datePublished: '2026-08-07',
-    dateModified: '2026-08-07',
+    dateModified: '2026-12-04',
     readTime: '12 min read',
     tags: ['AI Projects', 'Final Year Projects', 'Machine Learning', 'Deep Learning', 'Bangalore'],
     content: `30+ best AI-based final year project ideas for 2026 — computer vision, machine learning, NLP, generative AI and AI+IoT. Built in Bangalore by WEBUILDPRO with trained models, datasets, source code and documentation.`,
@@ -97,7 +98,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       'Find the best IEEE project maker in Bangalore for your 2026 final year. WEBUILDPRO Peenya builds IEEE projects for ECE, CSE, EEE, AI-ML, Mechanical & Civil — source code, docs & viva prep. Call +91 95382 08573.',
     datePublished: '2026-10-10',
-    dateModified: '2026-10-10',
+    dateModified: '2026-12-04',
     readTime: '12 min read',
     tags: ['IEEE Projects', 'Project Makers', 'Bangalore', 'Final Year Projects', 'Peenya'],
     content: `Complete guide to finding the best IEEE project maker in Bangalore — what to look for, red flags to avoid, branch-wise coverage, pricing for 2026, and how WEBUILDPRO in Peenya builds and delivers IEEE projects for ECE, CSE, EEE, AI-ML, Mechanical and Civil students across India.`,
@@ -109,7 +110,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       'Best IEEE project centre in Bangalore for CSE, ECE, EEE, Mechanical & Civil. 2026 IEEE final year projects built, tested & delivered. WhatsApp +91 95382 08573.',
     datePublished: '2026-08-06',
-    dateModified: '2026-08-06',
+    dateModified: '2026-12-04',
     readTime: '14 min read',
     tags: ['IEEE Projects', 'Final Year Projects', 'Bangalore', 'CSE Projects', 'ECE Projects'],
     content: `Complete guide to IEEE projects in Bangalore for 2026 — CSE, ECE, EEE, Mechanical and Civil. WEBUILDPRO designs, builds, tests and delivers IEEE final year projects with working hardware, source code and documentation.`,
@@ -121,7 +122,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '50+ trending final year project ideas for 2026 across AI/ML, IoT, robotics, drones, embedded & blockchain. Built and tested in Bangalore — online & offline.',
     datePublished: '2026-08-03',
-    dateModified: '2026-08-03',
+    dateModified: '2026-12-04',
     readTime: '18 min read',
     tags: ['AI ML Projects', 'IoT Projects', 'Robotics Drones', 'Embedded Projects', 'Blockchain Projects'],
     content: `Trending final year project ideas for 2026 covering AI/ML, IoT, robotics, drones, embedded systems and blockchain. 50+ ideas built and tested in Bangalore by WEBUILDPRO.`,
@@ -133,7 +134,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       'Simple, working mini project ideas for Mechanical, EEE and Civil students in Bangalore. 1st–6th sem builds with fabrication & guidance. Online & offline.',
     datePublished: '2026-08-03',
-    dateModified: '2026-08-03',
+    dateModified: '2026-12-04',
     readTime: '15 min read',
     tags: ['Mechanical Projects', 'EEE Projects', 'Civil Projects', 'Mini Projects'],
     content: `Mini project ideas for Mechanical, EEE and Civil students covering fabrication models, basic electrical circuits and civil study models for 1st–6th semester. Fabricated and delivered in Bangalore by WEBUILDPRO.`,
@@ -144,7 +145,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '30+ simple mini project ideas for CSE students: web, Python, AI/ML and app projects with tech stack, difficulty and semester picks. Updated Nov 2026.',
     datePublished: '2026-08-03',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-04',
     readTime: '13 min read',
     tags: ['CSE Projects', 'Mini Projects', 'Python', 'Web Dev', 'AI ML'],
     content: `Mini project ideas for CSE students covering web development, Python, AI/ML, app development and utility system projects for 1st–6th semester. Built and delivered in Bangalore by WEBUILDPRO.`,
@@ -155,7 +156,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '30+ simple, working mini project ideas for ECE students in Bangalore. Arduino, IoT, sensors & communication — with source code & guidance. 1st–6th sem.',
     datePublished: '2026-08-03',
-    dateModified: '2026-08-03',
+    dateModified: '2026-12-04',
     readTime: '12 min read',
     tags: ['ECE Projects', 'Mini Projects', 'Arduino', 'IoT'],
     content: `Mini project ideas for ECE students covering IoT, Arduino, communication, robotics and power projects for 1st–6th semester. Built and delivered in Bangalore by WEBUILDPRO.`,
@@ -166,13 +167,13 @@ export const blogArticles: BlogArticle[] = [
     seoTitle: '40+ Final Year Project Ideas for ECE (2026)',
     description: 'Explore 40+ final year project ideas for ECE students in 2026 — grouped by domain (IoT, Embedded, Robotics, VLSI, Biomedical & more) with descriptions, tech stack and difficulty. WEBUILDPRO builds these in Bangalore.',
     datePublished: '2026-08-01',
-    dateModified: '2026-08-01',
+    dateModified: '2026-12-04',
     readTime: '14 min read',
     tags: ['ECE Projects', 'Final Year Projects', 'Engineering Bangalore'],
     content: `
 ## Final Year Project Ideas for ECE Students (2026)
 
-**Last updated: August 2026**
+**Last updated: December 2026**
 
 If you are searching for final year project ideas for ECE, you are in the right place. This guide covers 40+ real, buildable Electronics and Communication Engineering projects for 2026 — grouped by domain, with descriptions, technologies used, and why each one is a strong pick for your viva. WEBUILDPRO builds all of these projects for ECE students in Bangalore, both online and offline, with full hardware, firmware, documentation and viva support. Whether you are in VTU, Anna University or any other university, this list will help you find a project that works on demo day and holds up under questioning.
 
@@ -368,7 +369,7 @@ We build all 40+ projects listed above in our Bangalore lab — custom hardware,
     seoTitle: 'How to Choose a Final Year Engineering Project',
     description: 'A practical guide to picking a final year engineering project that works on demo day, survives viva questions and stands out from the crowd — from engineers who build them.',
     datePublished: '2026-01-15',
-    dateModified: '2026-07-01',
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Final Year Projects', 'Engineering Bangalore', 'Project Selection'],
     content: `
@@ -448,7 +449,7 @@ If you need help picking the right project for your branch, timeline and skill l
     seoTitle: 'Final Year Project Cost in Bangalore (2026)',
     description: 'A transparent breakdown of what final year engineering projects actually cost in Bangalore in 2026 — components, fabrication, documentation and what the price difference between centres actually means.',
     datePublished: '2026-02-10',
-    dateModified: '2026-07-01',
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Project Cost', 'Engineering Bangalore', 'Final Year Projects'],
     content: `
@@ -526,7 +527,7 @@ At WEBUILDPRO India in Bangalore, we give you a fixed, itemised quote within 24 
     title: 'IEEE vs Non-IEEE Projects: Which One Should You Pick?',
     description: 'A clear-headed comparison of IEEE and non-IEEE final year engineering projects — what the difference actually means, which universities require which, and how to choose based on your goals.',
     datePublished: '2026-03-05',
-    dateModified: '2026-07-01',
+    dateModified: '2026-12-04',
     readTime: '7 min read',
     tags: ['IEEE Projects', 'Final Year Projects', 'Engineering Bangalore'],
     content: `
@@ -603,7 +604,7 @@ At WEBUILDPRO India in Bangalore, we build both IEEE and non-IEEE projects acros
     seoTitle: 'Hardware Project Timeline: A Realistic Guide',
     description: 'The honest breakdown of how long a hardware engineering project actually takes — from requirements to demo day — and why most students underestimate it by half.',
     datePublished: '2026-04-12',
-    dateModified: '2026-07-01',
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Hardware Projects', 'Project Timeline', 'Engineering Bangalore'],
     content: `
@@ -706,7 +707,7 @@ This is exactly what a good project centre in Bangalore provides. At WEBUILDPRO 
     seoTitle: 'Hardware Prototype Development for Bangalore Startups',
     description: 'A practical guide for Bangalore startup founders on building a hardware prototype without an in-house team: what to outsource, what to keep, traps to avoid.',
     datePublished: '2026-05-08',
-    dateModified: '2026-07-01',
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Hardware Startups', 'Prototyping Bangalore', 'Industrial Prototypes'],
     content: `
@@ -810,7 +811,7 @@ A partner who can answer all of these clearly is worth engaging. One who can't i
     seoTitle: 'Drone Development in India (2026): Rules & Costs',
     description: 'A practical guide to custom drone development in India in 2026 — DGCA regulations, realistic costs, what types of drones are actually buildable, and how to commission a custom drone in Bangalore.',
     datePublished: '2026-06-15',
-    dateModified: '2026-11-24',
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Drone Development', 'Bangalore', 'Industrial Prototypes', 'DGCA'],
     content: `
@@ -922,7 +923,7 @@ WEBUILDPRO India builds custom drones in Bangalore for survey, inspection, agric
     seoTitle: 'Best Project Centre in Bangalore: 2026 Guide',
     description: 'What separates a real engineering project centre in Bangalore from a reseller? Questions to ask before paying, red flags, online vs offline options. 2026 guide.',
     datePublished: '2026-07-10',
-    dateModified: '2026-07-10',
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Best Project Centre in Bangalore', 'Engineering Projects', 'Final Year Projects'],
     content: `
@@ -1015,7 +1016,7 @@ We offer online, offline and hybrid delivery. Every project is tested before it 
     seoTitle: 'Final Year Projects in Bangalore: 2026 Guide',
     description: 'Timelines, cost ranges, IEEE vs non-IEEE, documentation you should get, VTU/Anna University notes. The complete guide to final year projects in Bangalore.',
     datePublished: '2026-07-11',
-    dateModified: '2026-07-11',
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Final Year Projects in Bangalore', 'Engineering Projects', 'VTU Projects'],
     content: `
@@ -1104,7 +1105,7 @@ Read the full guide: [Best Project Centre in Bangalore: How to Actually Choose O
     seoTitle: 'Best CSE & AI-ML Projects in Bangalore',
     description: 'Top computer science and AI/ML final year project ideas in Bangalore — 15+ titles with tech stacks, how to pick one, and where to build it.',
     datePublished: '2026-07-12',
-    dateModified: '2026-07-12',
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Computer Science Projects in Bangalore', 'AI ML Projects', 'CSE Final Year Projects'],
     content: `
@@ -1185,7 +1186,7 @@ WEBUILDPRO builds CSE and AI/ML final year projects in our Peenya lab in Bangalo
     seoTitle: 'Top ECE Final Year Projects in Bangalore',
     description: 'Best electronics and ECE final year project ideas in Bangalore — IoT, embedded, VLSI, communication. What hardware is involved and where to build them.',
     datePublished: '2026-07-13',
-    dateModified: '2026-07-13',
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Electronics Projects in Bangalore', 'ECE Final Year Projects', 'Embedded Systems'],
     content: `
@@ -1263,7 +1264,7 @@ WEBUILDPRO builds ECE final year projects in our Peenya lab in Bangalore. We des
     seoTitle: 'Mechanical Engineering Projects in Bangalore',
     description: 'Top mechanical engineering final year project ideas in Bangalore — fabrication, automation, design. Lead times, what equipment is needed, and where to build them.',
     datePublished: '2026-07-14',
-    dateModified: '2026-11-24',
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Mechanical Projects in Bangalore', 'Mechanical Engineering', 'Final Year Projects'],
     content: `
@@ -1385,7 +1386,7 @@ WEBUILDPRO builds mechanical final year projects in our Peenya lab in Bangalore.
     seoTitle: 'EEE Projects in Bangalore: 2026 Ideas',
     description: 'Best EEE and electrical engineering final year project ideas in Bangalore — power electronics, PLC, EV, solar. What hardware is involved and where to build them.',
     datePublished: '2026-07-15',
-    dateModified: '2026-07-15',
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Electrical Projects in Bangalore', 'EEE Final Year Projects', 'Power Electronics'],
     content: `
@@ -1456,7 +1457,7 @@ WEBUILDPRO builds EEE final year projects in our Peenya lab in Bangalore. We wor
     seoTitle: 'Civil Engineering Projects in Bangalore',
     description: 'Best civil engineering final year project ideas in Bangalore — smart infrastructure, IoT SHM, materials, GIS. What equipment is needed and where to build them.',
     datePublished: '2026-07-16',
-    dateModified: '2026-07-16',
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Civil Projects in Bangalore', 'Civil Engineering', 'Final Year Projects'],
     content: `
@@ -1527,7 +1528,7 @@ WEBUILDPRO builds civil engineering final year projects in our Peenya lab in Ban
     seoTitle: 'Best Engineering Internship Centre in Bangalore',
     description: 'What a real engineering internship should include, online vs in-person, certificates that actually mean something. Best internship centre in Bangalore guide.',
     datePublished: '2026-07-17',
-    dateModified: '2026-07-17',
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Best Internship Centre in Bangalore', 'Engineering Internship', 'Internship for Students'],
     content: `
@@ -1602,7 +1603,7 @@ We offer online, offline and hybrid options. [Apply for the next batch](/interns
     seoTitle: 'Online vs Offline Engineering Projects',
     description: 'Honest comparison of online and offline engineering project delivery in Bangalore. Who each suits, what to expect, and how to choose.',
     datePublished: '2026-07-18',
-    dateModified: '2026-07-18',
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Online Project Centre Bangalore', 'Remote Projects', 'Engineering Projects'],
     content: `
@@ -1687,7 +1688,7 @@ WEBUILDPRO offers all three options. [Get a free quote](/contact) or [browse pro
     seoTitle: 'Final Year Project Price Guide Bangalore 2026',
     description: 'Transparent breakdown of final year project costs in Bangalore in 2026 — cost drivers, price ranges by branch, and how to avoid overpaying.',
     datePublished: '2026-07-19',
-    dateModified: '2026-07-19',
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Final Year Project Cost Bangalore', 'Project Pricing', 'Engineering Projects'],
     content: `
@@ -1762,7 +1763,7 @@ A project that works, that you can defend, and that comes with full documentatio
   },
 ];
 
-blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles, ...trendingArticles, ...industrialArticles, ...queryArticles);
+blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles, ...trendingArticles, ...industrialArticles, ...queryArticles, ...year2027Articles);
 
 export function getBlogArticle(slug: string): BlogArticle | undefined {
   return blogArticles.find((a) => a.slug === slug);

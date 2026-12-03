@@ -60,6 +60,9 @@ const guideLinks = [
   { label: 'Final Year Project Cost', href: '/blog/final-year-project-cost-bangalore-2026' },
   { label: 'Drone Development in India', href: '/blog/drone-development-india-2026' },
   { label: 'Hardware Prototyping for Startups', href: '/blog/startups-bangalore-hardware-prototype' },
+  { label: 'Final Year Project Ideas 2027', href: '/blog/final-year-project-ideas-2027' },
+  { label: 'Mini Project Ideas 2027', href: '/blog/mini-project-ideas-2027' },
+  { label: 'IEEE Projects 2027', href: '/blog/ieee-projects-2027' },
   { label: 'Project FAQ', href: '/faq' },
 ];
 

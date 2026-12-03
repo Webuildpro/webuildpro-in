@@ -87,7 +87,7 @@ export default function EngineeringProjectsYelahanka() {
                 <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
                   Engineering &amp; Final Year Projects in Yelahanka, Bangalore (2026)
                 </h1>
-                <p className="text-xs text-muted-foreground mb-6">Last updated: August 2026</p>
+                <p className="text-xs text-muted-foreground mb-6">Last updated: December 2026</p>
 
                 <p className="text-muted-foreground text-base leading-relaxed mb-6">
                   Searching for <strong className="text-foreground">engineering projects in Yelahanka</strong> or{' '}

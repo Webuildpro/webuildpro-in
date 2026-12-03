@@ -15,6 +15,7 @@ const SLUG = 'mini-projects-for-aeronautical';
 const PAGE_TITLE = 'Mini Project Ideas for Aeronautical Engineering Students (2026): 15 Simple Projects';
 const PAGE_DESCRIPTION = '15 mini project ideas for Aeronautical Engineering students in Bangalore. Aerodynamics, aircraft structures, propulsion, navigation & UAV drone projects with expert guidance at WEBUILDPRO.';
 const PAGE_DATE = '2026-10-01';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     siteName: 'WEBUILDPRO',
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['WEBUILDPRO Bangalore'],
     tags: ['aeronautical mini projects', 'mini projects for aeronautical engineering', 'aerospace projects Bangalore'],
   },
@@ -96,7 +97,7 @@ export default function AeroMiniProjectsPage() {
         description={PAGE_DESCRIPTION}
         slug={SLUG}
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
       />
       <LazyPageExtras />
       <Header />

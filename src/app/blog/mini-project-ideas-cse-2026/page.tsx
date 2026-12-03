@@ -16,13 +16,13 @@ import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'mini-project-ideas-cse-2026';
-const PAGE_TITLE = '30+ Simple Mini Project Ideas for CSE Students (2026)';
-const PAGE_H1 = '30+ Simple Mini Project Ideas for CSE Students (2026)';
+const PAGE_TITLE = 'Mini Project Ideas for CSE Students (2026–27): 30+ Simple & Minor Topics';
+const PAGE_H1 = '30+ Mini Project Ideas for CSE Students (2026–27): Simple, Minor & With Source Code';
 const PAGE_DESCRIPTION =
-  '30+ simple mini project ideas for CSE students: web, Python, AI/ML and app projects with tech stack, difficulty and semester picks. Updated Nov 2026.';
+  '30+ mini project & minor project ideas for CSE students — simple web, Python, AI/ML and app projects with source code, tech stack and semester picks (3rd–6th sem). Updated Dec 2026.';
 const PAGE_DATE = '2026-08-03';
-const PAGE_MODIFIED = '2026-11-24';
-const PAGE_UPDATED_LABEL = 'November 2026';
+const PAGE_MODIFIED = '2026-12-04';
+const PAGE_UPDATED_LABEL = 'December 2026';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),

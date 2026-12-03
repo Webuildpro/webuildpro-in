@@ -10,7 +10,7 @@ export const queryPartA: BlogArticle[] = [
     description:
       '25 mini project ideas for CSE students in 3rd year with tech stack, difficulty and what to show in the review. Pick one that fits your semester and deadline.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Mini Projects', 'CSE', '3rd Year', 'Project Ideas'],
     content: `
@@ -107,7 +107,7 @@ ${CTA}
     description:
       'Mini project topics for CSE 3rd year with source code: 18 topics, the modules the code should contain, and how to check a source code package before you submit it.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'CSE', 'Source Code', '3rd Year'],
     content: `
@@ -188,7 +188,7 @@ ${CTA}
     description:
       'Simple mini project ideas for CSE students with source code structure: 15 beginner projects you can finish in 3 to 4 weeks, with the files each one should contain.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'CSE', 'Beginner', 'Source Code'],
     content: `
@@ -270,7 +270,7 @@ ${CTA}
     description:
       'Mini project ideas for engineering students in computer science, organised by interest: web, AI, security, data, cloud, IoT and apps, with an honest difficulty rating.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Mini Projects', 'Computer Science', 'Engineering', 'Project Ideas'],
     content: `
@@ -350,7 +350,7 @@ ${CTA}
     description:
       'Simple mini projects for ECE 3rd year students: 20 circuit, Arduino, ESP32 and sensor projects with components, what you learn and what to show in the review.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Mini Projects', 'ECE', '3rd Year', 'Electronics'],
     content: `

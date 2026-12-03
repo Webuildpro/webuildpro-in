@@ -8,6 +8,7 @@ const PAGE_TITLE = 'IEEE Projects in Bangalore (2026) — Best Makers';
 const PAGE_DESCRIPTION =
   'Best IEEE project centre in Bangalore for CSE, ECE, EEE, Mechanical & Civil. 2026 IEEE final year projects built, tested & delivered. WhatsApp +91 95382 08573.';
 const PAGE_DATE = '2026-08-06';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['Chyavan'],
     images: [
       {
@@ -48,7 +49,7 @@ export default function IeeeProjectsBangaloreLayout({ children }: { children: Re
       <BlogPostingJsonLd
         headline="IEEE Projects in Bangalore 2026"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />

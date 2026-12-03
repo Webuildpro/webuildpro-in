@@ -249,7 +249,7 @@ export default function IoTMiniProjectsPage() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               IoT Based Mini Projects (2026): Ideas, Steps &amp; Ready Kits
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: September 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               30+ IoT based mini projects for engineering students with steps, components &amp; descriptions. Buy
               working IoT mini projects in Bangalore. WhatsApp{' '}

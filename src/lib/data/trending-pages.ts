@@ -24,12 +24,12 @@ export const trendingArticles: BlogArticle[] = [
   // ─── capstone project (10K–100K/mo) ───
   {
     slug: 'capstone-project-ideas',
-    title: 'Capstone Project Ideas for Engineering Students (2026): 50 Ideas by Branch',
-    seoTitle: 'Capstone Project Ideas: 50 Ideas by Branch',
+    title: 'Capstone Project Ideas for Engineering Students (2026–27): 58 Ideas by Branch',
+    seoTitle: 'Capstone Project Ideas (2026–27): 58 Ideas by Branch',
     description:
-      '50 capstone project ideas for CSE, IT, ECE, EEE, Mechanical, Civil and AIML students — what a capstone project is, how to choose one, and how it is evaluated.',
+      'What is a capstone project? 58 capstone project ideas for CSE, IT, ECE, EEE, Mechanical, Civil & AIML students — with examples, how to choose, and how capstones are evaluated.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '13 min read',
     tags: ['Capstone Project', 'Final Year Projects', 'Project Ideas', 'Engineering'],
     content: `
@@ -120,8 +120,29 @@ A strong capstone project has a real user, a working prototype, measurable resul
 Most colleges evaluate across three or four reviews: problem definition and literature survey, design and partial implementation, full implementation with results, and the final demo with report and viva. Panels look for a clear problem statement, a justified design, a working demo, measurable results, a well-written report and every team member understanding the whole system — not just their own part.
 
 For more branch-wise lists see [final year projects for CSE](/blog/final-year-project-ideas-for-cse), [ECE](/blog/final-year-project-ideas-for-ece), [EEE](/blog/final-year-project-ideas-for-eee) and [trending final year project ideas](/blog/trending-final-year-project-ideas-2026).
-${BUILD_CTA}`.trim(),
+${BUILD_CTA}
+## New capstone project ideas for 2026–27
+
+Eight extra capstone ideas we have added for the 2026–27 batch, chosen because they have a real user and measurable results:
+
+| Capstone idea | Branch | Core technology |
+| --- | --- | --- |
+| Campus AI help-desk agent with ticket routing | CSE / IT | LLM agents, RAG |
+| Accessible bus-stop announcer for visually impaired | ECE | GPS, BLE beacons, audio |
+| Rooftop solar + battery sizing tool for homes | EEE | Python, MATLAB, PV data |
+| 3D-printed prosthetic hand with EMG control | Mech / ECE | EMG sensor, servos, 3D printing |
+| Pothole mapping from dash-cam video | AIML / Civil | YOLO, GPS, maps |
+| Construction-site safety (helmet / vest) monitor | Civil / CSE | Computer vision |
+| Smart irrigation scheduler with weather forecast | ECE / Agri | ESP32, weather API |
+| Plastic-waste sorting conveyor | Mech / ECE | Colour + inductive sensing, servos |
+
+## Capstone project vs final year project vs mini project
+
+A **capstone project** and a **final year project** are usually the same thing in Indian colleges — the last, integrative project of your degree. A **mini project** is smaller and earlier (3rd–6th semester) and tests one skill. If your college calls it a capstone, expect more weight on teamwork, documentation and a real-world user.
+`.trim(),
     faqs: [
+      { q: 'What is an example of a capstone project?', a: 'A campus AI help-desk agent that answers student queries and routes tickets, a pothole-mapping system from dash-cam video, or a rooftop solar sizing tool for homes are good capstone examples — each solves a real problem end to end with measurable results.' },
+      { q: 'Is a capstone project the same as a final year project?', a: 'In most Indian engineering colleges, yes. "Capstone" is the term used by autonomous colleges and newer AICTE curricula for the final, integrative project of the degree.' },
       { q: 'What is a capstone project in engineering?', a: 'A capstone project is the final integrative project of a degree, where students combine design, analysis, implementation and documentation to solve one real problem end to end. In most Indian engineering colleges it is the final year major project.' },
       { q: 'Is a capstone project the same as a final year project?', a: 'In most Indian colleges, yes. Some autonomous colleges and new AICTE curricula call the final year major project the capstone project, and evaluate it across several reviews.' },
       { q: 'How do I choose a good capstone project?', a: 'Start from a real problem, match the scope to your team size and timeline, make sure it can be demonstrated live, and plan measurable results. Picking skills relevant to the job you want also makes it a strong resume item.' },
@@ -138,7 +159,7 @@ ${BUILD_CTA}`.trim(),
     description:
       'Student management system project for BCA, MCA, CSE and diploma — modules, ER diagram, database tables, tech stack options, features to add and report outline.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Student Management System', 'BCA Projects', 'MCA Projects', 'CSE Projects', 'Source Code'],
     content: `
@@ -220,7 +241,7 @@ ${BUILD_CTA}`.trim(),
     description:
       'Hospital management system project for BCA, MCA and CSE — modules, database tables, tech stacks, token queue and alert features, and report outline.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Hospital Management System', 'MCA Projects', 'BCA Projects', 'CSE Projects', 'Source Code'],
     content: `
@@ -300,7 +321,7 @@ ${BUILD_CTA}`.trim(),
     description:
       '30 Java project topics for final year and mini projects — Spring Boot web apps, Swing/JavaFX desktop apps, Android and security projects.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Java Projects', 'Spring Boot', 'CSE Projects', 'MCA Projects', 'BCA Projects'],
     content: `
@@ -381,7 +402,7 @@ ${BUILD_CTA}`.trim(),
     description:
       '40 PBL (project based learning) ideas for 1st and 2nd year engineering students — CSE, ECE, EEE, Mechanical and Civil — plus how PBL projects are evaluated.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['PBL Projects', 'Project Based Learning', 'First Year Projects', 'Mini Projects'],
     content: `
@@ -472,7 +493,7 @@ ${BUILD_CTA}`.trim(),
     description:
       '30 deep learning project ideas for CSE, AIML and ECE — computer vision, NLP, audio, medical imaging and generative models, with datasets and difficulty.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Deep Learning', 'AI Projects', 'CNN', 'NLP', 'Final Year Projects', 'AIML'],
     content: `
@@ -553,7 +574,7 @@ ${BUILD_CTA}`.trim(),
     description:
       'Solar EV charging station project for EEE, ECE and Mechanical — block diagram, components, working model, MATLAB simulation option and cost.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['EV Charging Station', 'Solar Projects', 'EEE Projects', 'Electric Vehicle', 'Final Year Projects'],
     content: `

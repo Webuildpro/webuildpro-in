@@ -99,7 +99,7 @@ export default function FinalYearProjectMakersBangalorePage() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               Final Year Engineering Project Makers in Bangalore (2026)
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: August 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               Trusted final year engineering project makers in Bangalore for BE, BTech, ME, MTech &amp; Diploma — CSE, ECE,
               EEE, Mechanical, Civil. Built &amp; tested by WEBUILDPRO.{' '}

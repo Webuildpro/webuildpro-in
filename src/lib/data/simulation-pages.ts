@@ -33,7 +33,7 @@ export const simulationArticles: BlogArticle[] = [
     description:
       '60+ MATLAB and Simulink simulation project ideas for ECE, EEE, CSE, MCA and MTech — power, DSP, image processing, EV and control. Built in Bangalore.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '14 min read',
     tags: ['MATLAB Projects', 'Simulink', 'Simulation Projects', 'Final Year Projects', 'Bangalore'],
     content: `
@@ -119,7 +119,7 @@ ${CTA}
     description:
       '30 MATLAB Simulink projects for EEE — power electronics, motor drives, power systems, FACTS and smart grid. IEEE-based, with code and report.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '12 min read',
     tags: ['EEE Projects', 'MATLAB Projects', 'Simulink', 'Power Electronics', 'Power Systems'],
     content: `
@@ -202,7 +202,7 @@ ${CTA}`.trim(),
     description:
       '30 MATLAB projects for ECE students — wireless communication, 5G, MIMO-OFDM, radar, DSP and biomedical signal processing. IEEE-based, code and report included.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '12 min read',
     tags: ['ECE Projects', 'MATLAB Projects', 'Communication', '5G', 'DSP', 'Signal Processing'],
     content: `
@@ -283,7 +283,7 @@ ${CTA}`.trim(),
     description:
       '30 MATLAB image processing and computer vision projects — medical imaging, agriculture, security, OCR and deep learning. For ECE, CSE, MCA and MTech students.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Image Processing', 'MATLAB Projects', 'Computer Vision', 'Deep Learning', 'Medical Imaging'],
     content: `
@@ -369,7 +369,7 @@ ${CTA}`.trim(),
     description:
       '22 MATLAB Simulink EV projects — battery SOC estimation, BMS, motor control, regenerative braking, EV charging and V2G. For EEE, ECE and Mechanical.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['EV Projects', 'Electric Vehicle', 'Simulink', 'Battery Management', 'MATLAB Projects'],
     content: `
@@ -438,7 +438,7 @@ ${CTA}`.trim(),
     description:
       '25 MTech projects in MATLAB — power, communication, signal processing and AI thesis topics. IEEE base paper, novelty, thesis and paper writing support.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '12 min read',
     tags: ['MTech Projects', 'MATLAB Projects', 'IEEE Projects', 'Research', 'Thesis'],
     content: `
@@ -514,7 +514,7 @@ ${CTA}`.trim(),
     description:
       '24 MATLAB projects for MCA, CSE and BCA — machine learning, image processing, cryptography and network simulation, with code and report.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['MCA Projects', 'CSE Projects', 'MATLAB Projects', 'Machine Learning', 'Cryptography'],
     content: `
@@ -589,7 +589,7 @@ ${CTA}`.trim(),
     description:
       '30 simple MATLAB and Simulink mini projects for 3rd–6th sem ECE, EEE, CSE and Mechanical — signals, circuits, images and control. From ₹3,500.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['MATLAB Mini Projects', 'Mini Projects', 'Simulink', 'ECE', 'EEE'],
     content: `
@@ -668,7 +668,7 @@ ${CTA}`.trim(),
     description:
       '22 control system projects in MATLAB Simulink — PID, LQR, MPC, fuzzy, sliding mode, drones and robotic arms. For EEE, ECE and Mechanical.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Control Systems', 'MATLAB Projects', 'Simulink', 'Robotics', 'Drones'],
     content: `
@@ -734,7 +734,7 @@ ${CTA}`.trim(),
     description:
       '22 renewable energy MATLAB Simulink projects — solar MPPT, wind turbines, hybrid microgrids, grid-tied inverters and storage. For EEE and MTech.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Renewable Energy', 'Solar MPPT', 'Wind Energy', 'Microgrid', 'Simulink', 'EEE Projects'],
     content: `
@@ -805,7 +805,7 @@ ${CTA}`.trim(),
     description:
       'Proteus simulation projects plus LTspice, Multisim, PSIM, Packet Tracer, NS-3 and Vivado VLSI simulation ideas for ECE, EEE and CSE students.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Simulation Projects', 'Proteus', 'LTspice', 'Multisim', 'NS-3', 'VLSI'],
     content: `
@@ -891,7 +891,7 @@ ${CTA}`.trim(),
     description:
       'How to write a research paper from your project — IEEE structure, abstract example, results, references, plagiarism and choosing a genuine journal.',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Research Paper', 'IEEE Paper', 'Paper Publication', 'Final Year Projects', 'MTech'],
     content: `

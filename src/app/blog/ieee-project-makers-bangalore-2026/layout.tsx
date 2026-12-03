@@ -8,6 +8,7 @@ const PAGE_TITLE = 'IEEE Project Makers in Bangalore (2026) — Who Actually Bui
 const PAGE_DESCRIPTION =
   'Looking for an IEEE project maker in Bangalore? WEBUILDPRO Peenya builds IEEE projects for all branches with source code and viva prep. Call +91 95382 08573.';
 const PAGE_DATE = '2026-10-10';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['Chyavan'],
     images: [
       {
@@ -48,7 +49,7 @@ export default function IeeeProjectMakersBangaloreLayout({ children }: { childre
       <BlogPostingJsonLd
         headline="IEEE Project Makers in Bangalore (2026) — Who Actually Builds Working Projects?"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />

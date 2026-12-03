@@ -16,6 +16,7 @@ const PAGE_TITLE = 'Final Year Project Cost in Bangalore (2026 Price Guide)';
 const PAGE_DESCRIPTION =
   'What final year projects actually cost in Bangalore in 2026 — price ranges by branch and type, what affects cost, and how to avoid overpaying. Honest guide.';
 const PAGE_DATE = '2026-08-03';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['WEBUILDPRO India'],
     images: [
       {
@@ -83,7 +84,7 @@ export default function FinalYearProjectCostBangalorePage() {
       <BlogPostingJsonLd
         headline="Final Year Project Cost in Bangalore (2026 Price Guide)"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />
@@ -127,7 +128,7 @@ export default function FinalYearProjectCostBangalorePage() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               Final Year Project Cost in Bangalore: What You Should Actually Pay (2026)
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: August 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               What final year projects actually cost in Bangalore in 2026 — price ranges by branch and type, what
               affects cost, and how to avoid overpaying. Honest guide.

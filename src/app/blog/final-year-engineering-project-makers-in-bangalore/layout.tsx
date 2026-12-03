@@ -8,6 +8,7 @@ const PAGE_TITLE = 'Best Final Year Project Makers in Bangalore';
 const PAGE_DESCRIPTION =
   "Bangalore's trusted final year & engineering project makers — CSE, ECE, EEE, Mechanical, Civil. 300+ built, tested & delivered. Real makers, not resellers. WhatsApp us.";
 const PAGE_DATE = '2026-08-07';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['Chyavan'],
     images: [
       {
@@ -48,7 +49,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <BlogPostingJsonLd
         headline="Best Final Year Project Makers in Bangalore"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />

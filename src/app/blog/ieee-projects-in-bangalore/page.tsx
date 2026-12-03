@@ -104,7 +104,7 @@ export default function IeeeProjectsBangalorePage() {
             <h1 className="text-hero-lg font-bold text-foreground mb-3 leading-tight">
               IEEE Projects in Bangalore (2026): The Complete Guide to Choosing the Best IEEE Project Makers
             </h1>
-            <p className="text-muted-foreground text-sm mb-4">Last updated: November 2026</p>
+            <p className="text-muted-foreground text-sm mb-4">Last updated: December 2026</p>
             <p className="text-muted-foreground text-base mb-6">
               Best IEEE project centre in Bangalore for CSE, ECE, EEE, Mechanical &amp; Civil. 2026 IEEE final year
               projects built, tested &amp; delivered. WhatsApp +91 95382 08573.

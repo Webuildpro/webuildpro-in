@@ -61,7 +61,7 @@ export const industrialPages: IndustrialArticleData[] = [
     serviceName: 'Rapid Prototyping Services in Bangalore',
     formService: 'Rapid Prototype',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Rapid Prototyping', 'Prototype Development', 'Bangalore', 'Hardware Startups'],
     images: [
@@ -175,7 +175,7 @@ You can visit the lab at any milestone or follow along on WhatsApp and video cal
     serviceName: 'Fast and Instant Prototyping in Bangalore',
     formService: 'Fast / Instant Prototype',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Instant Prototyping', 'Fast Prototyping', 'Quick Prototype', 'Bangalore'],
     images: [
@@ -262,7 +262,7 @@ Read what clients and students say on our [Google Business Profile](https://g.co
     serviceName: 'PCB Design and Prototype Assembly in Bangalore',
     formService: 'PCB Design & Assembly',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['PCB Design', 'PCB Manufacturing', 'PCB Assembly', 'Bangalore', 'Electronics'],
     images: [
@@ -359,7 +359,7 @@ See our reviews on [Google](https://g.co/kgs/zgjqv4M) before you get in touch.
     serviceName: 'IoT Product Development in Bangalore',
     formService: 'IoT Product Development',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['IoT Product Development', 'IoT Company', 'Embedded Systems', 'Bangalore'],
     images: [
@@ -447,7 +447,7 @@ Check our [Google reviews](https://g.co/kgs/zgjqv4M) or visit the lab in Peenya.
     serviceName: 'Custom Industrial Automation in Bangalore',
     formService: 'Industrial Automation',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Industrial Automation', 'PLC', 'SME Automation', 'Bangalore', 'Peenya'],
     images: [
@@ -546,7 +546,7 @@ Read our [Google reviews](https://g.co/kgs/zgjqv4M) — or WhatsApp a phone vide
     serviceName: 'Custom Robotics Development in Bangalore',
     formService: 'Robotics Development',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-04',
     readTime: '11 min read',
     tags: ['Robotics Company', 'Robotics Development', 'AMR', 'Robotic Arm', 'Bangalore'],
     images: [
@@ -639,7 +639,7 @@ export const industrialArticles: BlogArticle[] = industrialPages.map((p) => ({
   seoTitle: p.seoTitle,
   description: p.description,
   datePublished: p.datePublished,
-  dateModified: p.dateModified,
+  dateModified: '2026-12-04',
   readTime: p.readTime,
   tags: p.tags,
   content: p.description,

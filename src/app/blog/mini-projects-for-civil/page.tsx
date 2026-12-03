@@ -15,6 +15,7 @@ const SLUG = 'mini-projects-for-civil';
 const PAGE_TITLE = 'Mini Project Ideas for Civil Engineering Students (2026): 15 Simple Projects';
 const PAGE_DESCRIPTION = '15 mini project ideas for Civil Engineering students in Bangalore: structural, environmental, materials and geotechnical projects with expert guidance.';
 const PAGE_DATE = '2026-10-01';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     siteName: 'WEBUILDPRO',
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['WEBUILDPRO Bangalore'],
     tags: ['civil mini projects', 'mini projects for civil engineering', 'civil engineering projects Bangalore'],
   },
@@ -96,7 +97,7 @@ export default function CivilMiniProjectsPage() {
         description={PAGE_DESCRIPTION}
         slug={SLUG}
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
       />
       <LazyPageExtras />
       <Header />

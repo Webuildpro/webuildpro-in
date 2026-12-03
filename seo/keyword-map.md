@@ -75,3 +75,17 @@ The sitewide footer "Popular Guides" strip links every high-volume owner page ab
 | cyber security projects / data science projects | 1K–10K each | existing: /projects/cse/cybersecurity-projects-in-bangalore · /projects/cse/data-science-projects-in-bangalore (strengthen, don't duplicate) |
 
 _Nov 29 2026 rows: Google Ads Keyword Planner, India, Nov 2025–Oct 2026 (bucketed ranges — no active spend)._
+
+## 2027-batch cluster (added 2026-12-04)
+Each `/blog/*-2027` post targets the "<topic> 2027" modifier with **different ideas** from the evergreen owner page above, and links back to it. Owner pages keep the head term (titles now say 2026–27). If GSC shows a 2027 post outranking its owner for the head term, merge rather than let them split.
+
+| Cluster | Owner page |
+| --- | --- |
+| final year project ideas 2027 / engineering projects 2027 | /blog/final-year-project-ideas-2027 (hub) |
+| final year projects for {cse, ece, eee, mechanical, civil, aiml, ise, aeronautical} 2027 | /blog/final-year-projects-for-{branch}-2027 |
+| bca / mca / diploma final year projects 2027 | /blog/{bca,mca,diploma}-final-year-projects-2027 |
+| mini project ideas 2027 | /blog/mini-project-ideas-2027 (hub) |
+| mini projects for {cse, ece, eee, mechanical, civil, aiml} 2027 | /blog/mini-projects-for-{branch}-2027 |
+| iot / ai ml / agentic ai / embedded / robotics / drone / matlab / ev / ieee / python / vlsi projects 2027 | /blog/{topic}-projects-2027 (drone: drone-projects-for-engineering-students-2027; vlsi: vlsi-projects-for-ece-2027) |
+
+GSC snapshot used (28 days to 1 Dec 2026): 810 clicks, 22.5k impressions, avg pos 9.4. Striking-distance fixes on 2026-12-04: embedded (pos 17.5), IoT final year (12.3), electronics (11.6), Python (10.5), CSE final year (11.1), ECE "ece project ideas" (13.9), capstone CTR 1.3%, mini CSE CTR 2.4%, "electrical design ideas 2026" (188 impr, 0 clicks → EEE title).

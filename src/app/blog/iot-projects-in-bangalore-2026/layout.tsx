@@ -9,6 +9,7 @@ const PAGE_TITLE = 'IoT Projects in Bangalore (2025–2026): 50+ Ideas & Cost';
 const PAGE_DESCRIPTION =
   '50+ IoT final-year project ideas in Bangalore with components, descriptions & cost. WEBUILDPRO, Peenya, delivers fully-built IoT projects for ECE students. WhatsApp +91 95382 08573.';
 const PAGE_DATE = '2026-10-11';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     description: PAGE_DESCRIPTION,
     type: 'article',
     publishedTime: PAGE_DATE,
-    modifiedTime: PAGE_DATE,
+    modifiedTime: PAGE_MODIFIED,
     authors: ['Chyavan'],
     images: [
       {
@@ -49,7 +50,7 @@ export default function IoTProjectsBangaloreLayout({ children }: { children: Rea
       <BlogPostingJsonLd
         headline="IoT Projects in Bangalore (2025–2026): 50+ Ideas, Cost & Project Centre"
         datePublished={PAGE_DATE}
-        dateModified={PAGE_DATE}
+        dateModified={PAGE_MODIFIED}
         description={PAGE_DESCRIPTION}
         slug={SLUG}
       />

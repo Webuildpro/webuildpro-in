@@ -10,7 +10,7 @@ export const queryPartC: BlogArticle[] = [
     description:
       'Mini project ideas for CSE students in 2nd year: 20 first projects in C, Java and Python that match what you have learned, with a four week plan to finish on time.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'CSE', '2nd Year', 'Beginner'],
     content: `
@@ -100,7 +100,7 @@ ${CTA}
     description:
       'Mini project ideas for CSE students with source code, grouped by language: Java, Python, PHP, JavaScript and C. Learn what to build first and how to read project code.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'CSE', 'Source Code', 'Java', 'Python'],
     content: `
@@ -185,7 +185,7 @@ ${CTA}
     description:
       'Simple mini projects for ECE 2nd year students: 18 beginner builds with transistors, 555 timers, op-amps and Arduino, with components, learning goals and report tips.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'ECE', '2nd Year', 'Beginner'],
     content: `
@@ -280,7 +280,7 @@ ${CTA}
     description:
       'Mini project ideas for 2nd year CSE students in web, Python and Java, rated by difficulty, with a simple way to estimate whether you can finish before your review.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '7 min read',
     tags: ['Mini Projects', 'CSE', '2nd Year', 'Web', 'Python', 'Java'],
     content: `
@@ -368,7 +368,7 @@ ${CTA}
     description:
       'Mini project ideas for CSE students in 5th semester: 20 ideas that fit the syllabus (DBMS, CN, AI), with guidance on synopsis, review stages and the report.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Mini Projects', 'CSE', '5th Semester', 'VTU'],
     content: `

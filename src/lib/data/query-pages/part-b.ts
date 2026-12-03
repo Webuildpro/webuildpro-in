@@ -10,7 +10,7 @@ export const queryPartB: BlogArticle[] = [
     description:
       '40 topics for mini project for computer science students, grouped by subject: DBMS, OS, networks, AI, web and security, so your topic matches what your syllabus teaches.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '9 min read',
     tags: ['Mini Projects', 'Computer Science', 'Project Topics'],
     content: `
@@ -116,7 +116,7 @@ ${CTA}
     description:
       'Final year projects for computer science with source code: 20 project ideas, the architecture each needs, and a checklist to test a source code package before you buy or submit.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Final Year Projects', 'Computer Science', 'Source Code'],
     content: `
@@ -209,7 +209,7 @@ ${CTA}
     description:
       'Final year project ideas for mechanical engineering students: 25 ideas across thermal, design, manufacturing, automation and EVs, with what you build and what to test.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '10 min read',
     tags: ['Final Year Projects', 'Mechanical', 'Engineering', 'Project Ideas'],
     content: `
@@ -314,7 +314,7 @@ ${CTA}
     description:
       'Choosing final year projects and IT training in Bengaluru? What a good project centre gives you, red flags to avoid, questions to ask and how to compare options.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Final Year Projects', 'Bengaluru', 'IT Training', 'Project Centre'],
     content: `
@@ -405,7 +405,7 @@ ${CTA}
     description:
       'Students in BTM Layout, Bangalore looking for final year projects and IT training: what to look for, how to work with a lab in Peenya online or by pick-up, and topics to start with.',
     datePublished: QD,
-    dateModified: QD,
+    dateModified: '2026-12-04',
     readTime: '7 min read',
     tags: ['Final Year Projects', 'BTM Layout', 'Bangalore', 'IT Training'],
     content: `

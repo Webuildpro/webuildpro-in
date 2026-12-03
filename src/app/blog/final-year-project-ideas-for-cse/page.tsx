@@ -21,9 +21,10 @@ const FAQS = [
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'final-year-project-ideas-for-cse';
-const PAGE_TITLE = 'Final Year Projects for CSE: 21 Ideas with Source Code (2026)';
-const PAGE_DESCRIPTION = '21 final year project ideas for CSE students: full-stack, AI/ML, cybersecurity, cloud and blockchain, with source code and IEEE paper support. Bangalore.';
+const PAGE_TITLE = 'Final Year Projects for CSE (2026–27): 21 Major Project Ideas with Source Code';
+const PAGE_DESCRIPTION = '21 final year & major project ideas for CSE / computer science students — AI/ML, agentic AI, full-stack, cybersecurity, cloud & blockchain, with source code, report and IEEE paper support.';
 const PAGE_DATE = '2026-10-01';
+const PAGE_MODIFIED = '2026-12-04';
 const WA_BASE = 'https://wa.me/919538208573?text=';
 
 function FinalYearProjectCard({ title, description, techStack, difficulty }: { title: string; description: string; techStack: string; difficulty: 'Intermediate' | 'Advanced' }) {
@@ -55,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'article', title: PAGE_TITLE, description: PAGE_DESCRIPTION,
     url: `${BASE_URL}/blog/${SLUG}`, siteName: 'WeBuildPro',
-    publishedTime: PAGE_DATE, modifiedTime: PAGE_DATE,
+    publishedTime: PAGE_DATE, modifiedTime: PAGE_MODIFIED,
     authors: ['WeBuildPro Bangalore'],
     images: [{ url: `${BASE_URL}/og/final-year-projects-cse.jpg`, width: 1200, height: 630, alt: PAGE_TITLE }],
   },
@@ -85,7 +86,7 @@ export default function CSEFinalYearProjectsPage() {
       ]} />
       <BlogPostingJsonLd
         headline={PAGE_TITLE} description={PAGE_DESCRIPTION}
-        slug={SLUG} datePublished={PAGE_DATE} dateModified={PAGE_DATE}
+        slug={SLUG} datePublished={PAGE_DATE} dateModified={PAGE_MODIFIED}
       />
       <LazyPageExtras />
       <Header />

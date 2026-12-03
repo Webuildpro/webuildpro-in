@@ -42,7 +42,7 @@ export const internshipArticles: BlogArticle[] = [
     description:
       'Hands-on internship for ECE students in Bangalore — Embedded Systems & IoT, PCB Design, Drone and Robotics tracks. 2–8 weeks, online or offline, with a verifiable certificate from WEBUILDPRO.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '6 min read',
     tags: ['ECE Internship', 'Internship in Bangalore', 'Embedded Systems', 'IoT', 'PCB Design'],
     content: `
@@ -81,7 +81,7 @@ ${HOW}
     description:
       'Project-based internship for CSE, ISE and AIML students in Bangalore: AI/ML, computer vision and IoT tracks on real hardware. Online or offline, certificate.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '6 min read',
     tags: ['CSE Internship', 'AI/ML Internship', 'Internship in Bangalore', 'Computer Vision'],
     content: `
@@ -118,7 +118,7 @@ ${HOW}
     description:
       'Hands-on internship for EEE students in Bangalore: embedded & IoT, PCB design and PLC automation tracks. Online or offline, with verifiable certificate.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '6 min read',
     tags: ['EEE Internship', 'Electrical Engineering Internship', 'Internship in Bangalore', 'PLC', 'PCB Design'],
     content: `
@@ -155,7 +155,7 @@ ${HOW}
     description:
       'Hands-on internship for mechanical engineering students in Bangalore: robotics, automation and drone tracks with real builds. Online or offline, certificate.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '6 min read',
     tags: ['Mechanical Internship', 'Internship in Bangalore', 'Robotics', 'Drones', 'Automation'],
     content: `
@@ -192,7 +192,7 @@ ${HOW}
     description:
       'Drone Technology internship for aeronautical and aerospace engineering students in Bangalore — build, configure and fly a quadcopter. 4 or 8 weeks, online or offline, verifiable certificate.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '5 min read',
     tags: ['Aeronautical Internship', 'Aerospace Internship', 'Drone Internship', 'Internship in Bangalore'],
     content: `
@@ -228,7 +228,7 @@ ${HOW}
     description:
       'Embedded systems internship in Bangalore — microcontroller firmware, sensor interfacing, BLE/LoRa/MQTT and PCB design on real hardware. 2–8 weeks, online or offline, verifiable certificate.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '5 min read',
     tags: ['Embedded Internship', 'IoT Internship', 'Internship in Bangalore', 'ECE', 'EEE'],
     content: `
@@ -265,7 +265,7 @@ ${HOW}
     description:
       '20 robotics project ideas for engineering students: line follower, robotic arm, fire fighting, self-balancing robots, with components and difficulty. Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Robotics Projects', 'Robotic Arm', 'Line Follower', 'Final Year Projects', 'Mechanical', 'ECE'],
     content: `
@@ -333,12 +333,12 @@ Robotics final year projects at WEBUILDPRO typically cost ₹12,000–₹20,000 
   // ─── Cluster: electronics projects (1K–10K) / simple electronics / 555 projects ───
   {
     slug: 'electronics-projects-for-students',
-    title: 'Electronics Projects for Students (2026): 24 Simple to Advanced Ideas with Circuits',
-    seoTitle: 'Electronics Projects for Students (2026): 24 Ideas',
+    title: 'Electronics Projects for Students (2026–27): 32 Simple to Advanced Ideas with Circuits',
+    seoTitle: 'Electronics Projects for Students (2026–27): 32 Ideas',
     description:
-      '24 electronics project ideas for students — simple 555 timer and transistor circuits, Arduino builds and advanced final year projects, with components and difficulty. From WEBUILDPRO, Bangalore.',
+      '32 electronics projects for students — simple 555, transistor & sensor circuits to Arduino/ESP32 and final year ECE projects, with circuit notes. Built & tested in Bangalore.',
     datePublished: UPDATED,
-    dateModified: UPDATED,
+    dateModified: '2026-12-04',
     readTime: '8 min read',
     tags: ['Electronics Projects', 'Simple Electronics Projects', '555 Timer', 'ECE', 'EEE'],
     content: `
@@ -393,8 +393,29 @@ Electronics mini projects at WEBUILDPRO start around ₹3,500 with components; f
 - [Arduino projects for engineering students](/blog/arduino-projects-for-engineering-students)
 - [Embedded systems projects for final year](/blog/embedded-systems-projects-for-final-year)
 - [Final year projects for EEE](/blog/final-year-project-ideas-for-eee)
-    `.trim(),
+    
+## New electronics projects for 2026–27
+
+Eight fresh electronics projects we have added for this academic year — each one builds on a basic circuit and adds a modern twist so it works as either a mini project or a final year project:
+
+| Project | Key components | Level |
+| --- | --- | --- |
+| Touch-Free Water Tap | IR sensor, transistor, solenoid valve | Simple |
+| Rain-Sensing Automatic Window | Rain sensor, L293D, DC motor | Simple |
+| USB-C Power Bank with Charge Indicator | TP4056, boost module, LEDs | Simple |
+| Wireless Phone Charger Coil Circuit | Oscillator, Tx/Rx coils | Intermediate |
+| Smart Energy Meter with Mobile App | ACS712, ZMPT101B, ESP32 | Intermediate |
+| Human Presence Light Using mmWave Radar | LD2410, relay, ESP32 | Intermediate |
+| Solar MPPT Charge Controller | Buck converter, MOSFET, MCU | Advanced |
+| Visible Light Communication Audio Link | LED, photodiode, amplifier | Advanced |
+
+## Simple electronics projects without a microcontroller
+
+If your syllabus wants pure analog or digital circuits, stick to 555 timers, op-amps, transistors and logic ICs. Good picks are a 555 traffic light, op-amp clap switch, IR burglar alarm, digital dice with CD4017, and a transistor-based water-level indicator. They are cheap, reliable and easy to explain stage by stage in a viva.
+`.trim(),
     faqs: [
+      { q: 'What are simple electronics projects for students?', a: 'Simple electronics projects include a touch-free water tap, rain-sensing window, 555 traffic light, op-amp clap switch, IR burglar alarm and a transistor water-level indicator. They use cheap components and every stage of the circuit is easy to explain.' },
+      { q: 'Which electronics project is best for 2027?', a: 'For 2026–27, projects that add sensing or connectivity to a classic circuit stand out — a smart energy meter with a mobile app, an mmWave radar presence light or a solar MPPT charge controller.' },
       { q: 'What are some simple electronics projects for students?', a: 'Automatic night lamp, 555 timer LED flasher, water level indicator, clap switch and rain alarm are simple electronics projects that need only a few components and teach core principles.' },
       { q: 'What are good 555 timer projects?', a: 'Popular 555 timer projects include an LED flasher, touch-activated alarm, PWM motor speed controller, metronome and a simple tone generator.' },
       { q: 'Which electronics project is best for a final year?', a: 'Choose a project with real engineering depth — a solar MPPT charge controller, custom PCB data logger, battery management system or LoRa sensor network.' },
