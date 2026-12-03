@@ -114,3 +114,16 @@ Rule: never position as cheap — fast, full-stack (mech + electronics + firmwar
 | iot lab setup / centre of excellence lab | 10–100 | /blog/iot-lab-setup-centre-of-excellence |
 | working models / demonstration kits for labs | — | /blog/custom-working-models-for-engineering-labs |
 Not targeted: "<branch> lab equipment (list)" (100–1K) — catalogue-supplier intent; we build, we don't supply components.
+
+## College workshops & FDPs (added 2026-12-04, Keyword Planner India)
+| Cluster | Volume / mo | Owner page |
+| --- | --- | --- |
+| hands on workshop / technical workshop for engineering students / workshop for college students | 100–1K | /blog/hands-on-workshops-for-engineering-colleges (pillar) |
+| iot workshop / internet of things workshop | 100–1K | /blog/iot-workshop-for-engineering-students |
+| drone workshop / workshop drone | 100–1K | /blog/drone-workshop-for-students |
+| robotics workshop / robotics workshops for schools | 100–1K / 10–100 | /blog/robotics-workshop-for-students |
+| ai workshop for students / machine learning workshop / ai ml workshop | 100–1K | /blog/ai-ml-workshop-for-students |
+| arduino workshop | 100–1K | /blog/arduino-embedded-systems-workshop |
+| coding / python / web development workshop for college students | — | /blog/coding-workshop-for-college-students |
+| faculty development program / fdp program / faculty training program / aicte fdp | 1K–10K / 100–1K | /blog/faculty-development-programme-fdp-iot-ai-robotics |
+Not targeted: "wonder workshop dash robot" etc. (toy brand).

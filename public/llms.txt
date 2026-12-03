@@ -85,6 +85,19 @@ WEBUILDPRO designs and builds custom trainer kits, working models and lab setups
 - [Python Projects 2027: 30 New Python Project Ideas for Students](https://webuildpro.in/blog/python-projects-2027)
 - [VLSI Projects for ECE 2027: 20 New VLSI & FPGA Project Ideas](https://webuildpro.in/blog/vlsi-projects-for-ece-2027)
 
+## Hands-on workshops, bootcamps & FDPs for colleges (added Dec 2026)
+
+WEBUILDPRO engineers conduct hands-on workshops (1, 2–3 and 5 days), seminars with live demos and faculty development programmes on campus across India or at the Peenya lab. Students build working projects; certificates and a workshop report are provided.
+
+- [Hands-On Workshops for Colleges](https://webuildpro.in/blog/hands-on-workshops-for-engineering-colleges): Hands-on technical workshops for engineering colleges — 1, 3 and 5-day IoT, drone, robotics, AI/ML, Arduino and coding workshops, seminars and FDPs, run on campus by WEBUILDPRO engineers.
+- [IoT Workshop](https://webuildpro.in/blog/iot-workshop-for-engineering-students): Hands-on IoT workshop for engineering students — ESP32, sensors, cloud dashboards, MQTT and mini projects in 1, 3 or 5 days. On-campus Internet of Things workshops by WEBUILDPRO.
+- [Drone Workshop](https://webuildpro.in/blog/drone-workshop-for-students): Hands-on drone workshop for engineering and school students — assemble, tune and fly quadcopters, learn flight controllers, sensors and DGCA rules. 1 to 5-day drone workshops by WEBUILDPRO.
+- [Robotics Workshop](https://webuildpro.in/blog/robotics-workshop-for-students): Hands-on robotics workshop for engineering and school students — build line-followers, obstacle-avoiding robots and robotic arms with Arduino/ESP32. 1 to 5-day robotics workshops by WEBUILDPRO.
+- [AI & ML Workshop](https://webuildpro.in/blog/ai-ml-workshop-for-students): Hands-on AI and machine learning workshop for college students — Python, ML models, computer vision, generative AI and AI agents in 1, 3 or 5 days. On-campus AI workshops by WEBUILDPRO.
+- [Arduino & Embedded Workshop](https://webuildpro.in/blog/arduino-embedded-systems-workshop): Hands-on Arduino and embedded systems workshop for engineering students — sensors, displays, motors, ESP32 and mini projects in 1–5 days. Conducted on campus by WEBUILDPRO, Bangalore.
+- [Coding Workshop](https://webuildpro.in/blog/coding-workshop-for-college-students): Hands-on coding workshops for college students — Python programming, web development, app development and Git in 1, 3 or 5 days. Students build and deploy real projects. WEBUILDPRO.
+- [Faculty Development Programme](https://webuildpro.in/blog/faculty-development-programme-fdp-iot-ai-robotics): Hands-on faculty development programmes (FDP) for engineering colleges on IoT, AI/ML, drones, robotics and embedded systems — 3 to 5 days, lab-ready material and certificates. WEBUILDPRO.
+
 ## Who We Serve
 
 Engineering students across India (CSE/ISE/AI-ML/BCA/MCA, ECE, EEE, Mechanical, Civil/Mining) needing final year or mini projects built and tested, plus companies in Karnataka and across India needing industrial prototypes, custom drones, or automation systems built under NDA.

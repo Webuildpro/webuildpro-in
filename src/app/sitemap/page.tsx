@@ -161,6 +161,14 @@ const blogArticles = [
   { label: 'Robotics Lab Setup for Engineering Colleges: Custom Robots, Kits & Curriculum', href: '/blog/robotics-lab-setup-for-engineering-colleges' },
   { label: 'IoT Lab & Centre of Excellence Setup for Engineering Colleges', href: '/blog/iot-lab-setup-centre-of-excellence' },
   { label: 'Custom Working Models & Demonstration Kits for Engineering Labs', href: '/blog/custom-working-models-for-engineering-labs' },
+  { label: 'Hands-On Technical Workshops for Engineering Colleges: IoT, Drones, Robotics, AI & Coding', href: '/blog/hands-on-workshops-for-engineering-colleges' },
+  { label: 'IoT Workshop for Engineering Students: 1, 3 & 5-Day Hands-On IoT Training', href: '/blog/iot-workshop-for-engineering-students' },
+  { label: 'Drone Workshop for Students: Hands-On Drone Building & Flying (1–5 Days)', href: '/blog/drone-workshop-for-students' },
+  { label: 'Robotics Workshop for Students: Hands-On Robot Building for Colleges & Schools', href: '/blog/robotics-workshop-for-students' },
+  { label: 'AI & Machine Learning Workshop for Students: Hands-On AI, ML & GenAI Training', href: '/blog/ai-ml-workshop-for-students' },
+  { label: 'Arduino & Embedded Systems Workshop: Hands-On Training for Engineering Students', href: '/blog/arduino-embedded-systems-workshop' },
+  { label: 'Coding Workshop for College Students: Python, Web & App Development (Hands-On)', href: '/blog/coding-workshop-for-college-students' },
+  { label: 'Faculty Development Programme (FDP) on IoT, AI, Drones & Robotics — Hands-On', href: '/blog/faculty-development-programme-fdp-iot-ai-robotics' },
 ];
 
 export default function SitemapPage() {

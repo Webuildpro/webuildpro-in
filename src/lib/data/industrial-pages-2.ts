@@ -721,6 +721,7 @@ Kits are built to survive repeated student use — fused power, reverse-polarity
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics Lab Setup' },
       { href: '/blog/iot-lab-setup-centre-of-excellence', label: 'IoT Lab & CoE Setup' },
       { href: '/blog/custom-working-models-for-engineering-labs', label: 'Custom Lab Working Models' },
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-on workshops for colleges' },
       { href: '/industrial', label: 'Industrial prototype development' },
       { href: '/blog/mvp-development-company-bangalore', label: 'MVP development in Bangalore' },
       { href: '/blog/hardware-prototyping-company-bangalore', label: 'Hardware prototyping in Bangalore' },
@@ -780,6 +781,7 @@ Each kit ships with a lab manual (aim, theory, circuit, code, expected output, v
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics Lab Setup' },
       { href: '/blog/iot-lab-setup-centre-of-excellence', label: 'IoT Lab & CoE Setup' },
       { href: '/blog/custom-working-models-for-engineering-labs', label: 'Custom Lab Working Models' },
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-on workshops for colleges' },
       { href: '/industrial', label: 'Industrial prototype development' },
       { href: '/blog/mvp-development-company-bangalore', label: 'MVP development in Bangalore' },
       { href: '/blog/hardware-prototyping-company-bangalore', label: 'Hardware prototyping in Bangalore' },
@@ -841,6 +843,7 @@ We support the lab with spares, repairs and student project guidance, so it keep
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics Lab Setup' },
       { href: '/blog/iot-lab-setup-centre-of-excellence', label: 'IoT Lab & CoE Setup' },
       { href: '/blog/custom-working-models-for-engineering-labs', label: 'Custom Lab Working Models' },
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-on workshops for colleges' },
       { href: '/industrial', label: 'Industrial prototype development' },
       { href: '/blog/mvp-development-company-bangalore', label: 'MVP development in Bangalore' },
       { href: '/blog/hardware-prototyping-company-bangalore', label: 'Hardware prototyping in Bangalore' },
@@ -903,6 +906,7 @@ We build and test every robot, deliver lab manuals, train faculty and support th
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone Lab Setup' },
       { href: '/blog/iot-lab-setup-centre-of-excellence', label: 'IoT Lab & CoE Setup' },
       { href: '/blog/custom-working-models-for-engineering-labs', label: 'Custom Lab Working Models' },
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-on workshops for colleges' },
       { href: '/industrial', label: 'Industrial prototype development' },
       { href: '/blog/mvp-development-company-bangalore', label: 'MVP development in Bangalore' },
       { href: '/blog/hardware-prototyping-company-bangalore', label: 'Hardware prototyping in Bangalore' },
@@ -959,6 +963,7 @@ We help with a semester plan: workshops, mini-project challenges and final year 
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone Lab Setup' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics Lab Setup' },
       { href: '/blog/custom-working-models-for-engineering-labs', label: 'Custom Lab Working Models' },
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-on workshops for colleges' },
       { href: '/industrial', label: 'Industrial prototype development' },
       { href: '/blog/mvp-development-company-bangalore', label: 'MVP development in Bangalore' },
       { href: '/blog/hardware-prototyping-company-bangalore', label: 'Hardware prototyping in Bangalore' },
@@ -1015,10 +1020,682 @@ Send the experiment description or a sketch. We propose a design, give a fixed q
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone Lab Setup' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics Lab Setup' },
       { href: '/blog/iot-lab-setup-centre-of-excellence', label: 'IoT Lab & CoE Setup' },
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-on workshops for colleges' },
       { href: '/industrial', label: 'Industrial prototype development' },
       { href: '/blog/mvp-development-company-bangalore', label: 'MVP development in Bangalore' },
       { href: '/blog/hardware-prototyping-company-bangalore', label: 'Hardware prototyping in Bangalore' },
       { href: '/blog/robotics-development-company-bangalore', label: 'Robotics development' },
+    ],
+  },
+  {
+    slug: 'hands-on-workshops-for-engineering-colleges',
+    title: 'Hands-On Technical Workshops for Engineering Colleges: IoT, Drones, Robotics, AI & Coding',
+    seoTitle: 'Hands-On Workshops for Engineering Colleges | IoT, AI, Drones',
+    description:
+      'Hands-on technical workshops for engineering colleges — 1, 3 and 5-day IoT, drone, robotics, AI/ML, Arduino and coding workshops, seminars and FDPs, run on campus by WEBUILDPRO engineers.',
+    intro:
+      'Colleges ask us for one thing again and again: a workshop where students actually build something. WEBUILDPRO runs hands-on technical workshops for engineering colleges — IoT, drones, robotics, AI and machine learning, Arduino and embedded systems, and coding — as 1-day sessions, 3-day workshops, 5-day bootcamps, seminars with live demos and faculty development programmes.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'Hands-On Workshops for Colleges',
+    serviceName: 'Hands-On Technical Workshops for Colleges',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['Hands-On Workshop', 'Technical Workshop', 'Engineering College', 'IoT Workshop', 'AI Workshop'],
+    images: [
+      { src: IMG('154b9d489-1788087013543'), alt: 'Engineering lab with automated rigs and a robotic arm', caption: 'Engineering lab with automated rigs and a robotic arm.' },
+      { src: IMG('1a009f90c-1765197239094'), alt: 'Engineers assembling an electronics prototype on a lab bench', caption: 'Engineers assembling an electronics prototype on a lab bench.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## Workshop topics we run
+
+| Topic | Students build | Departments |
+| --- | --- | --- |
+| [IoT workshop](/blog/iot-workshop-for-engineering-students) | A connected sensor system with a phone dashboard and alerts | ECE, EEE, CSE, ISE, Mech |
+| [Drone workshop](/blog/drone-workshop-for-students) | An assembled, tuned quadcopter and its flight test | Aero, Mech, ECE |
+| [Robotics workshop](/blog/robotics-workshop-for-students) | Line-following / obstacle-avoiding robots and a robotic arm | Mech, ECE, EEE, CSE |
+| [AI & machine learning workshop](/blog/ai-ml-workshop-for-students) | A trained model, a GenAI chatbot or a vision app | CSE, AIML, ISE, all branches |
+| [Arduino & embedded workshop](/blog/arduino-embedded-systems-workshop) | Sensor-and-actuator projects on Arduino and ESP32 | ECE, EEE, Mech, first-years |
+| [Coding workshop](/blog/coding-workshop-for-college-students) | A Python app, a web app or a mobile app | CSE, ISE, BCA, MCA, all branches |
+| [Faculty development programme](/blog/faculty-development-programme-fdp-iot-ai-robotics) | Faculty-built demo projects and lab-ready material | All departments |
+
+## Why hands-on beats a lecture
+
+Students remember what they wire and debug themselves. A hands-on workshop ends with a working demo, a photo for the department and students who can now start a mini or final year project on the same platform — which is exactly what accreditation teams and placement panels want to see.
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'What hands-on workshops do you conduct for engineering colleges?', a: 'WEBUILDPRO conducts hands-on workshops on IoT, drones, robotics, AI and machine learning, Arduino and embedded systems, and coding, plus seminars with live demos and faculty development programmes.' },
+      { q: 'How long are the workshops?', a: 'Formats range from a 2–3 hour seminar with demos to 1-day, 2–3-day and 5-day bootcamp workshops, and 3–5-day FDPs.' },
+      { q: 'Do you conduct workshops outside Bangalore?', a: 'Yes. We run workshops on campus across Karnataka and India, or at our lab in Peenya, Bangalore.' },
+      { q: 'Do students get certificates?', a: 'Yes. Participants receive certificates, and colleges can get a workshop report with photos and attendance for NAAC/NBA records on request.' },
+    ],
+    related: [
+      { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
+      { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
+      { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
+      { href: '/blog/ai-ml-workshop-for-students', label: 'AI & ML Workshop' },
+      { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
+      { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
+      { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
+    ],
+  },
+  {
+    slug: 'iot-workshop-for-engineering-students',
+    title: 'IoT Workshop for Engineering Students: 1, 3 & 5-Day Hands-On IoT Training',
+    seoTitle: 'IoT Workshop for Engineering Students | Hands-On IoT Training',
+    description:
+      'Hands-on IoT workshop for engineering students — ESP32, sensors, cloud dashboards, MQTT and mini projects in 1, 3 or 5 days. On-campus Internet of Things workshops by WEBUILDPRO.',
+    intro:
+      'An Internet of Things workshop should end with students watching their own sensor data on a phone, not with a slide that says "IoT is the future". WEBUILDPRO runs hands-on IoT workshops for engineering students where every team builds, codes and deploys a working IoT system.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'IoT Workshop',
+    serviceName: 'Hands-On IoT Workshop',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['IoT Workshop', 'Internet of Things Workshop', 'ESP32', 'Hands-On Training', 'Engineering Students'],
+    images: [
+      { src: IMG('1cf73093f-1784552159557'), alt: 'Electronics workbench with development boards and a schematic on screen', caption: 'Electronics workbench with development boards and a schematic on screen.' },
+      { src: IMG('1e8db4b4b-1784552159372'), alt: 'Technician assembling electronics on a cutting mat', caption: 'Technician assembling electronics on a cutting mat.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## 3-day IoT workshop plan (sample)
+
+| Day | Hands-on sessions |
+| --- | --- |
+| Day 1 | IoT architecture, ESP32 setup, digital/analog sensors, I2C LCD, relays |
+| Day 2 | Wi-Fi, cloud dashboards (Blynk/ThingSpeak), MQTT, email and app alerts |
+| Day 3 | Team mini project — smart home, smart farm or air-quality monitor — and demo |
+
+A **1-day** version covers sensors + one cloud dashboard. The **5-day bootcamp** adds LoRa, BLE, Node-RED, data logging and a full team project with a short report.
+
+## Projects students build
+
+Smart home controller, plant-watering system with app alert, gas-leak detector with notification, weather station dashboard, energy monitor, and an attendance or parking system.
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'What is covered in an IoT workshop for engineering students?', a: 'ESP32 programming, sensors and actuators, Wi-Fi, cloud dashboards like Blynk or ThingSpeak, MQTT, alerts and a team mini project with a live demo.' },
+      { q: 'Which branches can attend an IoT workshop?', a: 'ECE, EEE, CSE, ISE, AIML and Mechanical students can all attend; we adjust depth to the group.' },
+      { q: 'Can the IoT workshop be a 1-day event?', a: 'Yes. The 1-day version covers sensors and one working cloud dashboard; longer formats add networking and a full project.' },
+    ],
+    related: [
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+      { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
+      { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
+      { href: '/blog/ai-ml-workshop-for-students', label: 'AI & ML Workshop' },
+      { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
+      { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
+      { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
+    ],
+  },
+  {
+    slug: 'drone-workshop-for-students',
+    title: 'Drone Workshop for Students: Hands-On Drone Building & Flying (1–5 Days)',
+    seoTitle: 'Drone Workshop for Students | Hands-On Drone Building',
+    description:
+      'Hands-on drone workshop for engineering and school students — assemble, tune and fly quadcopters, learn flight controllers, sensors and DGCA rules. 1 to 5-day drone workshops by WEBUILDPRO.',
+    intro:
+      'Nothing fills a hall faster than a drone workshop — and nothing disappoints faster than one where students only watch a demo flight. In a WEBUILDPRO drone workshop, teams assemble, configure, tune and test their own quadcopter.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'Drone Workshop',
+    serviceName: 'Hands-On Drone Workshop',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['Drone Workshop', 'UAV Training', 'Quadcopter', 'Aeronautical', 'Hands-On Workshop'],
+    images: [
+      { src: IMG('1e68218a1-1788087015129'), alt: 'Robotic arm on a workbench in a workshop', caption: 'Robotic arm on a workbench in a workshop.' },
+      { src: IMG('1d0b78d8c-1766165853310'), alt: 'Small robotic arms and electronics prototypes on a lab bench', caption: 'Small robotic arms and electronics prototypes on a lab bench.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## 3-day drone workshop plan (sample)
+
+| Day | Hands-on sessions |
+| --- | --- |
+| Day 1 | How drones fly, frame, motors, ESCs, props, batteries; assembly begins |
+| Day 2 | Flight controller setup, calibration, radio binding, PID basics, safety checks |
+| Day 3 | Supervised test flights, flight-log review, applications and DGCA rules |
+
+The **5-day bootcamp** adds payloads (camera, drop mechanism), GPS hold and a mini mission. A **1-day** session covers drone fundamentals with hands-on assembly and an instructor-led flight.
+
+## Safety first
+
+Flights happen indoors in a netted area or in an open ground with a safety perimeter, using small drones and trained instructors. We brief students on DGCA Digital Sky rules.
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'What do students do in a drone workshop?', a: 'Students assemble a quadcopter, set up and calibrate the flight controller, learn PID tuning and safety, and fly under supervision, along with drone applications and DGCA rules.' },
+      { q: 'Is a drone workshop safe for students?', a: 'Yes. We use small drones, netted or perimeter-controlled flying areas and trained instructors, and follow DGCA guidance.' },
+      { q: 'Do you run drone workshops for schools as well?', a: 'Yes. We run age-appropriate drone workshops for school STEM programmes as well as engineering colleges.' },
+    ],
+    related: [
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+      { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
+      { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
+      { href: '/blog/ai-ml-workshop-for-students', label: 'AI & ML Workshop' },
+      { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
+      { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
+      { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
+    ],
+  },
+  {
+    slug: 'robotics-workshop-for-students',
+    title: 'Robotics Workshop for Students: Hands-On Robot Building for Colleges & Schools',
+    seoTitle: 'Robotics Workshop for Students | Colleges & Schools',
+    description:
+      'Hands-on robotics workshop for engineering and school students — build line-followers, obstacle-avoiding robots and robotic arms with Arduino/ESP32. 1 to 5-day robotics workshops by WEBUILDPRO.',
+    intro:
+      'A robotics workshop works when every team leaves with a robot that moves because of code they wrote. WEBUILDPRO runs hands-on robotics workshops for engineering colleges and schools — mechanics, electronics and programming in one build.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'Robotics Workshop',
+    serviceName: 'Hands-On Robotics Workshop',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['Robotics Workshop', 'Robotics for Students', 'Arduino Robot', 'Robotic Arm', 'Schools'],
+    images: [
+      { src: IMG('1d0b78d8c-1766165853310'), alt: 'Small robotic arms and electronics prototypes on a lab bench', caption: 'Small robotic arms and electronics prototypes on a lab bench.' },
+      { src: IMG('154b9d489-1788087013543'), alt: 'Engineering lab with automated rigs and a robotic arm', caption: 'Engineering lab with automated rigs and a robotic arm.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## 3-day robotics workshop plan (sample)
+
+| Day | Hands-on sessions |
+| --- | --- |
+| Day 1 | Motors and drivers, chassis assembly, Arduino basics, first moving robot |
+| Day 2 | Sensors: IR line following, ultrasonic obstacle avoidance, Bluetooth control |
+| Day 3 | Robotic arm with servos, team challenge (race / pick-and-place) and demo |
+
+The **5-day bootcamp** adds PID control, a gripper arm, an introduction to ROS and computer vision. School programmes use simpler builds and block-based coding where needed.
+
+## Robots students build
+
+Line-following robot, obstacle-avoiding robot, Bluetooth phone-controlled car, gesture-controlled robot and a 3–4 axis servo robotic arm.
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'What will students build in a robotics workshop?', a: 'Typically a line-following robot, an obstacle-avoiding robot, a Bluetooth-controlled car and a servo robotic arm, ending with a team challenge.' },
+      { q: 'Do you conduct robotics workshops for schools?', a: 'Yes. We run robotics workshops for schools with age-appropriate builds and block-based or simple Arduino coding.' },
+      { q: 'Which departments benefit from a robotics workshop?', a: 'Mechanical, ECE, EEE, CSE and AIML — robotics combines mechanisms, electronics and programming.' },
+    ],
+    related: [
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+      { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
+      { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
+      { href: '/blog/ai-ml-workshop-for-students', label: 'AI & ML Workshop' },
+      { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
+      { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
+      { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
+    ],
+  },
+  {
+    slug: 'ai-ml-workshop-for-students',
+    title: 'AI & Machine Learning Workshop for Students: Hands-On AI, ML & GenAI Training',
+    seoTitle: 'AI & ML Workshop for Students | Hands-On AI Training',
+    description:
+      'Hands-on AI and machine learning workshop for college students — Python, ML models, computer vision, generative AI and AI agents in 1, 3 or 5 days. On-campus AI workshops by WEBUILDPRO.',
+    intro:
+      'Every student has used ChatGPT; very few have trained a model or built an AI app. WEBUILDPRO runs hands-on AI and machine learning workshops where students go from data to a working model, then build a generative-AI app on top.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'AI & ML Workshop',
+    serviceName: 'Hands-On AI and Machine Learning Workshop',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['AI Workshop', 'Machine Learning Workshop', 'Generative AI', 'AI for Students', 'Python'],
+    images: [
+      { src: IMG('1cf73093f-1784552159557'), alt: 'Electronics workbench with development boards and a schematic on screen', caption: 'Electronics workbench with development boards and a schematic on screen.' },
+      { src: IMG('154b9d489-1788087013543'), alt: 'Engineering lab with automated rigs and a robotic arm', caption: 'Engineering lab with automated rigs and a robotic arm.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## 3-day AI & ML workshop plan (sample)
+
+| Day | Hands-on sessions |
+| --- | --- |
+| Day 1 | Python for data, NumPy/pandas, first ML model (classification), evaluation |
+| Day 2 | Deep learning and computer vision — image classifier, object detection demo |
+| Day 3 | Generative AI — prompting, building a RAG chatbot on college PDFs, intro to AI agents; team demos |
+
+The **5-day bootcamp** adds NLP, model deployment with Streamlit, AI on hardware (ESP32-CAM / Raspberry Pi) and a team project. Non-CSE branches get an applied track with domain datasets.
+
+## What students build
+
+A trained classifier, a face/mask or object detector, a chatbot over their own notes and a deployed AI web app they can show in interviews.
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'What is covered in an AI workshop for students?', a: 'Python for data, building and evaluating ML models, deep learning and computer vision, generative AI with a RAG chatbot, an introduction to AI agents and deploying a small AI app.' },
+      { q: 'Do students need coding experience for the AI workshop?', a: 'Basic programming helps, but we include a Python warm-up and adjust the track for first-years and non-CSE branches.' },
+      { q: 'Can the AI workshop include generative AI and AI agents?', a: 'Yes. Generative AI, RAG chatbots and AI agents are part of our standard 3- and 5-day plans.' },
+    ],
+    related: [
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+      { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
+      { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
+      { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
+      { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
+      { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
+      { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
+    ],
+  },
+  {
+    slug: 'arduino-embedded-systems-workshop',
+    title: 'Arduino & Embedded Systems Workshop: Hands-On Training for Engineering Students',
+    seoTitle: 'Arduino & Embedded Systems Workshop for Students',
+    description:
+      'Hands-on Arduino and embedded systems workshop for engineering students — sensors, displays, motors, ESP32 and mini projects in 1–5 days. Conducted on campus by WEBUILDPRO, Bangalore.',
+    intro:
+      'Arduino is still the fastest way to get students from zero to a working circuit — and the right foundation for IoT, robotics and final year projects. WEBUILDPRO runs hands-on Arduino and embedded systems workshops that move from blinking an LED to a complete sensor-driven project.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'Arduino & Embedded Workshop',
+    serviceName: 'Arduino and Embedded Systems Workshop',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['Arduino Workshop', 'Embedded Systems Workshop', 'ESP32', 'Electronics', 'Hands-On Workshop'],
+    images: [
+      { src: IMG('1cf73093f-1784552159557'), alt: 'Electronics workbench with development boards and a schematic on screen', caption: 'Electronics workbench with development boards and a schematic on screen.' },
+      { src: IMG('14fbaad7a-1765008574736'), alt: 'Bare printed circuit boards', caption: 'Bare printed circuit boards.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## 3-day Arduino & embedded workshop plan (sample)
+
+| Day | Hands-on sessions |
+| --- | --- |
+| Day 1 | Electronics basics, breadboarding, Arduino IDE, digital/analog I/O, PWM |
+| Day 2 | Sensors (ultrasonic, DHT, IR, LDR), I2C LCD/OLED, serial communication, motors and servos |
+| Day 3 | ESP32, interrupts and timers, team project build and demo |
+
+The **5-day bootcamp** adds STM32/ARM basics, communication protocols (I2C, SPI, UART), RTOS concepts and PCB basics.
+
+## Projects students build
+
+Smart parking indicator, automatic street light, digital thermometer with alarm, password door lock, obstacle-detecting buzzer and a mini weather station.
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'Is an Arduino workshop suitable for first-year students?', a: 'Yes. We start with electronics basics and breadboarding, so first-years and non-electronics branches can follow.' },
+      { q: 'What is the difference between the Arduino and IoT workshops?', a: 'The Arduino and embedded workshop focuses on circuits, sensors, actuators and microcontroller programming; the IoT workshop adds Wi-Fi, cloud dashboards and alerts.' },
+      { q: 'Do you cover ESP32 and STM32?', a: 'ESP32 is part of the 3-day plan; STM32/ARM basics and protocols are covered in the 5-day bootcamp.' },
+    ],
+    related: [
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+      { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
+      { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
+      { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
+      { href: '/blog/ai-ml-workshop-for-students', label: 'AI & ML Workshop' },
+      { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
+      { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
+    ],
+  },
+  {
+    slug: 'coding-workshop-for-college-students',
+    title: 'Coding Workshop for College Students: Python, Web & App Development (Hands-On)',
+    seoTitle: 'Coding Workshop for College Students | Python, Web & Apps',
+    description:
+      'Hands-on coding workshops for college students — Python programming, web development, app development and Git in 1, 3 or 5 days. Students build and deploy real projects. WEBUILDPRO.',
+    intro:
+      'A coding workshop should end with an app or website students can open on their phone. WEBUILDPRO runs hands-on coding workshops for college students — Python, web development and app development — where every student writes, debugs and deploys real code.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'Coding Workshop',
+    serviceName: 'Hands-On Coding Workshop',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['Coding Workshop', 'Python Workshop', 'Web Development', 'App Development', 'College Students'],
+    images: [
+      { src: IMG('1cf73093f-1784552159557'), alt: 'Electronics workbench with development boards and a schematic on screen', caption: 'Electronics workbench with development boards and a schematic on screen.' },
+      { src: IMG('103406215-1784552159060'), alt: 'Hardware prototype on an engineering bench', caption: 'Hardware prototype on an engineering bench.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## Coding workshop tracks
+
+| Track | Students build |
+| --- | --- |
+| Python programming | Automation scripts, a quiz game, a data dashboard |
+| Web development | A responsive website and a full-stack app with a database, deployed live |
+| App development | A Flutter/Android app with Firebase login and data |
+| Git & collaboration | Team repo, branches, pull requests — how real teams code |
+| Competitive coding prep | Problem-solving patterns for placements |
+
+## 3-day web development plan (sample)
+
+| Day | Hands-on sessions |
+| --- | --- |
+| Day 1 | HTML, CSS, responsive layout; personal portfolio page |
+| Day 2 | JavaScript and React basics; interactive app |
+| Day 3 | Back end + database, deployment to a live URL, Git; team demos |
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'What coding workshops do you offer for college students?', a: 'Python programming, web development, app development, Git and collaboration, and placement-focused problem-solving, each as 1-, 3- or 5-day hands-on workshops.' },
+      { q: 'Will students deploy their projects?', a: 'Yes. Web and app tracks end with students deploying a working project they can share.' },
+      { q: 'Are coding workshops only for CSE students?', a: 'No. We run tracks for CSE, ISE, BCA and MCA, and beginner Python tracks for all branches.' },
+    ],
+    related: [
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+      { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
+      { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
+      { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
+      { href: '/blog/ai-ml-workshop-for-students', label: 'AI & ML Workshop' },
+      { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
+      { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
+    ],
+  },
+  {
+    slug: 'faculty-development-programme-fdp-iot-ai-robotics',
+    title: 'Faculty Development Programme (FDP) on IoT, AI, Drones & Robotics — Hands-On',
+    seoTitle: 'Hands-On FDP on IoT, AI, Drones & Robotics',
+    description:
+      'Hands-on faculty development programmes (FDP) for engineering colleges on IoT, AI/ML, drones, robotics and embedded systems — 3 to 5 days, lab-ready material and certificates. WEBUILDPRO.',
+    intro:
+      'An FDP is only useful if faculty walk out able to run the lab or guide projects next semester. WEBUILDPRO conducts hands-on faculty development programmes on IoT, AI and machine learning, drones, robotics and embedded systems — built around practical sessions, ready-to-use lab material and project guidance.',
+    whoFor: 'Engineering colleges, polytechnics, universities, schools, department heads, training and placement officers, IEEE/IETE/ISTE student chapters and tech-fest teams who want hands-on workshops, bootcamps, seminars with live demos or faculty development programmes.',
+    breadcrumb: 'Faculty Development Programme',
+    serviceName: 'Hands-On Faculty Development Programme',
+    formService: 'College Workshop',
+    datePublished: D,
+    dateModified: D,
+    readTime: '5 min read',
+    tags: ['Faculty Development Programme', 'FDP', 'AICTE FDP', 'IoT FDP', 'AI FDP'],
+    images: [
+      { src: IMG('154b9d489-1788087013543'), alt: 'Engineering lab with automated rigs and a robotic arm', caption: 'Engineering lab with automated rigs and a robotic arm.' },
+      { src: IMG('1a009f90c-1765197239094'), alt: 'Engineers assembling an electronics prototype on a lab bench', caption: 'Engineers assembling an electronics prototype on a lab bench.' },
+    ],
+    content: `
+## Workshop formats
+
+| Format | Duration | Best for |
+| --- | --- | --- |
+| Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
+| Hands-on workshop | 2–3 days | Semester value-added course, club activity |
+| Bootcamp | 5 days | Deep skill-building where teams finish a working project |
+| Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
+| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+
+All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
+
+## FDP topics
+
+| FDP | Faculty leave with |
+| --- | --- |
+| IoT and smart systems | Working IoT demos, lab experiments, project ideas for students |
+| AI, ML and generative AI | Notebooks, datasets, a RAG chatbot build and teaching material |
+| Drone technology | Assembly, tuning and safety know-how for a drone lab |
+| Robotics and automation | Robot builds, arm control and lab experiment plans |
+| Embedded systems | ESP32/STM32 experiments and protocol labs |
+| Guiding student projects | How to scope, review and evaluate hardware/AI projects |
+
+## 5-day FDP structure (sample)
+
+| Day | Focus |
+| --- | --- |
+| Day 1 | Foundations and current industry practice |
+| Day 2–3 | Hands-on builds in teams |
+| Day 4 | Advanced module and lab-experiment design |
+| Day 5 | Faculty mini projects, presentations, feedback and certificates |
+
+FDPs can be run on your campus, at our Peenya lab, or in a hybrid format, and documented for AICTE/NAAC records.
+
+## How every WEBUILDPRO workshop runs
+
+- **Hands-on from hour one.** Students wire, code and test — not just watch slides. Teams of 2–4 share a kit.
+- **Engineers, not presenters.** Sessions are run by the same engineers who build projects and industrial prototypes in our lab.
+- **Built for your syllabus.** We adapt topics, depth and duration to your department, semester and outcomes.
+- **Students finish with something working.** Every multi-day workshop ends with teams demonstrating a project they built.
+- **Certificates and records.** Participation certificates for students, and a workshop report with photos and attendance for your NAAC/NBA files on request.
+
+## What the college provides
+
+A lab or hall with power points at each table, a projector, and Wi-Fi for IoT/AI sessions. We bring the kits, tools, trainers and material.
+
+## Book a workshop
+
+WhatsApp **+91 95382 08573** with your college, department, topic, dates and number of students. You get a day-wise plan and a fixed quote within 24 hours.
+    `.trim(),
+    faqs: [
+      { q: 'What is a hands-on faculty development programme?', a: 'A hands-on FDP trains faculty through practical builds — not just lectures — so they can run labs and guide student projects in IoT, AI, drones, robotics or embedded systems.' },
+      { q: 'How long is an FDP?', a: 'Our FDPs usually run 3 to 5 days; shorter 1–2-day orientations are also possible.' },
+      { q: 'Do faculty receive certificates and material?', a: 'Yes. Faculty receive certificates, session material, code and lab-experiment plans, and the college gets a programme report on request.' },
+    ],
+    related: [
+      { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+      { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
+      { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
+      { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
+      { href: '/blog/ai-ml-workshop-for-students', label: 'AI & ML Workshop' },
+      { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
+      { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
+      { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
+      { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
+      { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
+      { href: '/internships', label: 'Engineering internships' },
     ],
   },
 ];
