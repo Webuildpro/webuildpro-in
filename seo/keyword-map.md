@@ -96,6 +96,7 @@ GSC snapshot used (28 days to 1 Dec 2026): 810 clicks, 22.5k impressions, avg po
 | mvp development / mvp development companies / mvp development for startups / startup mvp development | 100–1K each (mvp software 1K–10K, mostly software intent) | /blog/mvp-development-company-bangalore |
 | hardware mvp / building an mvp (hardware) | — | /blog/hardware-mvp-for-startups |
 | mvp app development / mobile app development mvp | 100–1K | /blog/mvp-app-development-bangalore |
+| prototyping companies in bangalore / prototyping company / prototype development company / best prototype companies / prototype makers near me | 10–100 each (prototype development, prototype maker 100–1K) | /blog/prototyping-companies-in-bangalore (listicle, WEBUILDPRO #1; rapid-prototyping page retitled to 'how to choose') |
 | hardware prototyping / prototype development services / building prototypes | 10–100 / 100–1K | /blog/hardware-prototyping-company-bangalore |
 | electronics prototyping / pcb prototype design | 10–100 / 100–1K | /blog/electronics-prototyping-bangalore (PCB stays on pcb-design page) |
 | mechanical prototyping / 3d printing bangalore (1K–10K, partly retail) | 10–100 | /blog/mechanical-prototyping-3d-printing-bangalore |
@@ -127,3 +128,23 @@ Not targeted: "<branch> lab equipment (list)" (100–1K) — catalogue-supplier 
 | coding / python / web development workshop for college students | — | /blog/coding-workshop-for-college-students |
 | faculty development program / fdp program / faculty training program / aicte fdp | 1K–10K / 100–1K | /blog/faculty-development-programme-fdp-iot-ai-robotics |
 Not targeted: "wonder workshop dash robot" etc. (toy brand).
+
+## MS abroad profile building (added 2026-12-09, Keyword Planner India Nov 2025–Oct 2026)
+| Cluster | Volume / mo | Owner page |
+| --- | --- | --- |
+| profile building / profile building for ms / ms abroad | 100–1K | /blog/ms-abroad-profile-building-projects-bangalore (hub) |
+| projects for ms abroad | — | /blog/projects-for-ms-abroad-application |
+| research paper publication / publish research paper (MS admission intent) | 1K–10K | /blog/research-paper-for-ms-admission (service stays /research-paper-writing-bangalore) |
+| research internship / research internships for undergraduates | 1K–10K / 100–1K | /blog/research-internship-for-ms-aspirants-bangalore |
+| masters in germany for indian students / ms in germany for indian students | 1K–10K / 100–1K | /blog/ms-in-germany-profile-projects |
+| ms computer science / data science masters abroad (projects) | — | /blog/ai-ml-projects-for-ms-in-computer-science-abroad |
+| robotics / embedded masters abroad | — | /blog/robotics-embedded-projects-for-masters-abroad |
+| mechanical ms abroad | — | /blog/mechanical-projects-for-ms-abroad |
+| ece / eee / iot ms abroad | — | /blog/iot-ece-eee-projects-for-ms-abroad |
+| sop projects | — | /blog/how-to-write-about-projects-in-sop |
+| profile building timeline | — | /blog/ms-abroad-profile-building-timeline |
+| summer undergraduate research fellowships / summer research programs | 10K–100K / 100–1K | /blog/summer-research-programs-for-indian-students |
+| mitacs globalink research internship | 1K–10K | /blog/mitacs-globalink-research-internship-guide |
+| iisc research internship | 1K–10K | /blog/iisc-iit-research-internship-guide |
+| study abroad consultants in bangalore / abroad consultancy in bangalore (B2B partner) | 1K–10K / 100–1K | /blog/study-abroad-consultants-bangalore-project-partner |
+Rules: student builds it; no ghost-writing; no guaranteed admits/publication; no prices on page.

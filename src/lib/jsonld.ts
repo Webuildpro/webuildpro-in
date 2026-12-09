@@ -37,7 +37,7 @@ export function organizationSchema() {
     logo: { '@type': 'ImageObject', url: BUSINESS.logo, width: 719, height: 728 },
     image: BUSINESS.image,
     description:
-      'Engineering project, internship and industrial prototyping centre in Peenya, Bangalore. Final year, IEEE and mini projects for CSE, ECE, EEE, Mechanical and Civil students — designed, built and tested in our lab, delivered online and offline across India.',
+      'Premium end-to-end prototyping company and engineering project centre in Peenya, Bangalore — product design and CAD, 3D printing, circuit design, firmware and app coding, and optional PCB design for startups, companies and inventors; plus mentored profile-building projects for students applying to MS abroad. Final year, IEEE and mini projects for CSE, ECE, EEE, Mechanical and Civil students — designed, built and tested in our lab, delivered online and offline across India.',
     telephone: BUSINESS.phone,
     priceRange: '₹₹',
     currenciesAccepted: 'INR',

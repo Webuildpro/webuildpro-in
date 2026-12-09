@@ -110,20 +110,26 @@ function Body({ content, images }: { content: string; images: IndustrialArticleD
   return <>{out}</>;
 }
 
+const ABROAD_HUB = '/blog/ms-abroad-profile-building-projects-bangalore';
+
 export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
   const path = `/blog/${a.slug}`;
+  const abroad = a.variant === 'abroad';
+  const parent = abroad ? { name: 'MS Abroad Projects', url: ABROAD_HUB } : { name: 'Industrial', url: '/industrial' };
+  const showParent = parent.url !== path;
   const wa = `https://wa.me/919538208573?text=${encodeURIComponent(`Hi WEBUILDPRO, I found you on "${a.title.split(':')[0]}". I want to discuss: `)}`;
   const headings = a.content.split('\n').filter((l) => l.trim().startsWith('## ')).map((l) => l.trim().slice(3));
   const date = new Date(a.dateModified + 'T00:00:00Z').toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ name: 'Home', url: '/' }, { name: 'Industrial', url: '/industrial' }, { name: a.breadcrumb, url: path }]} />
+      <BreadcrumbJsonLd items={[{ name: 'Home', url: '/' }, ...(showParent ? [parent] : []), { name: a.breadcrumb, url: path }]} />
       <BlogPostingJsonLd headline={a.title} datePublished={a.datePublished} dateModified={a.dateModified} description={a.description} slug={a.slug} image={`${BASE_URL}${a.images[0].src}`} />
       <JsonLdScript
         nodes={[
-          serviceSchema({ name: a.serviceName, description: a.description, path, serviceType: a.serviceName, areaServed: 'Bengaluru', audience: 'Industries, companies, startups, R&D labs, colleges and individual inventors' }),
+          serviceSchema({ name: a.serviceName, description: a.description, path, serviceType: a.serviceName, areaServed: 'Bengaluru', audience: abroad ? 'Engineering students and graduates applying for MS / masters abroad, and study-abroad consultants' : 'Industries, companies, startups, R&D labs, colleges and individual inventors' }),
           faqSchema(a.faqs),
+          ...(a.extraSchema ?? []),
         ]}
       />
       <Header />
@@ -135,14 +141,18 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
               <ol className="flex items-center gap-2 text-xs text-muted-foreground flex-wrap">
                 <li><Link href="/" className="hover:text-foreground">Home</Link></li>
                 <li aria-hidden="true"><Icon name="ChevronRightIcon" size={12} /></li>
-                <li><Link href="/industrial" className="hover:text-foreground">Industrial</Link></li>
-                <li aria-hidden="true"><Icon name="ChevronRightIcon" size={12} /></li>
+                {showParent && (
+                  <>
+                    <li><Link href={parent.url} className="hover:text-foreground">{parent.name}</Link></li>
+                    <li aria-hidden="true"><Icon name="ChevronRightIcon" size={12} /></li>
+                  </>
+                )}
                 <li className="text-foreground font-medium" aria-current="page">{a.breadcrumb}</li>
               </ol>
             </nav>
-            <span className="micro-label block mb-3">// FOR INDUSTRIES · COMPANIES · STARTUPS · LABS · INDIVIDUALS</span>
+            <span className="micro-label block mb-3">{abroad ? '// FOR MS-ABROAD ASPIRANTS · ENGINEERING STUDENTS · STUDY-ABROAD CONSULTANTS' : '// FOR INDUSTRIES · COMPANIES · STARTUPS · LABS · INDIVIDUALS'}</span>
             <h1 id="ia-title" className="text-hero-lg font-bold text-foreground mb-4 leading-tight max-w-4xl">{a.title}</h1>
-            <p className="text-muted-foreground text-base max-w-3xl mb-5 leading-relaxed">{a.intro}</p>
+            <p className="text-muted-foreground text-base max-w-3xl mb-5 leading-relaxed" dangerouslySetInnerHTML={{ __html: inline(a.intro) }} />
             <p className="text-xs text-muted-foreground font-mono mb-6">WEBUILDPRO India · Peenya, Bengaluru · Updated {date} · {a.readTime}</p>
             <div className="flex flex-col sm:flex-row gap-3 mb-6">
               <a href={`tel:${PHONE}`} className="btn-primary inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold">
@@ -158,7 +168,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
             <ul className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-foreground">
               <li><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-foreground"><Icon name="StarIcon" variant="solid" size={14} className="text-primary" />4.8 on Google — read reviews</a></li>
               <li className="inline-flex items-center gap-1.5"><Icon name="MapPinIcon" size={14} className="text-accent" />Lab in Peenya 2nd Stage</li>
-              <li className="inline-flex items-center gap-1.5"><Icon name="ShieldCheckIcon" size={14} className="text-accent" />NDA before drawings</li>
+              <li className="inline-flex items-center gap-1.5"><Icon name="ShieldCheckIcon" size={14} className="text-accent" />{abroad ? 'You build it, you own it' : 'NDA before drawings'}</li>
               <li className="inline-flex items-center gap-1.5"><Icon name="WrenchScrewdriverIcon" size={14} className="text-accent" />Building since 2021</li>
             </ul>
           </div>
@@ -214,15 +224,20 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
         <section id="enquiry" className="py-14 bg-secondary scroll-mt-20" aria-labelledby="ia-enquiry">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-5 gap-8">
             <div className="lg:col-span-2">
-              <span className="micro-label block mb-3">// INDUSTRIAL ENQUIRY</span>
-              <h2 id="ia-enquiry" className="text-section-xl font-bold text-foreground mb-4">Tell us what you want built.</h2>
+              <span className="micro-label block mb-3">{abroad ? '// FREE PROFILE CALL' : '// INDUSTRIAL ENQUIRY'}</span>
+              <h2 id="ia-enquiry" className="text-section-xl font-bold text-foreground mb-4">{abroad ? 'Tell us your target course and intake.' : 'Tell us what you want built.'}</h2>
               <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                A sketch, a WhatsApp voice note or a full spec sheet — any of them is enough to start. You get a call from the engineer who will actually work on it, and a fixed quote within 24 hours.
+                {abroad
+                  ? 'Share your branch, target countries, intake and what you have built so far. A mentor calls you back, suggests a project that fits your target programmes, and sends a fixed quote within 24 hours.'
+                  : 'A sketch, a WhatsApp voice note or a full spec sheet — any of them is enough to start. You get a call from the engineer who will actually work on it, and a fixed quote within 24 hours.'}
               </p>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li className="flex gap-2"><Icon name="CheckCircleIcon" size={16} className="text-primary flex-shrink-0 mt-0.5" />Companies, startups, labs, colleges and individuals</li>
-                <li className="flex gap-2"><Icon name="CheckCircleIcon" size={16} className="text-primary flex-shrink-0 mt-0.5" />One unit or a small batch</li>
-                <li className="flex gap-2"><Icon name="CheckCircleIcon" size={16} className="text-primary flex-shrink-0 mt-0.5" />Visit the Peenya lab or work with us remotely</li>
+                {(abroad
+                  ? ['Students and graduates applying for MS / masters abroad', 'Study-abroad consultants — referral share or white-label', 'Build in the Peenya lab or online with a mentor']
+                  : ['Companies, startups, labs, colleges and individuals', 'One unit or a small batch', 'Visit the Peenya lab or work with us remotely']
+                ).map((t) => (
+                  <li key={t} className="flex gap-2"><Icon name="CheckCircleIcon" size={16} className="text-primary flex-shrink-0 mt-0.5" />{t}</li>
+                ))}
               </ul>
             </div>
             <div className="lg:col-span-3">

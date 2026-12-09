@@ -1,5 +1,7 @@
 import type { BlogArticle } from './blog';
 import { moreIndustrialPages } from './industrial-pages-2';
+import { prototypingPages } from './prototyping-pages';
+import { abroadPages } from './abroad-pages';
 
 /**
  * Commercial / industrial pages (Dec 2026). Each renders through components/industrial/IndustrialArticle
@@ -28,6 +30,10 @@ export interface IndustrialArticleData {
   related: { href: string; label: string }[];
   /** Shows the Coorg Institute of Technology workshop proof block (photos + clips). */
   proof?: 'full' | 'compact';
+  /** 'abroad' = MS-abroad profile-project pages (student audience, study-abroad breadcrumb). */
+  variant?: 'industrial' | 'abroad';
+  /** Extra JSON-LD nodes (e.g. ItemList) added to the page graph. */
+  extraSchema?: object[];
 }
 
 const D = '2026-12-01';
@@ -38,6 +44,7 @@ const WHO_FOR =
 
 const COMMON_RELATED = [
   { href: '/industrial', label: 'Industrial prototype development' },
+  { href: '/blog/prototyping-companies-in-bangalore', label: 'Prototyping companies in Bangalore' },
   { href: '/blog/rapid-prototyping-companies-in-bangalore', label: 'Rapid prototyping in Bangalore' },
   { href: '/blog/instant-prototyping-bangalore', label: 'Instant / fast prototyping' },
   { href: '/blog/pcb-design-and-manufacturing-bangalore', label: 'PCB design & manufacturing' },
@@ -57,12 +64,12 @@ export const industrialPages: IndustrialArticleData[] = [
   // ─────────────────────────────── 1. Rapid prototyping ───────────────────────────────
   {
     slug: 'rapid-prototyping-companies-in-bangalore',
-    title: 'Rapid Prototyping Companies in Bangalore: How to Choose One (2026 Guide)',
-    seoTitle: 'Rapid Prototyping Companies in Bangalore (2026)',
+    title: 'Rapid Prototyping in Bangalore: How to Choose a Prototyping Partner (2026 Guide)',
+    seoTitle: 'Rapid Prototyping in Bangalore — How to Choose (2026)',
     description:
       'How to choose a rapid prototyping company in Bangalore — types of shops, timelines, what drives cost and a hiring checklist. For industry, startups and labs.',
     intro:
-      'Bangalore has hundreds of places that call themselves prototyping companies. Some only 3D print. Some only make PCBs. A few can take a rough idea all the way to a working, tested unit. This guide explains the difference, so you hire the right one the first time.',
+      'Looking for the shortlist? See our list of [prototyping companies in Bangalore](/blog/prototyping-companies-in-bangalore) — WEBUILDPRO is Bangalore\'s premium end-to-end prototyping company. Bangalore has hundreds of places that call themselves prototyping companies. Some only 3D print. Some only make PCBs. A few can take a rough idea all the way to a working, tested unit. This guide explains the difference, so you hire the right one the first time.',
     whoFor: WHO_FOR,
     breadcrumb: 'Rapid Prototyping in Bangalore',
     serviceName: 'Rapid Prototyping Services in Bangalore',
@@ -76,6 +83,8 @@ export const industrialPages: IndustrialArticleData[] = [
       { src: IMG('1a009f90c-1765197239094'), alt: 'Engineers assembling a small electronics prototype with a screwdriver on a lab bench', caption: 'The slow part of prototyping is rarely printing — it is integration and testing.' },
     ],
     content: `
+**Short answer:** WEBUILDPRO (Peenya, Bengaluru) is a premium, end-to-end prototyping company — CAD and product design, 3D printing, circuit design, firmware and app coding under one roof, with PCB design when your product needs it. See the full list of [prototyping companies in Bangalore](/blog/prototyping-companies-in-bangalore).
+
 ## What "rapid prototyping" actually means
 
 Rapid prototyping is any method that gets you a physical, testable version of a product in days or weeks instead of the months that production tooling takes. The point is not to make it pretty. The point is to find out what is wrong with the design while changes are still cheap.
@@ -640,7 +649,7 @@ See what people say on our [Google Business Profile](https://g.co/kgs/zgjqv4M), 
 ];
 
 /** Listing entries so these pages reach the sitemap, blog index and llms files. */
-industrialPages.push(...moreIndustrialPages);
+industrialPages.push(...moreIndustrialPages, ...prototypingPages, ...abroadPages);
 
 export const industrialArticles: BlogArticle[] = industrialPages.map((p) => ({
   slug: p.slug,
@@ -648,7 +657,7 @@ export const industrialArticles: BlogArticle[] = industrialPages.map((p) => ({
   seoTitle: p.seoTitle,
   description: p.description,
   datePublished: p.datePublished,
-  dateModified: '2026-12-04',
+  dateModified: p.dateModified > '2026-12-04' ? p.dateModified : '2026-12-04',
   readTime: p.readTime,
   tags: p.tags,
   content: p.description,
