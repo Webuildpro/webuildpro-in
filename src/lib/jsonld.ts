@@ -119,8 +119,8 @@ export function organizationSchema() {
     // AggregateRating — E-E-A-T trust signal; helps AI engines evaluate credibility
     aggregateRating: {
       '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '85',
+      ratingValue: '4.7',
+      reviewCount: '70',
       bestRating: '5',
       worstRating: '1',
     },

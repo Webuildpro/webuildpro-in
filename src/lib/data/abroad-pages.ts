@@ -882,7 +882,7 @@ That matters to you: a project the student cannot defend becomes your problem at
 ## Why WEBUILDPRO
 
 - Physical lab in Peenya, Bengaluru, building since 2021.
-- 300+ engineering projects delivered; 4.8★ on Google.
+- 300+ engineering projects delivered; 4.7★ on Google.
 - Hands-on college workshops and faculty programmes — see our [IoT workshop work](/blog/iot-workshop-for-engineering-students).
 - A real engineer on WhatsApp, fixed quote within 24 hours.
 

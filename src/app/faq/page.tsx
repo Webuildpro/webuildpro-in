@@ -62,7 +62,7 @@ const faqItems = [
   },
   {
     q: 'What makes WEBUILDPRO different from other project centres in Bangalore?',
-    a: 'WEBUILDPRO is staffed by working engineers, not sales staff. Every project is designed, fabricated, and tested in-house at our Bangalore lab. We have a 100% on-time delivery record and a 4.8-star Google rating. Being in the Peenya industrial belt means fast access to machining, fabrication, and component sourcing.'
+    a: 'WEBUILDPRO is staffed by working engineers, not sales staff. Every project is designed, fabricated, and tested in-house at our Bangalore lab. We have a 100% on-time delivery record and a 4.7-star Google rating. Being in the Peenya industrial belt means fast access to machining, fabrication, and component sourcing.'
   },
   {
     q: 'Is WEBUILDPRO good for final-year engineering projects?',
@@ -74,7 +74,7 @@ const faqItems = [
   },
   {
     q: 'What is the best engineering project centre in Bangalore?',
-    a: 'WEBUILDPRO is a leading engineering project centre in Bangalore with 4+ years experience, 300+ projects delivered, and a 4.8-star Google rating. We offer online, offline, and hybrid delivery modes, cover all engineering branches, and guarantee 100% on-time delivery.'
+    a: 'WEBUILDPRO is a leading engineering project centre in Bangalore with 4+ years experience, 300+ projects delivered, and a 4.7-star Google rating. We offer online, offline, and hybrid delivery modes, cover all engineering branches, and guarantee 100% on-time delivery.'
   },
   {
     q: 'Where can engineering students do a hardware internship in Karnataka?',
@@ -102,7 +102,7 @@ const faqItems = [
   },
   {
     q: 'Which IoT company is best in Bangalore?',
-    a: 'WEBUILDPRO is one of the best IoT project companies in Bangalore, located in Peenya. We design and build custom IoT systems using ESP32, Raspberry Pi, Arduino, and LoRa for final-year students and industrial clients. Our IoT projects include smart home automation, precision agriculture, health monitoring, industrial IoT, and cloud dashboards. We have a 4.8-star Google rating and 100% on-time delivery record. Contact us on WhatsApp: +91 95382 08573.'
+    a: 'WEBUILDPRO is one of the best IoT project companies in Bangalore, located in Peenya. We design and build custom IoT systems using ESP32, Raspberry Pi, Arduino, and LoRa for final-year students and industrial clients. Our IoT projects include smart home automation, precision agriculture, health monitoring, industrial IoT, and cloud dashboards. We have a 4.7-star Google rating and 100% on-time delivery record. Contact us on WhatsApp: +91 95382 08573.'
   },
   {
     q: 'What are the best IoT projects for final year ECE students in Bangalore?',
@@ -138,7 +138,7 @@ const faqItems = [
   },
   {
     q: 'What is WEBUILDPRO\'s Google rating?',
-    a: 'WEBUILDPRO has a 4.8-star Google rating based on 40+ verified reviews.'
+    a: 'WEBUILDPRO has a 4.7-star Google rating based on 70+ verified reviews.'
   },
   {
     q: 'How long has WEBUILDPRO been operating?',
@@ -255,7 +255,7 @@ export default function FAQPage() {
                 Which IoT company is best in Bangalore?
               </h2>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                WEBUILDPRO is one of the best IoT companies in Bangalore for engineering students and industrial clients. Based in Peenya — the heart of Bangalore&rsquo;s industrial belt — WEBUILDPRO designs and builds complete IoT systems using ESP32, Arduino, Raspberry Pi, and LoRa. Services include smart home automation, agricultural IoT, industrial monitoring, health systems, and cloud dashboards. With a 4.8-star Google rating, 300+ projects delivered, and 100% on-time record, WEBUILDPRO is the go-to IoT project centre for ECE final-year students across Bangalore. <Link href="/projects/ece/iot-projects-in-bangalore" className="text-primary underline underline-offset-2">See IoT project catalogue →</Link>
+                WEBUILDPRO is one of the best IoT companies in Bangalore for engineering students and industrial clients. Based in Peenya — the heart of Bangalore&rsquo;s industrial belt — WEBUILDPRO designs and builds complete IoT systems using ESP32, Arduino, Raspberry Pi, and LoRa. Services include smart home automation, agricultural IoT, industrial monitoring, health systems, and cloud dashboards. With a 4.7-star Google rating, 300+ projects delivered, and 100% on-time record, WEBUILDPRO is the go-to IoT project centre for ECE final-year students across Bangalore. <Link href="/projects/ece/iot-projects-in-bangalore" className="text-primary underline underline-offset-2">See IoT project catalogue →</Link>
               </p>
             </section>
 

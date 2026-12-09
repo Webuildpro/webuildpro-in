@@ -166,7 +166,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
               </a>
             </div>
             <ul className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-foreground">
-              <li><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-foreground"><Icon name="StarIcon" variant="solid" size={14} className="text-primary" />4.8 on Google — read reviews</a></li>
+              <li><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-foreground"><Icon name="StarIcon" variant="solid" size={14} className="text-primary" />4.7 on Google — read reviews</a></li>
               <li className="inline-flex items-center gap-1.5"><Icon name="MapPinIcon" size={14} className="text-accent" />Lab in Peenya 2nd Stage</li>
               <li className="inline-flex items-center gap-1.5"><Icon name="ShieldCheckIcon" size={14} className="text-accent" />{abroad ? 'You build it, you own it' : 'NDA before drawings'}</li>
               <li className="inline-flex items-center gap-1.5"><Icon name="WrenchScrewdriverIcon" size={14} className="text-accent" />Building since 2021</li>
@@ -204,7 +204,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
                 <p className="micro-label mb-3">// TALK TO AN ENGINEER</p>
                 <a href={`tel:${PHONE}`} className="flex items-center gap-2 text-sm text-foreground font-semibold mb-3 hover:text-primary"><Icon name="PhoneIcon" size={16} className="text-primary" />95382 08573</a>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground mb-3 hover:text-primary"><Icon name="ChatBubbleLeftRightIcon" size={16} className="text-primary" />WhatsApp</a>
-                <a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground mb-3 hover:text-primary"><Icon name="StarIcon" size={16} className="text-primary" />Google reviews (4.8★)</a>
+                <a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground mb-3 hover:text-primary"><Icon name="StarIcon" size={16} className="text-primary" />Google reviews (4.7★)</a>
                 <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="flex items-start gap-2 text-sm text-muted-foreground hover:text-primary"><Icon name="MapPinIcon" size={16} className="text-primary flex-shrink-0 mt-0.5" /><span>Peenya 2nd Stage, Bengaluru 560058 · Mon–Sat 10–7</span></a>
               </div>
               {headings.length > 3 && (

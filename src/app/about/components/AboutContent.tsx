@@ -8,7 +8,7 @@ const stats = [
 { value: '300+', label: 'Projects Delivered' },
 { value: '4+', label: 'Years Operating' },
 { value: '5', label: 'Engineering Branches' },
-{ value: '4.8★', label: 'Google Rating' }];
+{ value: '4.7★', label: 'Google Rating' }];
 
 
 const workspacePhotos = [
@@ -46,7 +46,7 @@ const keyFacts = [
 { label: 'Track record', value: '300+ projects delivered, 100% on-time delivery' },
 { label: 'Branches covered', value: 'CSE/ISE/AI-ML/BCA/MCA, ECE, EEE, Mechanical, Civil/Mining' },
 { label: 'Delivery modes', value: 'Offline (in-person at Bangalore lab), Online (remote, pan-India), Hybrid' },
-{ label: 'Rating', value: '4.8 on Google (40+ reviews)' },
+{ label: 'Rating', value: '4.7 on Google (70+ reviews)' },
 { label: 'Typical project timeline', value: '2–4 weeks for academic projects, 4–12 weeks for industrial prototypes' },
 { label: 'Deliverables', value: 'Working unit, full source code, circuit diagrams, BOM, documentation, PPT support' },
 { label: 'Internship certificate', value: 'Yes, verifiable completion certificate earned on real build' },
@@ -100,7 +100,7 @@ export default function AboutContent() {
                 We work across five engineering branches — CSE/AI/ML, Mechanical, ECE, EEE and Civil — and we run a parallel industrial capability for companies and startup founders who need prototypes built under NDA. The discipline required for confidential commercial work is the same discipline every student project gets.
               </p>
               <p>
-                Four years in, we&apos;ve delivered over 300 projects with a 100% on-time record and a 4.8-star Google rating. We&apos;re not the cheapest option in Bengaluru. We&apos;re the option that works on demo day.
+                Four years in, we&apos;ve delivered over 300 projects with a 100% on-time record and a 4.7-star Google rating. We&apos;re not the cheapest option in Bengaluru. We&apos;re the option that works on demo day.
               </p>
             </div>
           </div>
@@ -166,7 +166,7 @@ export default function AboutContent() {
                 </div>
                 <div className="flex items-start gap-2">
                   <Icon name="StarIcon" size={12} className="text-accent flex-shrink-0 mt-0.5" />
-                  <span>4.8★ Google rating</span>
+                  <span>4.7★ Google rating</span>
                 </div>
               </div>
               <a

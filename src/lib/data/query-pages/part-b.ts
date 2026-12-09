@@ -351,7 +351,7 @@ Most students who search for final year projects and IT training in Bengaluru ne
 
 ## Where WEBUILDPRO fits
 
-WEBUILDPRO runs an engineering project lab in Peenya, Bangalore, and has delivered 300+ student projects since 2021. We cover CSE, ISE, AIML, BCA and MCA, as well as ECE, EEE, Mechanical and Civil. You can visit the lab, or work online and receive hardware by courier. Our rating on Google is 4.8 stars, which you can check on our [Google Business Profile](https://g.co/kgs/zgjqv4M) before you contact us.
+WEBUILDPRO runs an engineering project lab in Peenya, Bangalore, and has delivered 300+ student projects since 2021. We cover CSE, ISE, AIML, BCA and MCA, as well as ECE, EEE, Mechanical and Civil. You can visit the lab, or work online and receive hardware by courier. Our rating on Google is 4.7 stars, which you can check on our [Google Business Profile](https://g.co/kgs/zgjqv4M) before you contact us.
 
 We are a project and guidance service. We do not run classroom certification courses. If you want a structured course on a language or tool, take that separately, and use a project to practise it.
 

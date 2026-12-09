@@ -114,7 +114,7 @@ const proofBlocks = [
 },
 {
   icon: 'StarIcon' as const,
-  title: '4.8★ on Google.',
+  title: '4.7★ on Google.',
   description: 'From students and companies who came back.',
   action: { label: 'Read Reviews', href: 'https://g.co/kgs/zgjqv4M' }
 }];
@@ -303,7 +303,7 @@ export default function AuthoritySection() {
                       
                     </svg>
                     <span className="text-xs text-muted-foreground font-medium">Google Reviews</span>
-                    <span className="text-xs text-yellow-400 font-bold">4.8★</span>
+                    <span className="text-xs text-yellow-400 font-bold">4.7★</span>
                   </div>
                 </div>
               </div>
