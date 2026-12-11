@@ -170,6 +170,20 @@ const blogArticles = [
   { label: 'Coding Workshop for College Students: Python, Web & App Development (Hands-On)', href: '/blog/coding-workshop-for-college-students' },
   { label: 'Faculty Development Programme (FDP) on IoT, AI, Drones & Robotics — Hands-On', href: '/blog/faculty-development-programme-fdp-iot-ai-robotics' },
   { label: 'Case Study: 5-Day Hands-On IoT Workshop at Coorg Institute of Technology', href: '/blog/iot-workshop-coorg-institute-of-technology' },
+  { label: 'Agentic AI Workshop for Colleges & Universities: Build Real AI Agents (1–5 Days, Hands-On)', href: '/blog/agentic-ai-workshop-for-colleges' },
+  { label: 'FDP on Agentic AI: 3–5 Day Hands-On Faculty Development Programme for Colleges', href: '/blog/faculty-development-programme-on-agentic-ai' },
+  { label: 'Generative AI Workshop for College Students: Prompt Engineering, RAG & GenAI Apps', href: '/blog/generative-ai-workshop-for-college-students' },
+  { label: 'AI Workshop for MBA & Management Students: AI Tools, No-Code Agents & Automation', href: '/blog/ai-workshop-for-mba-students' },
+  { label: 'AI, IoT & Robotics Workshop for Engineering Colleges: Build Smart Robots in 3–5 Days', href: '/blog/ai-iot-robotics-workshop-for-engineering-colleges' },
+  { label: '3D Printing & CAD Workshop for Engineering Students: Design, Slice and Print (1–3 Days)', href: '/blog/3d-printing-cad-workshop-for-students' },
+  { label: 'Technical Workshop Organisers for Colleges in India: Hands-On Training Partner for AI, IoT & Robotics', href: '/blog/technical-workshop-organisers-for-colleges-india' },
+  { label: '40+ Technical Workshop Topics for Engineering Students (2026–27): CSE, ECE, EEE, Mech & Civil', href: '/blog/technical-workshop-topics-for-engineering-students' },
+  { label: 'How to Organise a Technical Workshop in College: Step-by-Step Guide for HoDs & Coordinators', href: '/blog/how-to-organise-a-technical-workshop-in-college' },
+  { label: 'Hackathon & Ideathon Organisers for Colleges: AI, IoT & Hardware Hackathons on Campus', href: '/blog/hackathon-organisers-for-colleges' },
+  { label: 'Value-Added Courses List for Engineering Students (CSE, ECE, Mech, Civil): 30+ Hour Hands-On Certificate Courses', href: '/blog/value-added-courses-for-engineering-colleges' },
+  { label: 'Industry–Institute Collaboration for Engineering Colleges: MoU with a Hands-On Engineering Company', href: '/blog/industry-institute-collaboration-mou-engineering-colleges' },
+  { label: 'Hands-On Workshops for Colleges in Bangalore & Karnataka: AI, IoT, Robotics & Drones', href: '/blog/technical-workshops-for-colleges-in-bangalore-karnataka' },
+  { label: 'Hands-On Workshops for Colleges Across India: AI, Agentic AI, IoT & Robotics On Campus', href: '/blog/technical-workshops-for-colleges-across-india' },
 ];
 
 export default function SitemapPage() {

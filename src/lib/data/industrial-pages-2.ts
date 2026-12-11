@@ -1074,6 +1074,16 @@ All formats run **on your campus** anywhere in Karnataka and across India, or at
 | [Arduino & embedded workshop](/blog/arduino-embedded-systems-workshop) | Sensor-and-actuator projects on Arduino and ESP32 | ECE, EEE, Mech, first-years |
 | [Coding workshop](/blog/coding-workshop-for-college-students) | A Python app, a web app or a mobile app | CSE, ISE, BCA, MCA, all branches |
 | [Faculty development programme](/blog/faculty-development-programme-fdp-iot-ai-robotics) | Faculty-built demo projects and lab-ready material | All departments |
+| [Agentic AI workshop](/blog/agentic-ai-workshop-for-colleges) | Working AI agents, ending in an agent hackathon | CSE, AI-ML, MCA, MBA |
+| [Generative AI workshop](/blog/generative-ai-workshop-for-college-students) | A GenAI chatbot with RAG on real documents | All branches |
+| [AI workshop for MBA students](/blog/ai-workshop-for-mba-students) | No-code AI agents and business automations | MBA, BBA |
+| [AI, IoT & robotics workshop](/blog/ai-iot-robotics-workshop-for-engineering-colleges) | A smart robot with cloud control and AI vision | All engineering |
+| [3D printing & CAD workshop](/blog/3d-printing-cad-workshop-for-students) | A designed and printed functional part | Mech, ECE, CSE |
+| [FDP on agentic AI](/blog/faculty-development-programme-on-agentic-ai) | Faculty-built agents, lab manual and project ideas | CSE, AI-ML, IT, MCA |
+| [Value-added courses](/blog/value-added-courses-for-engineering-colleges) | 30+ hour certificate courses with a final project | All branches |
+| [Hackathons](/blog/hackathon-organisers-for-colleges) | AI, IoT and hardware hackathons on campus | All branches |
+
+Planning one? Read [how to organise a technical workshop in college](/blog/how-to-organise-a-technical-workshop-in-college), browse [40+ workshop topics](/blog/technical-workshop-topics-for-engineering-students), or see [what to look for in a workshop organiser](/blog/technical-workshop-organisers-for-colleges-india).
 
 ## Why hands-on beats a lecture
 
@@ -1115,6 +1125,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
       { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
@@ -1204,6 +1216,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
       { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
@@ -1293,6 +1307,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
       { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
@@ -1382,6 +1398,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
       { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
@@ -1471,6 +1489,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
       { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
@@ -1560,6 +1580,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
       { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
@@ -1653,6 +1675,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
       { href: '/blog/faculty-development-programme-fdp-iot-ai-robotics', label: 'Faculty Development Programme' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },
@@ -1750,6 +1774,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { href: '/blog/arduino-embedded-systems-workshop', label: 'Arduino & Embedded Workshop' },
       { href: '/blog/coding-workshop-for-college-students', label: 'Coding Workshop' },
       { href: '/blog/iot-workshop-coorg-institute-of-technology', label: 'CIT IoT Workshop Case Study' },
+      { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
+      { href: '/blog/value-added-courses-for-engineering-colleges', label: 'Value-Added Courses' },
       { href: '/blog/iot-trainer-kit-for-engineering-colleges', label: 'Custom IoT trainer kits' },
       { href: '/blog/robotics-lab-setup-for-engineering-colleges', label: 'Robotics lab setup' },
       { href: '/blog/drone-lab-setup-for-engineering-colleges', label: 'Drone lab setup' },

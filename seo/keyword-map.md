@@ -148,3 +148,22 @@ Not targeted: "wonder workshop dash robot" etc. (toy brand).
 | iisc research internship | 1K–10K | /blog/iisc-iit-research-internship-guide |
 | study abroad consultants in bangalore / abroad consultancy in bangalore (B2B partner) | 1K–10K / 100–1K | /blog/study-abroad-consultants-bangalore-project-partner |
 Rules: student builds it; no ghost-writing; no guaranteed admits/publication; no prices on page.
+
+## College workshops part 2 (added 2026-12-11; Keyword Planner India Dec 2025–Nov 2026)
+| Cluster | Volume / mo | Owner page |
+| --- | --- | --- |
+| agentic ai workshop / workshop on agentic ai | 100–1K / 10–100 | /blog/agentic-ai-workshop-for-colleges |
+| fdp on agentic ai / agentic ai fdp / faculty development program on agentic ai | rising | /blog/faculty-development-programme-on-agentic-ai |
+| generative ai workshop | 100–1K | /blog/generative-ai-workshop-for-college-students |
+| ai workshop for mba students / ai for business workshop | — | /blog/ai-workshop-for-mba-students |
+| iot with robotics workshop / ai and robotics workshop | — | /blog/ai-iot-robotics-workshop-for-engineering-colleges |
+| 3d printing workshop | 100–1K | /blog/3d-printing-cad-workshop-for-students |
+| workshop organisers / training partner / resource person for colleges | 10–100 (high competition) | /blog/technical-workshop-organisers-for-colleges-india |
+| technical workshop / workshop topics for engineering students / technical workshop topics | 100–1K / 10–100 / 10–100 | /blog/technical-workshop-topics-for-engineering-students |
+| how to organise a workshop | 10–100 | /blog/how-to-organise-a-technical-workshop-in-college |
+| hackathon (100K–1M, mostly participant intent) / hackathon organisers | — | /blog/hackathon-organisers-for-colleges |
+| value added course / value addition course / value added courses list / list of value added courses for cse, mechanical, civil, engineering students | 1K–10K / 1K–10K / 100–1K / 10–100 each | /blog/value-added-courses-for-engineering-colleges |
+| industry institute interaction / mou with industry | 10–100 / 10–100 | /blog/industry-institute-collaboration-mou-engineering-colleges |
+| workshop in bangalore (1K–10K, mixed intent) / robotics workshop in bangalore / iot workshop in bangalore | 1K–10K / 10–100 / 10–100 | /blog/technical-workshops-for-colleges-in-bangalore-karnataka |
+| workshops for colleges in india / ai workshop india | — | /blog/technical-workshops-for-colleges-across-india |
+Also: ai workshop 1K–10K and ai workshop for students 100–1K stay with /blog/ai-ml-workshop-for-students; iot workshop / robotics workshop 100–1K stay with existing owners.

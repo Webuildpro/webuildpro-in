@@ -66,6 +66,7 @@ const guideLinks = [
   { label: 'Custom Lab Kits for Colleges', href: '/blog/iot-trainer-kit-for-engineering-colleges' },
   { label: 'Hands-On Workshops for Colleges', href: '/blog/hands-on-workshops-for-engineering-colleges' },
   { label: 'Faculty Development Programme (FDP)', href: '/blog/faculty-development-programme-fdp-iot-ai-robotics' },
+  { label: 'Agentic AI Workshop for Colleges', href: '/blog/agentic-ai-workshop-for-colleges' },
   { label: 'Final Year Project Ideas 2027', href: '/blog/final-year-project-ideas-2027' },
   { label: 'Mini Project Ideas 2027', href: '/blog/mini-project-ideas-2027' },
   { label: 'IEEE Projects 2027', href: '/blog/ieee-projects-2027' },

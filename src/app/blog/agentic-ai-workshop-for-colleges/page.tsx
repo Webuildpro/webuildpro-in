@@ -1,0 +1,9 @@
+import IndustrialArticle, { industrialMetadata } from '@/components/industrial/IndustrialArticle';
+import { getIndustrialPage } from '@/lib/data/industrial-pages';
+
+const a = getIndustrialPage('agentic-ai-workshop-for-colleges');
+export const metadata = industrialMetadata(a);
+
+export default function Page() {
+  return <IndustrialArticle a={a} />;
+}
