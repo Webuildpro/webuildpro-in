@@ -7,6 +7,7 @@ import type { MetadataRoute } from 'next';
 const AI_AND_SEARCH_BOTS = [
   'Googlebot',
   'Bingbot',
+  'meta-webindexer', // Meta AI search index: lets Meta AI (Instagram/Facebook/WhatsApp) cite and link to the site
   'GPTBot',
   'OAI-SearchBot',
   'ChatGPT-User',
