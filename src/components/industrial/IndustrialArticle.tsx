@@ -13,6 +13,7 @@ import { faqSchema, serviceSchema } from '@/lib/jsonld';
 import type { IndustrialArticleData } from '@/lib/data/industrial-pages';
 import IndustrialEnquiryForm from './IndustrialEnquiryForm';
 import WorkshopProof from './WorkshopProof';
+import ClientBuilds, { LockDemo } from './ClientBuilds';
 
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
 
@@ -59,6 +60,7 @@ function Body({ content, images }: { content: string; images: IndustrialArticleD
   while (i < lines.length) {
     const line = lines[i].trim();
     if (!line) { i++; continue; }
+    if (line === '[[lock-demo]]') { out.push(<LockDemo key={i} />); i++; continue; }
     const img = line.match(/^\[\[image:(\d)\]\]$/);
     if (img) {
       const im = images[Number(img[1])];
@@ -182,6 +184,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
               <p className="font-semibold text-foreground mb-1">Who this page is for</p>
               <p className="text-muted-foreground leading-relaxed">{a.whoFor}</p>
             </div>
+            {a.clientBuilds && <ClientBuilds ids={a.clientBuilds} />}
             <Body content={a.content} images={a.images} />
             {a.proof && <WorkshopProof variant={a.proof} />}
 

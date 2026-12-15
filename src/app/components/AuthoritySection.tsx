@@ -109,7 +109,7 @@ const proofBlocks = [
   icon: 'ShieldCheckIcon' as const,
   title: 'Industrial-grade work under NDA.',
   description:
-  'Our commercial builds — drone systems, warehouse management units, automation lines — stay confidential. The discipline that requires is the same discipline your project gets.',
+  'Commercial work covered by an NDA stays confidential. The discipline that requires is the same discipline your project gets.',
   action: null
 },
 {

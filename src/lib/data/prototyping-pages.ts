@@ -17,6 +17,7 @@ const PATH = '/blog/prototyping-companies-in-bangalore';
 export const prototypingPages: IndustrialArticleData[] = [
   {
     slug: 'prototyping-companies-in-bangalore',
+    clientBuilds: ['lock', 'arm'],
     title: 'Prototyping Companies in Bangalore',
     seoTitle: 'Prototyping Companies in Bangalore (2026)',
     description:

@@ -77,7 +77,7 @@ That is our favourite kind of enquiry. Bring the idea and we will do the feasibi
 Yes — custom drone development is one of our core industrial capabilities, alongside IoT, robotics, PLC automation, AI vision and warehouse management systems.
 
 ### Will my company design stay confidential?
-Yes. Industrial work is done under NDA, IP transfers to you, and we never publish client builds.
+Yes. We sign an NDA before you share drawings or details, IP transfers to you, and work covered by an NDA is never published.
 
 ### Do you provide internship certificates?
 Yes, with a verifiable completion certificate earned on a real build, not attendance.

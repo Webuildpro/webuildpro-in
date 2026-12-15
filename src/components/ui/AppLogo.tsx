@@ -13,7 +13,7 @@ interface AppLogoProps {
 }
 
 const AppLogo = memo(function AppLogo({
-  src = '/assets/images/og-webuildpro.jpg',
+  src = '/assets/images/logo-mark-160.webp',
   iconName = 'SparklesIcon',
   size = 64,
   className = '',

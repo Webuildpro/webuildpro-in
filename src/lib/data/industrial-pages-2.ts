@@ -329,6 +329,7 @@ Sensor nodes and data loggers, motor and actuator controllers, battery-powered w
   },
   {
     slug: 'mechanical-prototyping-3d-printing-bangalore',
+    clientBuilds: ['lock'],
     title: 'Mechanical Prototyping & 3D Printing in Bangalore: Parts, Enclosures & Mechanisms',
     seoTitle: 'Mechanical Prototyping & 3D Printing in Bangalore',
     description:

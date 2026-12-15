@@ -3,6 +3,7 @@ import Link from 'next/link';
 import AppImage from '@/components/ui/AppImage';
 import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
+import ClientBuilds from '@/components/industrial/ClientBuilds';
 
 const capabilities = [
 { icon: 'PaperAirplaneIcon' as const, title: 'Custom Drone Development', description: 'Survey, inspection, agricultural spraying and payload-carrying drones — airframe to telemetry.' },
@@ -32,7 +33,8 @@ export default function IndustrialContent() {
       <section className="relative min-h-[60vh] flex items-end overflow-hidden blueprint-grid pt-24 pb-0 bg-background">
         <div className="absolute inset-0 opacity-25">
           <AppImage
-            src="/images/1e8db4b4b-1784552159372.webp"
+            src="/images/industrial-hero-bg-800.webp"
+            priority
             alt="Industrial drone assembly on workbench at WEBUILDPRO Bangalore lab, precise components laid out, dim blue-tinted overhead lighting"
             fill
             sizes="100vw"
@@ -73,6 +75,12 @@ export default function IndustrialContent() {
           </div>
         </div>
       </section>
+
+      <CircuitDivider />
+
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-14">
+        <ClientBuilds className="" />
+      </div>
 
       <CircuitDivider />
 
@@ -273,10 +281,10 @@ export default function IndustrialContent() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <span className="micro-label block mb-3">// CONFIDENTIALITY</span>
           <h2 id="nda-heading" className="text-section-xl font-bold text-foreground mb-4">
-            NDA-first. IP transfers to you. Nothing published.
+            NDA-first. IP transfers to you.
           </h2>
           <p className="text-muted-foreground text-sm leading-relaxed mb-8">
-            Industrial work is done under NDA from day one. Full IP transfers to you on final payment. We never publish client builds — which is why our Instagram shows student work only.
+            We sign an NDA before you share drawings or details. Full IP transfers to you on final payment. Work covered by an NDA is never published.
           </p>
           <Link href="/contact" className="btn-primary inline-flex items-center gap-2 px-8 py-3.5 text-sm font-semibold">
             <Icon name="ShieldCheckIcon" size={16} />

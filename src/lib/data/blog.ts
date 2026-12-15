@@ -769,7 +769,7 @@ The NDA should cover:
 
 A reputable fabrication partner will sign an NDA without hesitation. One that resists is a red flag.
 
-At WEBUILDPRO India in Bangalore, all industrial work is done under NDA from day one. Full IP transfers to you on final payment.
+At WEBUILDPRO India in Bangalore, we sign an NDA before you share drawings or details. Full IP transfers to you on final payment.
 
 ## The Bangalore advantage for hardware startups
 

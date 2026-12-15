@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 const industrialFaqs = [
   {
     q: 'Do you work under NDA?',
-    a: 'Yes. All industrial and commercial work is done under NDA from day one. Full IP transfers to you on final payment.',
+    a: 'Yes. We sign an NDA before you share drawings or details. Full IP transfers to you on final payment.',
   },
   {
     q: 'What types of drones do you build?',

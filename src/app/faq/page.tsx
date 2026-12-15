@@ -50,7 +50,7 @@ const faqItems = [
   },
   {
     q: 'Will my company design stay confidential?',
-    a: 'Yes. Industrial work is done under NDA, IP transfers to you, and we never publish client builds.'
+    a: 'Yes. We sign an NDA before you share drawings or details, IP transfers to you, and work covered by an NDA is never published.'
   },
   {
     q: 'Does WEBUILDPRO provide internship certificates?',

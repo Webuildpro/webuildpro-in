@@ -3,6 +3,7 @@ import { moreIndustrialPages } from './industrial-pages-2';
 import { prototypingPages } from './prototyping-pages';
 import { abroadPages } from './abroad-pages';
 import { collegeWorkshopPages } from './college-workshop-pages';
+import { clientBuildPages } from './client-build-pages';
 
 /**
  * Commercial / industrial pages (Dec 2026). Each renders through components/industrial/IndustrialArticle
@@ -31,6 +32,8 @@ export interface IndustrialArticleData {
   related: { href: string; label: string }[];
   /** Shows the Coorg Institute of Technology workshop proof block (photos + clips). */
   proof?: 'full' | 'compact';
+  /** Client prototypes to show above the article. Only where the build is relevant. */
+  clientBuilds?: ('lock' | 'arm')[];
   /** 'abroad' = MS-abroad profile-project pages (student audience, study-abroad breadcrumb). */
   variant?: 'industrial' | 'abroad';
   /** Extra JSON-LD nodes (e.g. ItemList) added to the page graph. */
@@ -552,6 +555,7 @@ Read our [Google reviews](https://g.co/kgs/zgjqv4M) — or WhatsApp a phone vide
   // ─────────────────────────────── 6. Robotics ───────────────────────────────
   {
     slug: 'robotics-development-company-bangalore',
+    clientBuilds: ['arm'],
     title: 'Robotics Development Company in Bangalore: Custom Robots, Arms & AMRs Built to Your Use Case',
     seoTitle: 'Robotics Development Company in Bangalore',
     description:
@@ -650,7 +654,7 @@ See what people say on our [Google Business Profile](https://g.co/kgs/zgjqv4M), 
 ];
 
 /** Listing entries so these pages reach the sitemap, blog index and llms files. */
-industrialPages.push(...moreIndustrialPages, ...prototypingPages, ...abroadPages, ...collegeWorkshopPages);
+industrialPages.push(...moreIndustrialPages, ...prototypingPages, ...abroadPages, ...collegeWorkshopPages, ...clientBuildPages);
 
 export const industrialArticles: BlogArticle[] = industrialPages.map((p) => ({
   slug: p.slug,

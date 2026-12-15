@@ -8,7 +8,7 @@ export const homeFaqs = [
   { q: 'Do I get the source code and documentation?', a: 'Yes. Working unit, full source code, circuit diagrams, BOM, report material and PPT support are part of every academic delivery.' },
   { q: 'Can you help if I already have my own project idea?', a: 'That is our favourite kind of enquiry. Bring the idea and we will do the feasibility check and build it.' },
   { q: 'Do you really build drones?', a: 'Yes - custom drone development is one of our core industrial capabilities, alongside IoT, robotics, PLC automation, AI vision and warehouse management systems.' },
-  { q: 'Will my company design stay confidential?', a: 'Yes. Industrial work is done under NDA, IP transfers to you, and we never publish client builds.' },
+  { q: 'Will my company design stay confidential?', a: 'Yes. We sign an NDA before you share drawings or details, IP transfers to you, and work covered by an NDA is never published.' },
   { q: 'Do you provide internship certificates?', a: 'Yes, with a verifiable completion certificate earned on a real build, not attendance.' },
   { q: 'What if something breaks before my demo?', a: 'Message us. Post-delivery support until your demo day is included, and we are in Bengaluru if it needs to come back to the bench.' }
 ];
