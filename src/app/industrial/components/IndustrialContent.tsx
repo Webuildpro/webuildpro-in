@@ -300,6 +300,7 @@ export default function IndustrialContent() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {[
             { label: 'Engineering Projects in Bangalore', href: '/projects/cse' },
+            { label: 'CSR Technology Partner', href: '/blog/csr-technology-partner-india' },
             { label: 'Engineering Internships', href: '/internships' },
             { label: 'About WEBUILDPRO', href: '/about' },
             { label: 'Contact Us', href: '/contact' }].

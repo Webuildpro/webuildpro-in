@@ -1767,6 +1767,10 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { q: 'Do faculty receive certificates and material?', a: 'Yes. Faculty receive certificates, session material, code and lab-experiment plans, and the college gets a programme report on request.' },
     ],
     related: [
+      { href: '/blog/fdp-topics-for-engineering-faculty', label: 'FDP Topics by Department' },
+      { href: '/blog/how-to-conduct-fdp-in-college', label: 'How to Conduct an FDP' },
+      { href: '/blog/fdp-on-generative-ai', label: 'FDP on Generative AI' },
+      { href: '/blog/fdp-on-robotics', label: 'FDP on Robotics' },
       { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
       { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
       { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },

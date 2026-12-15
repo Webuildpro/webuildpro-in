@@ -4,7 +4,7 @@ import Icon from '@/components/ui/AppIcon';
 import { trackEvent } from '@/lib/analytics';
 import { submitLead, LEAD_ERROR } from '@/lib/submitLead';
 
-const WHO = ['Company / Industry', 'Startup', 'R&D Lab / Institute', 'College / University', 'Individual / Inventor', 'Student (MS / masters abroad)', 'Study-abroad consultant', 'Other'];
+const WHO = ['Company / Industry', 'Startup', 'R&D Lab / Institute', 'College / University', 'NGO / Trust / Foundation', 'CSR Team', 'Individual / Inventor', 'Student (MS / masters abroad)', 'Study-abroad consultant', 'Other'];
 const SERVICES = [
   'Rapid Prototype',
   'Fast / Instant Prototype',
@@ -14,6 +14,8 @@ const SERVICES = [
   'Robotics Development',
   'Drone Development',
   'End-to-end Prototype',
+  'Faculty Development Programme',
+  'CSR Project',
   'MS Abroad Profile Project',
   'Research Paper Mentorship',
   'Consultant Partnership',

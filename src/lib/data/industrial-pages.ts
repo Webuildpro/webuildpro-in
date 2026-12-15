@@ -4,6 +4,8 @@ import { prototypingPages } from './prototyping-pages';
 import { abroadPages } from './abroad-pages';
 import { collegeWorkshopPages } from './college-workshop-pages';
 import { clientBuildPages } from './client-build-pages';
+import { fdpPages } from './fdp-pages';
+import { csrPages } from './csr-pages';
 
 /**
  * Commercial / industrial pages (Dec 2026). Each renders through components/industrial/IndustrialArticle
@@ -654,7 +656,7 @@ See what people say on our [Google Business Profile](https://g.co/kgs/zgjqv4M), 
 ];
 
 /** Listing entries so these pages reach the sitemap, blog index and llms files. */
-industrialPages.push(...moreIndustrialPages, ...prototypingPages, ...abroadPages, ...collegeWorkshopPages, ...clientBuildPages);
+industrialPages.push(...moreIndustrialPages, ...prototypingPages, ...abroadPages, ...collegeWorkshopPages, ...clientBuildPages, ...fdpPages, ...csrPages);
 
 export const industrialArticles: BlogArticle[] = industrialPages.map((p) => ({
   slug: p.slug,

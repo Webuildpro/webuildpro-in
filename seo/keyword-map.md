@@ -167,3 +167,33 @@ Rules: student builds it; no ghost-writing; no guaranteed admits/publication; no
 | workshop in bangalore (1K–10K, mixed intent) / robotics workshop in bangalore / iot workshop in bangalore | 1K–10K / 10–100 / 10–100 | /blog/technical-workshops-for-colleges-in-bangalore-karnataka |
 | workshops for colleges in india / ai workshop india | — | /blog/technical-workshops-for-colleges-across-india |
 Also: ai workshop 1K–10K and ai workshop for students 100–1K stay with /blog/ai-ml-workshop-for-students; iot workshop / robotics workshop 100–1K stay with existing owners.
+
+## FDP and CSR clusters (added 2026-12-16)
+
+No fresh Keyword Planner volumes for these pages yet: check them in Keyword Planner and update.
+
+- fdp topics for engineering faculty -> /blog/fdp-topics-for-engineering-faculty
+- fdp on generative ai -> /blog/fdp-on-generative-ai
+- fdp on robotics -> /blog/fdp-on-robotics
+- fdp on internet of things -> /blog/fdp-on-internet-of-things
+- fdp on drone technology -> /blog/fdp-on-drone-technology
+- fdp on ai for business and management -> /blog/fdp-on-ai-for-business-and-management
+- fdp on machine learning with python -> /blog/fdp-on-machine-learning-with-python
+- fdp on 3d printing and product design -> /blog/fdp-on-3d-printing-and-product-design
+- fdp on embedded systems and industry 4 0 -> /blog/fdp-on-embedded-systems-and-industry-4-0
+- how to conduct fdp in college -> /blog/how-to-conduct-fdp-in-college
+- csr technology partner india -> /blog/csr-technology-partner-india
+- csr project ideas technology -> /blog/csr-project-ideas-technology
+- csr robotics stem lab for schools -> /blog/csr-robotics-stem-lab-for-schools
+- csr ai and digital literacy projects -> /blog/csr-ai-and-digital-literacy-projects
+- csr environmental projects technology -> /blog/csr-environmental-projects-technology
+- csr water monitoring projects -> /blog/csr-water-monitoring-projects
+- csr agriculture technology projects -> /blog/csr-agriculture-technology-projects
+- csr healthcare technology projects -> /blog/csr-healthcare-technology-projects
+- csr assistive technology projects -> /blog/csr-assistive-technology-projects
+- csr skill development training partner -> /blog/csr-skill-development-training-partner
+- csr projects for engineering colleges -> /blog/csr-projects-for-engineering-colleges
+- csr funding for prototypes and innovation -> /blog/csr-funding-for-prototypes-and-innovation
+- csr waste management projects -> /blog/csr-waste-management-projects
+- csr project proposal format for ngos -> /blog/csr-project-proposal-format-for-ngos
+- csr project monitoring and impact reporting -> /blog/csr-project-monitoring-and-impact-reporting

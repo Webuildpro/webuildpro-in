@@ -14,6 +14,7 @@ import type { IndustrialArticleData } from '@/lib/data/industrial-pages';
 import IndustrialEnquiryForm from './IndustrialEnquiryForm';
 import WorkshopProof from './WorkshopProof';
 import ClientBuilds, { LockDemo } from './ClientBuilds';
+import ArticleCta from './ArticleCta';
 
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
 
@@ -60,6 +61,8 @@ function Body({ content, images }: { content: string; images: IndustrialArticleD
   while (i < lines.length) {
     const line = lines[i].trim();
     if (!line) { i++; continue; }
+    const cta = line.match(/^\[\[cta:(fdp|csr)(-mid)?\]\]$/);
+    if (cta) { out.push(<ArticleCta key={i} kind={cta[1] as 'fdp' | 'csr'} mid={Boolean(cta[2])} />); i++; continue; }
     if (line === '[[lock-demo]]') { out.push(<LockDemo key={i} />); i++; continue; }
     const img = line.match(/^\[\[image:(\d)\]\]$/);
     if (img) {
@@ -117,6 +120,7 @@ const ABROAD_HUB = '/blog/ms-abroad-profile-building-projects-bangalore';
 export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
   const path = `/blog/${a.slug}`;
   const abroad = a.variant === 'abroad';
+  const audience = a.formService === 'Faculty Development Programme' ? '// FOR COLLEGES · UNIVERSITIES · FDP COORDINATORS' : a.formService === 'CSR Project' ? '// FOR CSR TEAMS · NGOS · FOUNDATIONS · COLLEGES' : '// FOR INDUSTRIES · COMPANIES · STARTUPS · LABS · INDIVIDUALS';
   const parent = abroad ? { name: 'MS Abroad Projects', url: ABROAD_HUB } : { name: 'Industrial', url: '/industrial' };
   const showParent = parent.url !== path;
   const wa = `https://wa.me/919538208573?text=${encodeURIComponent(`Hi WEBUILDPRO, I found you on "${a.title.split(':')[0]}". I want to discuss: `)}`;
@@ -152,7 +156,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
                 <li className="text-foreground font-medium" aria-current="page">{a.breadcrumb}</li>
               </ol>
             </nav>
-            <span className="micro-label block mb-3">{abroad ? '// FOR MS-ABROAD ASPIRANTS · ENGINEERING STUDENTS · STUDY-ABROAD CONSULTANTS' : '// FOR INDUSTRIES · COMPANIES · STARTUPS · LABS · INDIVIDUALS'}</span>
+            <span className="micro-label block mb-3">{abroad ? '// FOR MS-ABROAD ASPIRANTS · ENGINEERING STUDENTS · STUDY-ABROAD CONSULTANTS' : audience}</span>
             <h1 id="ia-title" className="text-hero-lg font-bold text-foreground mb-4 leading-tight max-w-4xl">{a.title}</h1>
             <p className="text-muted-foreground text-base max-w-3xl mb-5 leading-relaxed" dangerouslySetInnerHTML={{ __html: inline(a.intro) }} />
             <p className="text-xs text-muted-foreground font-mono mb-6">WEBUILDPRO India · Peenya, Bengaluru · Updated {date} · {a.readTime}</p>
