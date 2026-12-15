@@ -35,7 +35,7 @@ export interface IndustrialArticleData {
   /** Shows the Coorg Institute of Technology workshop proof block (photos + clips). */
   proof?: 'full' | 'compact';
   /** Client prototypes to show above the article. Only where the build is relevant. */
-  clientBuilds?: ('lock' | 'arm')[];
+  clientBuilds?: ('lock' | 'arm' | 'gas')[];
   /** 'abroad' = MS-abroad profile-project pages (student audience, study-abroad breadcrumb). */
   variant?: 'industrial' | 'abroad';
   /** Extra JSON-LD nodes (e.g. ItemList) added to the page graph. */

@@ -27,6 +27,14 @@ const builds = {
     alt: 'Servo-driven robotic arm for coconut cutting beside an agricultural drone, built by WEBUILDPRO for CADOpt Technologies',
     text: 'A multi-joint, servo-driven arm on aluminium links, made to work with an agricultural drone and help cut coconuts.',
   },
+  gas: {
+    title: 'Mobile-controlled gas system',
+    client: 'Prime Toolings, Bengaluru',
+    href: 'https://primetoolings.in/' as string | undefined,
+    img: 'mobile-gas-control-system',
+    alt: 'Mobile-controlled gas switching and nozzle pressure control system on the bench, built by WEBUILDPRO for Prime Toolings, Bengaluru',
+    text: 'An electronic system that switches the gas supply and controls the pressure at the nozzle from a mobile phone.',
+  },
 };
 export type BuildId = keyof typeof builds;
 
@@ -68,12 +76,12 @@ export function LockDemo() {
   );
 }
 
-export default function ClientBuilds({ ids = ['lock', 'arm'], className = 'mb-12', link = true }: { ids?: BuildId[]; className?: string; link?: boolean }) {
+export default function ClientBuilds({ ids = ['lock', 'arm', 'gas'], className = 'mb-12', link = true }: { ids?: BuildId[]; className?: string; link?: boolean }) {
   return (
     <section aria-labelledby="client-builds" className={className}>
       <p className="text-xs font-semibold uppercase tracking-wide text-primary mb-1">Built by us, for real clients</p>
       <h2 id="client-builds" className="text-xl font-bold text-foreground mb-4">{ids.length > 1 ? 'Some of our prominent works' : 'From our previous works'}</h2>
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div className={`grid grid-cols-1 sm:grid-cols-2 gap-4 ${ids.length > 2 ? 'lg:grid-cols-3' : ''}`}>
         {ids.map((id) => {
           const b = builds[id];
           return (

@@ -10,9 +10,9 @@ export const clientBuildPages: IndustrialArticleData[] = [
     title: 'Prototype Case Studies: Real Client Builds from Our Bangalore Lab',
     seoTitle: 'Prototype Case Studies — Client Builds, Bangalore',
     description:
-      'Real prototypes WEBUILDPRO built for clients: an app-controlled hotel lock for Tuch Trip, Dubai, and a drone arm for coconut cutting for CADOpt Technologies, Bengaluru. Photos and a working demo.',
+      'Real prototypes WEBUILDPRO built for clients: an app-controlled hotel lock (Tuch Trip, Dubai), a drone arm for coconut cutting (CADOpt Technologies) and a mobile-controlled gas system (Prime Toolings).',
     intro:
-      'These are real prototypes we built for companies, shown with our own photos and video. One is a connected product with an enclosure, electronics and app control. The other is a robotic arm made to work with an agricultural drone.',
+      'These are real prototypes we built for companies, shown with our own photos and video. They are an app-controlled hotel lock, a robotic arm made to work with an agricultural drone, and a gas control system run from a mobile phone.',
     whoFor:
       'Startups, product companies and manufacturers who want to see what we have built before they talk to us about their own prototype.',
     breadcrumb: 'Prototype Case Studies',
@@ -21,11 +21,13 @@ export const clientBuildPages: IndustrialArticleData[] = [
     datePublished: D,
     dateModified: D,
     readTime: '3 min read',
-    tags: ['Case Study', 'Prototyping', 'IoT', '3D Printing', 'Robotics', 'Bangalore'],
+    tags: ['Case Study', 'Prototyping', 'IoT', 'Industrial Control', '3D Printing', 'Robotics', 'Bangalore'],
     images: [
       { src: `${IMG}app-controlled-hotel-lock-960.webp`, alt: 'App-controlled hotel lock prototype in a blue 3D-printed enclosure', caption: 'The lock unit (front) and the lamp control unit (back) in their 3D-printed enclosures.' },
       { src: `${IMG}app-controlled-lock-lamp-on-960.webp`, alt: 'Hotel lock prototype with the bolt out and the lamp switched on', caption: 'During testing: the bolt is out and the lamp is on.' },
       { src: `${IMG}drone-arm-coconut-cutting-960.webp`, alt: 'Servo-driven robotic arm for coconut cutting beside an agricultural drone', caption: 'The arm on the bench, next to the agricultural drone.' },
+      { src: `${IMG}mobile-gas-control-system-960.webp`, alt: 'Mobile-controlled gas switching and nozzle pressure control system on the bench', caption: 'The gas control set-up on the bench. The laptop screen is blurred.' },
+      { src: `${IMG}mobile-gas-control-team-960.webp`, alt: 'Three people with the gas control set-up, faces blurred for privacy', caption: 'With the set-up. Faces are blurred for privacy.' },
     ],
     content: `
 ## App-controlled hotel lock for Tuch Trip, Dubai
@@ -62,9 +64,26 @@ Coconuts grow high up, and climbing for them is slow and risky. For CADOpt Techn
 
 The arm uses aluminium links with a servo at each joint, so it can fold, reach out and angle the tool.
 
+## Mobile-controlled gas system for Prime Toolings
+
+| Detail | |
+| --- | --- |
+| Client | [Prime Toolings](https://primetoolings.in/), Bengaluru |
+| Use | Industrial gas control |
+| What it does | Switches the gas and controls nozzle pressure from a mobile phone |
+| What we built | The electronic control system |
+
+[[image:3]]
+
+Prime Toolings wanted to control a gas supply from a phone. We built the electronic system that switches the gas on and off and controls the pressure at the nozzle.
+
+[[image:4]]
+
+We keep the technical details of this build private.
+
 ## What these builds have in common
 
-Both needed more than one skill in one place: mechanical design, electronics and code that work together. That is the kind of job our lab is set up for. Read how we work on [prototyping in Bangalore](/blog/prototyping-companies-in-bangalore), [electronics prototyping](/blog/electronics-prototyping-bangalore) and [mechanical prototyping and 3D printing](/blog/mechanical-prototyping-3d-printing-bangalore).
+All three use electronics to control real hardware for a company. That is the kind of job our lab is set up for. Read how we work on [prototyping in Bangalore](/blog/prototyping-companies-in-bangalore), [electronics prototyping](/blog/electronics-prototyping-bangalore) and [mechanical prototyping and 3D printing](/blog/mechanical-prototyping-3d-printing-bangalore).
 
 ## Have something you want built?
 
