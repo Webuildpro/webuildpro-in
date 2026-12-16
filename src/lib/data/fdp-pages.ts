@@ -483,9 +483,9 @@ If you want kits for regular lab hours, we also build [custom embedded systems t
     faqs: [['Does this FDP include PLC programming?', 'The main build uses microcontrollers. If you need PLC sessions, tell us which PLC your lab has and we will confirm what we can cover.'], ['Is it suitable for mechanical faculty?', 'Yes. Machine condition monitoring is a good entry point for mechanical faculty.'], ['Can we use our own lab machines?', 'Often, yes, with non-contact or low-voltage sensing and your lab in-charge present.']],
   }),
   page({
-    slug: 'how-to-conduct-fdp-in-college', title: 'How to Conduct an FDP in Your College: Proposal, Schedule and Report', seo: 'How to Conduct an FDP: Proposal, Schedule & Report',
-    desc: 'A practical guide for FDP coordinators: choosing a topic, writing the FDP proposal, AICTE ATAL sponsorship, sample schedule, brochure, feedback and final report.',
-    intro: 'You have been made the FDP coordinator and the date is close. This guide gives you the proposal outline, a schedule and the records to keep. If you need a team to deliver the technical sessions, WEBUILDPRO can run them on your campus.',
+    slug: 'how-to-conduct-fdp-in-college', title: 'ATAL FDP Guide: How Colleges Apply, Plan and Conduct an FDP', seo: 'ATAL FDP Guide: Apply, Plan & Conduct an FDP',
+    desc: 'A guide to AICTE ATAL FDPs and college FDPs for coordinators: who can apply, FDP proposal format, sample schedule, records to keep and the final report.',
+    intro: 'You have been made the FDP coordinator and the date is close. This guide explains AICTE ATAL FDP sponsorship and gives you the proposal format, a schedule and the records to keep. If you need a team to deliver the technical sessions, WEBUILDPRO can run them on your campus.',
     crumb: 'How to Conduct an FDP', tags: ['FDP Proposal', 'ATAL FDP', 'FDP Schedule', 'IQAC'], img: I.lab,
     body: `
 ## Start 6 to 8 weeks before
@@ -499,7 +499,7 @@ If you want kits for regular lab hours, we also build [custom embedded systems t
 | Week 6 | Confirm participants, print schedule |
 | After the FDP | Feedback, certificates, report within a week |
 
-## FDP proposal outline
+## FDP proposal format
 
 - **Title:** specific, with the skill in it
 - **Need:** which course, lab or gap this addresses

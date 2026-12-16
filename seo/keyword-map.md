@@ -170,7 +170,22 @@ Also: ai workshop 1K–10K and ai workshop for students 100–1K stay with /blog
 
 ## FDP and CSR clusters (added 2026-12-16)
 
-No fresh Keyword Planner volumes for these pages yet: check them in Keyword Planner and update.
+Keyword Planner, India, Dec 2025-Nov 2026 (checked 2026-12-16):
+
+| Keyword | Monthly searches | Owner |
+| --- | --- | --- |
+| atal fdp | 10K-100K | how-to-conduct-fdp-in-college |
+| faculty development programme | 1K-10K | faculty-development-programme-fdp-iot-ai-robotics |
+| aicte fdp | 100-1K | how-to-conduct-fdp-in-college |
+| csr projects | 1K-10K | csr-project-ideas-technology |
+| csr funding for ngos | 100-1K | csr-project-proposal-format-for-ngos |
+| csr grants | 100-1K | csr-projects-for-engineering-colleges |
+| csr partner | 100-1K | csr-technology-partner-india |
+| csr impact assessment | 100-1K | csr-project-monitoring-and-impact-reporting |
+| robotics lab for schools | 100-1K | csr-robotics-stem-lab-for-schools |
+| csr implementing agency | 10-100 (+900% YoY) | csr-technology-partner-india |
+| fdp topics / fdp proposal format / fdp on robotics, iot, generative ai, machine learning | 10-100 each | matching fdp-* page |
+| fdp on drone technology, fdp on agentic ai, csr technology partner, csr stem lab, csr agriculture/healthcare projects | no data shown | matching page |
 
 - fdp topics for engineering faculty -> /blog/fdp-topics-for-engineering-faculty
 - fdp on generative ai -> /blog/fdp-on-generative-ai

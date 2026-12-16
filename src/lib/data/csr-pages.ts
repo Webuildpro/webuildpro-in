@@ -106,8 +106,8 @@ Ask us too. We would rather answer them before the project starts.`,
     faqs: [['Is WEBUILDPRO a CSR implementing agency?', 'No. We are a technology partner. We are hired by the company or by its eligible implementing agency to build, install and support the technology.'], ['Do you provide CSR funds?', 'No. The funding comes from the company’s CSR budget. We deliver the technical work.'], ['Do you work with NGOs outside Bangalore?', 'Yes. Our lab is in Bangalore and we can plan delivery and installation across India.']],
   }),
   page({
-    slug: 'csr-project-ideas-technology', title: '30 CSR Project Ideas Using Technology (With Schedule VII Areas)', seo: '30 CSR Project Ideas Using Technology in India',
-    desc: '30 practical technology-based CSR project ideas for Indian companies and NGOs in education, water, environment, agriculture, health and inclusion, linked to Schedule VII areas.',
+    slug: 'csr-project-ideas-technology', title: 'CSR Projects in India: 30 Technology Ideas with Schedule VII Areas', seo: 'CSR Projects in India: 30 Technology Project Ideas',
+    desc: 'CSR projects that use technology: 30 practical ideas for Indian companies and NGOs in education, water, environment, agriculture, health and inclusion, linked to Schedule VII areas.',
     intro: 'Looking for a CSR project that is useful, measurable and not another one-day event? Here are 30 ideas where technology does real work. WEBUILDPRO can design and build them with your company or NGO.',
     crumb: 'CSR Project Ideas', tags: ['CSR Project Ideas', 'Schedule VII', 'NGO'], img: I.boards,
     body: `
@@ -181,9 +181,9 @@ The areas above are a guide based on [Schedule VII](${S7}). Your CSR committee d
     faqs: [['Which CSR projects use technology best?', 'Those with something to measure or a skill to teach, such as water monitoring, school labs, air quality and irrigation.'], ['Can a technology project qualify as CSR?', 'The technology itself does not decide it. The activity must fall within Schedule VII and the company’s CSR policy.'], ['Can you help us shape an idea?', 'Yes. Share the location, the problem and the rough number of users, and we will suggest a practical design.']],
   }),
   page({
-    slug: 'csr-robotics-stem-lab-for-schools', title: 'CSR Robotics and STEM Labs for Schools: Setup, Training and Support', seo: 'CSR Robotics & STEM Lab for Schools | Setup Partner',
+    slug: 'csr-robotics-stem-lab-for-schools', title: 'Robotics Lab for Schools: CSR-Funded STEM Lab Setup, Training and Support', seo: 'Robotics Lab for Schools | CSR STEM Lab Setup',
     desc: 'Set up robotics and STEM labs in schools through CSR. WEBUILDPRO plans the lab, builds custom kits, trains teachers and supports the school after launch.',
-    intro: 'A STEM lab succeeds when children are still using it a year later. WEBUILDPRO helps companies and NGOs plan that from the start, with sturdy kits, trained teachers and a support plan, not only a ribbon-cutting.',
+    intro: 'A robotics lab for schools succeeds when children are still using it a year later. WEBUILDPRO helps companies and NGOs plan that from the start, with sturdy kits, trained teachers and a support plan, not only a ribbon-cutting.',
     crumb: 'CSR Robotics & STEM Lab', tags: ['STEM Lab', 'Robotics Lab', 'School CSR', 'Education'], img: I.arm,
     body: `
 ## Why donated labs stop working
@@ -536,7 +536,7 @@ Track attendance, projects completed, learners who can repeat the task alone, an
     faqs: [['Do you give government-recognised certificates?', 'We give participation certificates. If your programme needs a recognised qualification, plan it with an approved awarding body.'], ['Can training happen at our location?', 'Yes. We can train at your site, a college or an NGO centre, or at our lab in Peenya, Bangalore.'], ['Can training for our own employees count as CSR?', 'No. Activities that benefit the company’s own employees are not CSR.']],
   }),
   page({
-    slug: 'csr-projects-for-engineering-colleges', title: 'CSR Projects for Engineering Colleges: Labs, Student Projects and Grants', seo: 'CSR Projects & Grants for Engineering Colleges',
+    slug: 'csr-projects-for-engineering-colleges', title: 'CSR Grants for Engineering Colleges: Labs and Student Projects', seo: 'CSR Grants for Engineering Colleges & Student Projects',
     desc: 'How engineering colleges can approach companies for CSR support for labs, student projects and community innovation, what to write in the request and how a technology partner helps.',
     intro: 'Companies rarely fund "lab modernisation". They may fund a lab that trains rural students, or student teams that solve a local problem. WEBUILDPRO helps colleges turn a need into a project a CSR team can understand, then builds the technical part.',
     crumb: 'CSR for Engineering Colleges', tags: ['Engineering College', 'CSR Grants', 'Student Projects', 'Innovation Lab'], img: I.lab,
@@ -689,11 +689,21 @@ Weight is better than the number of bins, because it shows what actually changed
     faqs: [['Do smart dustbins really help?', 'They help where use is uneven and collection can respond to an alert. They do not fix a missing collection system.'], ['Can a smart bin run on solar power?', 'Often, yes. It depends on sunlight, sensor type and how frequently data is sent.'], ['Can schools join the project?', 'Yes. A student build and a weekly waste audit fit well together.']],
   }),
   page({
-    slug: 'csr-project-proposal-format-for-ngos', title: 'CSR Project Proposal Format for NGOs: A Technology Project Example', seo: 'CSR Project Proposal Format for NGOs | With Example',
-    desc: 'A clear CSR project proposal format for NGOs with a worked technology example, document checklist, budget heads, risks and the questions CSR teams ask.',
+    slug: 'csr-project-proposal-format-for-ngos', title: 'CSR Funding for NGOs: Project Proposal Format with an Example', seo: 'CSR Funding for NGOs: Proposal Format & Example',
+    desc: 'How NGOs can ask for CSR funding: a clear CSR project proposal format with a worked technology example, document checklist, budget heads, risks and the questions CSR teams ask.',
     intro: 'CSR teams read many proposals. Yours should tell them the problem, the people, the plan and the result within two pages. Use this format. If the project includes technology, WEBUILDPRO can prepare the technical section with you.',
     crumb: 'CSR Proposal Format', tags: ['CSR Proposal', 'NGO', 'Proposal Format', 'CSR-1'], img: I.bench,
     body: `
+## How an NGO gets CSR funding
+
+- **Check eligibility.** An independent trust, society or Section 8 company needs at least three years' track record in similar work, 12A and 80G registration and a CSR-1 number.
+- **Match the company.** Read its CSR policy and past projects. Look first at companies with an office or plant near your community.
+- **Send two pages.** Ask for a meeting, not for money.
+- **Show a pilot.** A small, measured start is easier to approve than a large first grant.
+- **Agree reporting early.** Know what data and bills the company will need before you sign.
+
+We do not provide or arrange funding. We help you plan and build the technology part.
+
 ## The two-page format
 
 | Section | What to write |
