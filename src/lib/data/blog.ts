@@ -5,6 +5,7 @@ import { trendingArticles } from './trending-pages';
 import { industrialArticles } from './industrial-pages';
 import { queryArticles } from './query-pages';
 import { year2027Articles } from './year-2027-pages';
+import { trustArticles } from './trust-pages';
 
 export interface BlogArticle {
   slug: string;
@@ -1763,7 +1764,7 @@ A project that works, that you can defend, and that comes with full documentatio
   },
 ];
 
-blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles, ...trendingArticles, ...industrialArticles, ...queryArticles, ...year2027Articles);
+blogArticles.push(...topicArticles, ...internshipArticles, ...folderArticles, ...simulationArticles, ...trendingArticles, ...industrialArticles, ...queryArticles, ...year2027Articles, ...trustArticles);
 
 export function getBlogArticle(slug: string): BlogArticle | undefined {
   return blogArticles.find((a) => a.slug === slug);
