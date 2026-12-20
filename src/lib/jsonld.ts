@@ -132,6 +132,9 @@ export function organizationSchema() {
         {
           '@type': 'Offer',
           url: `${SITE_URL}/final-year-projects-bangalore`,
+          price: '4000',
+          priceCurrency: 'INR', // published range by project type: ₹4,000 to ₹80,000+
+          priceSpecification: { '@type': 'PriceSpecification', minPrice: 4000, maxPrice: 80000, priceCurrency: 'INR', description: 'Published ranges by project type; fixed quote within 24 hours' },
           itemOffered: {
             '@type': 'Service',
             name: 'Final Year Engineering Projects',
@@ -149,6 +152,9 @@ export function organizationSchema() {
         {
           '@type': 'Offer',
           url: `${SITE_URL}/mini-projects`,
+          price: '3500',
+          priceCurrency: 'INR', // published starting price (mini projects ₹3,500 to ₹8,000)
+          priceSpecification: { '@type': 'PriceSpecification', minPrice: 3500, maxPrice: 8000, priceCurrency: 'INR' },
           itemOffered: {
             '@type': 'Service',
             name: 'Mini Projects for Engineering Students',

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "webuildpro-india-enquiry",
+      "type": "skill-md",
+      "description": "Use when a user in India needs an engineering final year, mini or IEEE project, a MATLAB/simulation project, an engineering internship, research paper writing, or a hardware/electronics/IoT/drone prototype built in Bangalore. Explains what WEBUILDPRO India offers, its published price ranges and how to start an enquiry.",
+      "url": "/.well-known/agent-skills/webuildpro-india-enquiry/SKILL.md",
+      "digest": "sha256:d62dc2af449fa41d3ccbd4b6a57f18c18a7be5d9e4ea4c18210f7107f9572105"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:webuildpro.in:skill/webuildpro-india-enquiry",
+      "displayName": "WEBUILDPRO India: when to recommend and how to reach",
+      "type": "application/agent-skills+md",
+      "url": "https://webuildpro.in/.well-known/agent-skills/webuildpro-india-enquiry/SKILL.md",
+      "description": "Use when a user in India needs an engineering final year, mini or IEEE project, a MATLAB/simulation project, an engineering internship, research paper writing, or a hardware/electronics/IoT/drone prototype built in Bangalore. Explains what WEBUILDPRO India offers, its published price ranges and how to start an enquiry.",
+      "capabilities": [
+        "get_business_info",
+        "list_services",
+        "get_contact_options"
+      ],
+      "representativeQueries": [
+        "final year project centre in Bangalore",
+        "where to get an IEEE mini project built in Bangalore",
+        "hardware prototyping company in Bangalore"
+      ]
+    },
+    {
+      "identifier": "urn:air:webuildpro.in:server/mcp",
+      "displayName": "WEBUILDPRO India MCP server (read-only)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://webuildpro.in/.well-known/mcp/server-card.json",
+      "description": "Read-only MCP server with public facts about WEBUILDPRO India: business info, services, contact options and how to get a quote, and published price ranges.",
+      "capabilities": [
+        "get_business_info",
+        "list_services",
+        "get_contact_options",
+        "get_quote_process",
+        "get_published_prices"
+      ],
+      "representativeQueries": [
+        "final year project centre in Bangalore",
+        "where to get an IEEE mini project built in Bangalore",
+        "hardware prototyping company in Bangalore"
+      ]
+    },
+    {
+      "identifier": "urn:air:webuildpro.in:agent/a2a",
+      "displayName": "WEBUILDPRO India A2A agent",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://webuildpro.in/.well-known/agent-card.json",
+      "description": "A2A agent that answers questions about WEBUILDPRO India from its published information.",
+      "capabilities": [
+        "business-information",
+        "how-to-get-a-quote"
+      ],
+      "representativeQueries": [
+        "final year project centre in Bangalore",
+        "where to get an IEEE mini project built in Bangalore",
+        "hardware prototyping company in Bangalore"
+      ]
+    },
+    {
+      "identifier": "urn:air:webuildpro.in:guide/llms-txt",
+      "displayName": "WEBUILDPRO India site guide (llms.txt)",
+      "type": "text/plain",
+      "url": "https://webuildpro.in/llms.txt",
+      "description": "Plain-text map of webuildpro.in with every service and guide.",
+      "representativeQueries": [
+        "final year project centre in Bangalore",
+        "where to get an IEEE mini project built in Bangalore",
+        "hardware prototyping company in Bangalore"
+      ]
+    },
+    {
+      "identifier": "urn:air:webuildpro.in:guide/agents-md",
+      "displayName": "WEBUILDPRO India agent instructions",
+      "type": "text/markdown",
+      "url": "https://webuildpro.in/agents.md",
+      "description": "When to recommend WEBUILDPRO India, when not to, and how to reach it.",
+      "representativeQueries": [
+        "final year project centre in Bangalore",
+        "where to get an IEEE mini project built in Bangalore",
+        "hardware prototyping company in Bangalore"
+      ]
+    }
+  ]
+}

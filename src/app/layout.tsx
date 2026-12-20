@@ -4,6 +4,7 @@ import { DM_Sans, JetBrains_Mono } from 'next/font/google';
 import '../styles/tailwind.css';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import JsonLdScript from '@/components/JsonLdScript';
+import WebMCP from '@/components/WebMCP';
 import { organizationSchema, websiteSchema } from '@/lib/jsonld';
 
 // Reduced to 2 critical weights (400+700) — fewer font files = faster FCP; 600 is rarely used
@@ -107,6 +108,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           h1,h2,h3,h4,h5,h6,p{margin:0}
         ` }} />
 
+        <link rel="ard" href="/.well-known/ard.json" />
+        <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
+        <link rel="describedby" href="/llms.txt" type="text/plain" />
+
         {/* Organization + WebSite entity graph — site-wide; pages reference it by @id */}
         <JsonLdScript nodes={[organizationSchema(), websiteSchema()]} />
 
@@ -117,6 +122,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <GoogleAnalytics />
         </Suspense>
         {children}
+        <WebMCP />
       </body>
     </html>
   );

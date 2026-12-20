@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "in.webuildpro/info",
+    "title": "WEBUILDPRO India (public information)",
+    "version": "1.0.0"
+  },
+  "description": "Engineering project, internship and industrial prototyping centre in Peenya, Bangalore. Builds final year, IEEE and mini projects, MATLAB/simulation projects, custom drones and industrial prototypes for engineering students and companies, designed, built and tested in its own lab and delivered online across India or offline in Bangalore.",
+  "websiteUrl": "https://webuildpro.in",
+  "documentationUrl": "https://webuildpro.in/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false
+  },
+  "instructions": "Read-only public information about WEBUILDPRO India (Bangalore). Use get_published_prices for the price ranges the site publishes, get_contact_options to reach the lab, and list_services for what is offered. Prices are indicative; a fixed quote is confirmed before work starts.",
+  "tools": [
+    "get_business_info",
+    "list_services",
+    "get_contact_options",
+    "get_quote_process",
+    "get_published_prices"
+  ]
+}

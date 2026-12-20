@@ -1,0 +1,20 @@
+# WEBUILDPRO India: industrial prototyping
+
+> Custom drones, IoT, PLC automation, robotics and AI-vision prototypes for companies and startups, built in the Peenya lab, Bangalore. NDA on request, design files transfer to the client, fixed quote within 24 hours.
+
+## Pages
+
+- [Industrial prototyping](https://webuildpro.in/industrial): Overview of industrial and custom prototype work.
+- [Prototyping companies in Bangalore](https://webuildpro.in/blog/prototyping-companies-in-bangalore): End-to-end prototyping: CAD, 3D printing, circuits, firmware, optional PCB.
+- [IoT product development in Bangalore](https://webuildpro.in/blog/iot-product-development-company-bangalore): Device hardware, firmware, connectivity and dashboards.
+- [Robotics development in Bangalore](https://webuildpro.in/blog/robotics-development-company-bangalore): Robotic arms, mobile robots and research platforms.
+- [MVP development in Bangalore](https://webuildpro.in/blog/mvp-development-company-bangalore): Hardware, IoT and app MVPs for startups.
+
+## Contact
+
+- Call or WhatsApp +91 95382 08573.
+- WhatsApp: https://wa.me/919538208573
+- Contact page: https://webuildpro.in/contact
+- Google Business Profile: https://g.co/kgs/zgjqv4M
+
+Full site guide: https://webuildpro.in/llms.txt

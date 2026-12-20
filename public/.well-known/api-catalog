@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://webuildpro.in/mcp",
+      "service-desc": [
+        {
+          "href": "https://webuildpro.in/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://webuildpro.in/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://webuildpro.in/.well-known/agent-card.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
