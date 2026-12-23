@@ -65,6 +65,8 @@ const guideLinks = [
   { label: 'Product Development Company', href: '/blog/product-development-company-bangalore' },
   { label: 'Custom Lab Kits for Colleges', href: '/blog/iot-trainer-kit-for-engineering-colleges' },
   { label: 'Hands-On Workshops for Colleges', href: '/blog/hands-on-workshops-for-engineering-colleges' },
+  { label: 'Technical Seminars for Colleges', href: '/blog/technical-seminars-for-engineering-students' },
+  { label: 'AI Training for Employees', href: '/blog/ai-training-for-employees' },
   { label: 'FDP Topics for Faculty', href: '/blog/fdp-topics-for-engineering-faculty' },
   { label: 'CSR Technology Partner', href: '/blog/csr-technology-partner-india' },
   { label: 'Faculty Development Programme (FDP)', href: '/blog/faculty-development-programme-fdp-iot-ai-robotics' },

@@ -27,6 +27,7 @@ const REL = [
   ['fdp-on-3d-printing-and-product-design', 'FDP on 3D Printing'],
   ['fdp-on-embedded-systems-and-industry-4-0', 'FDP on Embedded Systems & Industry 4.0'],
   ['how-to-conduct-fdp-in-college', 'How to Conduct an FDP'],
+  ['technical-seminars-for-engineering-students', 'Technical Seminars for Engineering Students'],
   ['iot-workshop-coorg-institute-of-technology', 'CIT IoT Workshop Case Study'],
 ];
 const RUN = `

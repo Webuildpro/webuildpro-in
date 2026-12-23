@@ -1044,7 +1044,7 @@ Send the experiment description or a sketch. We propose a design, give a fixed q
     serviceName: 'Hands-On Technical Workshops for Colleges',
     formService: 'College Workshop',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-23',
     readTime: '5 min read',
     tags: ['Hands-On Workshop', 'Technical Workshop', 'Engineering College', 'IoT Workshop', 'AI Workshop'],
     images: [
@@ -1060,7 +1060,7 @@ Send the experiment description or a sketch. We propose a design, give a fixed q
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1090,6 +1090,10 @@ Planning one? Read [how to organise a technical workshop in college](/blog/how-t
 
 Students remember what they wire and debug themselves. A hands-on workshop ends with a working demo, a photo for the department and students who can now start a mini or final year project on the same platform — which is exactly what accreditation teams and placement panels want to see.
 
+## Short on time? Book a technical seminar
+
+We also conduct [technical seminars for engineering students](/blog/technical-seminars-for-engineering-students) on [AI](/blog/ai-seminar-for-engineering-students), [IoT](/blog/iot-seminar-for-engineering-students), [robotics](/blog/robotics-seminar-for-engineering-students) and [drones](/blog/drone-seminar-for-engineering-students), [industry guest lectures](/blog/guest-lecture-topics-for-engineering-students), and [corporate tech talks](/blog/corporate-technical-seminars-and-tech-talks).
+
 ## Recent workshop
 
 In September 2026 we ran a **5-day hands-on IoT workshop at Coorg Institute of Technology**, where students built 5+ working IoT projects. [See the case study with photos and videos](/blog/iot-workshop-coorg-institute-of-technology).
@@ -1118,6 +1122,9 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { q: 'Do students get certificates?', a: 'Yes. Participants receive certificates, and colleges can get a workshop report with photos and attendance for NAAC/NBA records on request.' },
     ],
     related: [
+      { href: '/blog/technical-seminars-for-engineering-students', label: 'Technical Seminars for Engineering Students' },
+      { href: '/blog/guest-lecture-topics-for-engineering-students', label: 'Guest Lecture Topics' },
+      { href: '/blog/corporate-technical-seminars-and-tech-talks', label: 'Corporate Tech Talks' },
       { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
       { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
       { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
@@ -1164,7 +1171,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1181,6 +1188,8 @@ A **1-day** version covers sensors + one cloud dashboard. The **5-day bootcamp**
 ## Projects students build
 
 Smart home controller, plant-watering system with app alert, gas-leak detector with notification, weather station dashboard, energy monitor, and an attendance or parking system.
+
+Only have a two-hour slot? Start with an [IoT seminar for engineering students](/blog/iot-seminar-for-engineering-students), then follow it with the workshop.
 
 ## Recent workshop
 
@@ -1209,6 +1218,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { q: 'Can the IoT workshop be a 1-day event?', a: 'Yes. The 1-day version covers sensors and one working cloud dashboard; longer formats add networking and a full project.' },
     ],
     related: [
+      { href: '/blog/technical-seminars-for-engineering-students', label: 'Technical Seminars for Engineering Students' },
+      { href: '/blog/iot-seminar-for-engineering-students', label: 'IoT Seminar' },
       { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
       { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
       { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
@@ -1255,7 +1266,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1272,6 +1283,8 @@ The **5-day bootcamp** adds payloads (camera, drop mechanism), GPS hold and a mi
 ## Safety first
 
 Flights happen indoors in a netted area or in an open ground with a safety perimeter, using small drones and trained instructors. We brief students on DGCA Digital Sky rules.
+
+For a large audience or a short slot, a [drone technology seminar](/blog/drone-seminar-for-engineering-students) is a good first step.
 
 ## Recent workshop
 
@@ -1300,6 +1313,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { q: 'Do you run drone workshops for schools as well?', a: 'Yes. We run age-appropriate drone workshops for school STEM programmes as well as engineering colleges.' },
     ],
     related: [
+      { href: '/blog/technical-seminars-for-engineering-students', label: 'Technical Seminars for Engineering Students' },
+      { href: '/blog/drone-seminar-for-engineering-students', label: 'Drone Seminar' },
       { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
       { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
       { href: '/blog/robotics-workshop-for-students', label: 'Robotics Workshop' },
@@ -1346,7 +1361,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1363,6 +1378,8 @@ The **5-day bootcamp** adds PID control, a gripper arm, an introduction to ROS a
 ## Robots students build
 
 Line-following robot, obstacle-avoiding robot, Bluetooth phone-controlled car, gesture-controlled robot and a 3–4 axis servo robotic arm.
+
+Not ready for a multi-day event? Book a [robotics seminar with a live demo](/blog/robotics-seminar-for-engineering-students) first.
 
 ## Recent workshop
 
@@ -1391,6 +1408,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { q: 'Which departments benefit from a robotics workshop?', a: 'Mechanical, ECE, EEE, CSE and AIML — robotics combines mechanisms, electronics and programming.' },
     ],
     related: [
+      { href: '/blog/technical-seminars-for-engineering-students', label: 'Technical Seminars for Engineering Students' },
+      { href: '/blog/robotics-seminar-for-engineering-students', label: 'Robotics Seminar' },
       { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
       { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
       { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
@@ -1437,7 +1456,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1454,6 +1473,8 @@ The **5-day bootcamp** adds NLP, model deployment with Streamlit, AI on hardware
 ## What students build
 
 A trained classifier, a face/mask or object detector, a chatbot over their own notes and a deployed AI web app they can show in interviews.
+
+Need a session for a full hall? See our [AI seminar for engineering students](/blog/ai-seminar-for-engineering-students). Companies can book [AI training for employees](/blog/ai-training-for-employees).
 
 ## Recent workshop
 
@@ -1482,6 +1503,8 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { q: 'Can the AI workshop include generative AI and AI agents?', a: 'Yes. Generative AI, RAG chatbots and AI agents are part of our standard 3- and 5-day plans.' },
     ],
     related: [
+      { href: '/blog/technical-seminars-for-engineering-students', label: 'Technical Seminars for Engineering Students' },
+      { href: '/blog/ai-seminar-for-engineering-students', label: 'AI Seminar' },
       { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
       { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
       { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },
@@ -1528,7 +1551,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1619,7 +1642,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1714,7 +1737,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1801,7 +1824,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
     serviceName: 'Hands-On IoT Workshop (Case Study)',
     formService: 'College Workshop',
     datePublished: D,
-    dateModified: D,
+    dateModified: '2026-12-23',
     readTime: '5 min read',
     tags: ['IoT Workshop', 'Case Study', 'Coorg Institute of Technology', 'Hands-On Workshop', 'Karnataka'],
     images: [
@@ -1817,7 +1840,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
 | Hands-on workshop | 2–3 days | Semester value-added course, club activity |
 | Bootcamp | 5 days | Deep skill-building where teams finish a working project |
 | Faculty development programme | 3–5 days | Faculty upskilling, AICTE/NAAC-aligned FDPs |
-| Seminar + live demo | 2–3 hours | Orientation, induction, guest sessions with demos |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, induction, guest sessions with demos |
 
 All formats run **on your campus** anywhere in Karnataka and across India, or at our lab in Peenya, Bangalore.
 
@@ -1846,6 +1869,8 @@ Five days is long enough for every student to go beyond copying a demo: by the e
 
 ## Run the same workshop at your college
 
+Want a shorter first step? We also conduct [technical seminars for engineering students](/blog/technical-seminars-for-engineering-students) with live demos.
+
 We run this workshop — and drone, robotics, AI/ML, Arduino and coding workshops and FDPs — on campus across Karnataka and India. See all [hands-on workshops for colleges](/blog/hands-on-workshops-for-engineering-colleges) or the [IoT workshop](/blog/iot-workshop-for-engineering-students) plan.
 
 ## How every WEBUILDPRO workshop runs
@@ -1870,6 +1895,7 @@ WhatsApp **+91 95382 08573** with your college, department, topic, dates and num
       { q: 'What did students build in the CIT IoT workshop?', a: 'Students built 5+ hands-on IoT projects on real hardware and connected them to a live IoT cloud dashboard with phone alerts and control.' },
     ],
     related: [
+      { href: '/blog/technical-seminars-for-engineering-students', label: 'Technical Seminars for Engineering Students' },
       { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
       { href: '/blog/iot-workshop-for-engineering-students', label: 'IoT Workshop' },
       { href: '/blog/drone-workshop-for-students', label: 'Drone Workshop' },

@@ -1,7 +1,7 @@
 import React from 'react';
 import Icon from '@/components/ui/AppIcon';
 
-/** In-article call to action for the FDP and CSR pages. Server markup, no images, no client JS. */
+/** In-article call to action for the FDP, CSR and seminar pages. Server markup, no images, no client JS. */
 const COPY = {
   fdp: {
     top: { h: 'Want WEBUILDPRO to run this FDP on your campus?', p: 'Tell us the department, dates and number of faculty. You get a day-wise plan and a fixed quote within 24 hours.' },
@@ -13,9 +13,21 @@ const COPY = {
     mid: { h: 'Why work with WEBUILDPRO', pts: ['Design, electronics, 3D printing, software and installation in one team', 'One pilot first, so you see it working before you scale', 'Local people trained to run and repair it', 'Clear scope, fixed quote and an agreed support period'] },
     msg: 'Hi WEBUILDPRO, we are looking for a technology partner for a CSR project. Details: ',
   },
+  seminar: {
+    top: { h: 'Want WEBUILDPRO to conduct this seminar at your college?', p: 'Tell us the topic, department, semester and possible dates. You get a session outline and a fixed quote within 24 hours.' },
+    mid: { h: 'Why colleges choose WEBUILDPRO', pts: ['Speakers who build real projects and prototypes', 'Live demos, not only slides', 'Matched to your semester and branch', 'On campus across India, or online'] },
+    msg: 'Hi WEBUILDPRO, we want to conduct a technical seminar. College, topic and dates: ',
+  },
+  corporate: {
+    top: { h: 'Planning a session for your team?', p: 'Tell us the team, topic, group size and city. We will suggest a format and send a fixed quote within 24 hours.' },
+    mid: { h: 'Why teams choose WEBUILDPRO', pts: ['Engineers who build, not career presenters', 'Examples close to your own work', 'NDA available before we talk details', 'At your office or online'] },
+    msg: 'Hi WEBUILDPRO, we want a technical session for our team. Company, topic and group size: ',
+  },
 };
 
-export default function ArticleCta({ kind, mid }: { kind: 'fdp' | 'csr'; mid: boolean }) {
+export type CtaKind = keyof typeof COPY;
+
+export default function ArticleCta({ kind, mid }: { kind: CtaKind; mid: boolean }) {
   const c = COPY[kind];
   return (
     <aside aria-label={mid ? c.mid.h : c.top.h} className="my-8 rounded border border-primary/40 bg-primary/5 p-5">

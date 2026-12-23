@@ -33,7 +33,7 @@ const FORMATS = `
 
 | Format | Duration | Best for |
 | --- | --- | --- |
-| Seminar + live demo | 2–3 hours | Orientation, guest session, induction programme |
+| [Technical seminar + live demo](/blog/technical-seminars-for-engineering-students) | 2–3 hours | Orientation, guest session, induction programme |
 | Hands-on intro | 1 day (6 hours) | Department events, tech fests, first-years |
 | Hands-on workshop | 2–3 days | Club activity, semester skill programme |
 | Bootcamp + hackathon | 5 days | Teams finish and pitch a working project on the last day |
@@ -71,6 +71,7 @@ const OUTSIDE_FAQ = { q: 'Do you conduct workshops outside Bangalore and Karnata
 
 const RELATED = [
   { href: '/blog/hands-on-workshops-for-engineering-colleges', label: 'Hands-On Workshops for Colleges' },
+  { href: '/blog/technical-seminars-for-engineering-students', label: 'Technical Seminars for Engineering Students' },
   { href: '/blog/agentic-ai-workshop-for-colleges', label: 'Agentic AI Workshop' },
   { href: '/blog/faculty-development-programme-on-agentic-ai', label: 'FDP on Agentic AI' },
   { href: '/blog/generative-ai-workshop-for-college-students', label: 'Generative AI Workshop' },
@@ -90,7 +91,7 @@ const RELATED = [
 ];
 
 /** Related list without the page's own link, capped so every page links widely across the cluster. */
-const rel = (self: string) => RELATED.filter((r) => r.href !== `/blog/${self}`).slice(0, 14);
+const rel = (self: string) => RELATED.filter((r) => r.href !== `/blog/${self}`).slice(0, 15);
 
 const page = (p: Omit<IndustrialArticleData, 'whoFor' | 'formService' | 'datePublished' | 'dateModified' | 'related'> & { related?: IndustrialArticleData['related'] }): IndustrialArticleData => ({
   whoFor: WHO_FOR,
@@ -158,6 +159,8 @@ A computer lab or a hall where students bring laptops, stable internet, power po
 ${RECENT}
 
 ${HOW}
+
+Have only a two-hour slot? Book an [AI seminar on generative and agentic AI](/blog/ai-seminar-for-engineering-students).
 
 ${BOOK}
     `.trim(),
@@ -322,6 +325,8 @@ For universities that want MBA and engineering students together, we run a no-co
 ${RECENT}
 
 ${HOW}
+
+Training a company team? See [AI training for employees](/blog/ai-training-for-employees).
 
 ${BOOK}
     `.trim(),
@@ -604,6 +609,8 @@ ${BOOK}
 4. **Follow hiring demand.** Agentic AI, GenAI, IoT, embedded and EV skills show up in 2026–27 job descriptions.
 5. **Plan the records.** Decide on certificates, attendance and a report before the event, not after.
 
+Students choosing a topic to present can use our seminar lists for [CSE](/blog/technical-seminar-topics-for-cse), [ECE](/blog/technical-seminar-topics-for-ece), [EEE](/blog/technical-seminar-topics-for-eee), [mechanical](/blog/seminar-topics-for-mechanical-engineering) and [civil](/blog/seminar-topics-for-civil-engineering). There is also a [technical seminar report and PPT format](/blog/technical-seminar-report-format).
+
 For the full planning checklist, read [how to organise a technical workshop in college](/blog/how-to-organise-a-technical-workshop-in-college).
 
 ${BOOK}
@@ -710,6 +717,8 @@ ${RECENT}
 ## Want us to handle steps 3–8?
 
 WEBUILDPRO conducts hands-on workshops, FDPs and hackathons for colleges across India and handles trainers, kits, material, certificates and the report. WhatsApp **+91 95382 08573** with your topic, dates and batch size for a day-wise plan and a fixed quote within 24 hours.
+
+Running a single session instead? Use the [technical seminar checklist](/blog/how-to-organise-a-technical-seminar-in-college).
     `.trim(),
     faqs: [
       { q: 'How do I organise a technical workshop in my college?', a: 'Fix the objective and audience, choose the topic and format, select a hands-on workshop partner, plan the budget, get approvals and release a circular, prepare the lab, take attendance and photos during the event, and file a report with feedback and certificates.' },
@@ -886,6 +895,8 @@ ${RECENT}
 ## Start a collaboration
 
 WhatsApp **+91 95382 08573** or use the form on this page with your college name and the activities you want. We reply within 24 hours.
+
+An easy first activity is an [industry guest lecture](/blog/guest-lecture-topics-for-engineering-students).
     `.trim(),
     faqs: [
       { q: 'Can an engineering college sign an MoU with WEBUILDPRO?', a: 'Yes. WEBUILDPRO signs industry–institute MoUs with engineering colleges covering workshops, FDPs, internships, project guidance, industrial visits, lab development and hackathons.' },
@@ -930,6 +941,8 @@ ${FORMATS}
 ${RECENT}
 
 ${HOW}
+
+For a shorter event, see [technical seminars in Bangalore](/blog/technical-seminars-in-bangalore).
 
 ${BOOK}
     `.trim(),

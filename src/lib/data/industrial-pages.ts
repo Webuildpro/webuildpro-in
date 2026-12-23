@@ -6,6 +6,7 @@ import { collegeWorkshopPages } from './college-workshop-pages';
 import { clientBuildPages } from './client-build-pages';
 import { fdpPages } from './fdp-pages';
 import { csrPages } from './csr-pages';
+import { seminarPages } from './seminar-pages';
 
 /**
  * Commercial / industrial pages (Dec 2026). Each renders through components/industrial/IndustrialArticle
@@ -28,7 +29,8 @@ export interface IndustrialArticleData {
   dateModified: string;
   readTime: string;
   tags: string[];
-  images: { src: string; alt: string; caption: string }[];
+  /** width/height default to 800x800 (the square industrial images). */
+  images: { src: string; alt: string; caption: string; width?: number; height?: number }[];
   content: string;
   faqs: { q: string; a: string }[];
   related: { href: string; label: string }[];
@@ -656,7 +658,7 @@ See what people say on our [Google Business Profile](https://g.co/kgs/zgjqv4M), 
 ];
 
 /** Listing entries so these pages reach the sitemap, blog index and llms files. */
-industrialPages.push(...moreIndustrialPages, ...prototypingPages, ...abroadPages, ...collegeWorkshopPages, ...clientBuildPages, ...fdpPages, ...csrPages);
+industrialPages.push(...moreIndustrialPages, ...prototypingPages, ...abroadPages, ...collegeWorkshopPages, ...clientBuildPages, ...fdpPages, ...csrPages, ...seminarPages);
 
 export const industrialArticles: BlogArticle[] = industrialPages.map((p) => ({
   slug: p.slug,

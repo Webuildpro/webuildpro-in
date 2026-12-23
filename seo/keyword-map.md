@@ -212,3 +212,29 @@ Keyword Planner, India, Dec 2025-Nov 2026 (checked 2026-12-16):
 - csr waste management projects -> /blog/csr-waste-management-projects
 - csr project proposal format for ngos -> /blog/csr-project-proposal-format-for-ngos
 - csr project monitoring and impact reporting -> /blog/csr-project-monitoring-and-impact-reporting
+
+## Technical seminar cluster (added 2026-12-23)
+
+Keyword Planner, India, Dec 2025-Nov 2026 (checked 2026-12-23):
+
+| Keyword | Monthly searches | Owner |
+| --- | --- | --- |
+| technical seminar (+900% YoY) / tech seminar | 100-1K / 10-100 | technical-seminars-for-engineering-students |
+| ai seminar / seminar on artificial intelligence | 100-1K each | ai-seminar-for-engineering-students |
+| generative ai seminar / agentic ai seminar | 10-100 each | ai-seminar-for-engineering-students |
+| iot seminar | 10-100 | iot-seminar-for-engineering-students |
+| robotics seminar | 100-1K | robotics-seminar-for-engineering-students |
+| drone seminar | 10-100 | drone-seminar-for-engineering-students |
+| guest lecture (1K-10K, mixed intent) / expert talk / guest lecture topics for engineering students | 1K-10K / 100-1K / 10-100 | guest-lecture-topics-for-engineering-students |
+| seminar in bangalore | 100-1K | technical-seminars-in-bangalore |
+| how to organise a seminar | 10-100 | how-to-organise-a-technical-seminar-in-college |
+| tech talk / corporate seminar / industrial seminar | 100-1K / 10-100 / 10-100 | corporate-technical-seminars-and-tech-talks |
+| ai training for employees / corporate ai training / ai training for companies / generative ai training for employees | 100-1K / 10-100 / 10-100 / 10-100 | ai-training-for-employees |
+| seminar topics for cse / technical seminar topics for cse | 100-1K each | technical-seminar-topics-for-cse |
+| seminar topics for ece / technical seminar topics for ece | 100-1K each | technical-seminar-topics-for-ece |
+| seminar topics for eee / technical seminar topics for eee | 100-1K each | technical-seminar-topics-for-eee |
+| seminar topics for mechanical engineering | 100-1K | seminar-topics-for-mechanical-engineering |
+| seminar topics for civil engineering | 100-1K | seminar-topics-for-civil-engineering |
+| technical seminar report / seminar report format / technical seminar ppt | 100-1K / 100-1K / 10-100 | technical-seminar-report-format |
+| technical seminar for engineering students, technical seminar in bangalore, ai seminar for students, ai workshop for employees, tech talk topics | no data shown | matching page |
+| cyber security seminar | 100-1K | not targeted: outside what we teach |

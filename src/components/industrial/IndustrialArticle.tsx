@@ -14,7 +14,7 @@ import type { IndustrialArticleData } from '@/lib/data/industrial-pages';
 import IndustrialEnquiryForm from './IndustrialEnquiryForm';
 import WorkshopProof from './WorkshopProof';
 import ClientBuilds, { LockDemo } from './ClientBuilds';
-import ArticleCta from './ArticleCta';
+import ArticleCta, { type CtaKind } from './ArticleCta';
 
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
 
@@ -38,7 +38,7 @@ export function industrialMetadata(a: IndustrialArticleData): Metadata {
       publishedTime: a.datePublished,
       modifiedTime: a.dateModified,
       authors: ['WEBUILDPRO India'],
-      images: [{ url: a.images[0].src, width: 800, height: 800, alt: a.images[0].alt }],
+      images: [{ url: a.images[0].src, width: a.images[0].width ?? 800, height: a.images[0].height ?? 800, alt: a.images[0].alt }],
     },
   };
 }
@@ -61,8 +61,8 @@ function Body({ content, images }: { content: string; images: IndustrialArticleD
   while (i < lines.length) {
     const line = lines[i].trim();
     if (!line) { i++; continue; }
-    const cta = line.match(/^\[\[cta:(fdp|csr)(-mid)?\]\]$/);
-    if (cta) { out.push(<ArticleCta key={i} kind={cta[1] as 'fdp' | 'csr'} mid={Boolean(cta[2])} />); i++; continue; }
+    const cta = line.match(/^\[\[cta:(fdp|csr|seminar|corporate)(-mid)?\]\]$/);
+    if (cta) { out.push(<ArticleCta key={i} kind={cta[1] as CtaKind} mid={Boolean(cta[2])} />); i++; continue; }
     if (line === '[[lock-demo]]') { out.push(<LockDemo key={i} />); i++; continue; }
     const img = line.match(/^\[\[image:(\d)\]\]$/);
     if (img) {
@@ -70,7 +70,7 @@ function Body({ content, images }: { content: string; images: IndustrialArticleD
       if (im) {
         out.push(
           <figure key={i} className="my-8">
-            <img src={im.src} alt={im.alt} width={800} height={800} loading="lazy" decoding="async" className="w-full max-w-md mx-auto rounded border border-border" />
+            <img src={im.src} alt={im.alt} width={im.width ?? 800} height={im.height ?? 800} loading="lazy" decoding="async" className="w-full max-w-md mx-auto rounded border border-border" />
             <figcaption className="text-xs text-muted-foreground text-center mt-2">{im.caption}</figcaption>
           </figure>,
         );
@@ -120,7 +120,7 @@ const ABROAD_HUB = '/blog/ms-abroad-profile-building-projects-bangalore';
 export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
   const path = `/blog/${a.slug}`;
   const abroad = a.variant === 'abroad';
-  const audience = a.formService === 'Faculty Development Programme' ? '// FOR COLLEGES · UNIVERSITIES · FDP COORDINATORS' : a.formService === 'CSR Project' ? '// FOR CSR TEAMS · NGOS · FOUNDATIONS · COLLEGES' : '// FOR INDUSTRIES · COMPANIES · STARTUPS · LABS · INDIVIDUALS';
+  const audience = a.formService === 'Faculty Development Programme' ? '// FOR COLLEGES · UNIVERSITIES · FDP COORDINATORS' : a.formService === 'Technical Seminar / Guest Lecture' ? '// FOR ENGINEERING COLLEGES · STUDENTS · STUDENT CHAPTERS' : a.formService === 'Corporate Training / Tech Talk' ? '// FOR IT COMPANIES · INDUSTRY TEAMS · L&D' : a.formService === 'CSR Project' ? '// FOR CSR TEAMS · NGOS · FOUNDATIONS · COLLEGES' : '// FOR INDUSTRIES · COMPANIES · STARTUPS · LABS · INDIVIDUALS';
   const parent = abroad ? { name: 'MS Abroad Projects', url: ABROAD_HUB } : { name: 'Industrial', url: '/industrial' };
   const showParent = parent.url !== path;
   const wa = `https://wa.me/919538208573?text=${encodeURIComponent(`Hi WEBUILDPRO, I found you on "${a.title.split(':')[0]}". I want to discuss: `)}`;
