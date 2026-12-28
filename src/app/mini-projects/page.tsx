@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import EnquireLink from '@/components/EnquireLink';
 import Header from '@/components/Header';
 import JsonLdScript from '@/components/JsonLdScript';
 import { faqSchema, serviceSchema } from '@/lib/jsonld';
@@ -141,14 +142,12 @@ export default function MiniProjectsPage() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-2 mt-auto">
-                      <Link
-                        href={`/contact?project=${encodeURIComponent(project.title)}`}
-                        rel="nofollow"
+                      <EnquireLink project={project.title}
                         className="btn-primary flex items-center justify-center gap-1.5 px-4 py-2 text-xs font-semibold flex-1"
                       >
                         <Icon name="DocumentTextIcon" size={12} />
                         Enquire
-                      </Link>
+                      </EnquireLink>
                       <a
                         href={`https://wa.me/919538208573?text=${waMessage}`}
                         target="_blank"

@@ -633,7 +633,7 @@ export default function ISEFinalYearProjectsPage() {
                 </p>
                 <div className="space-y-2">
                   <Link
-                    href="/pricing"
+                    href="/blog/final-year-project-cost-bangalore-2026"
                     className="flex items-center justify-center gap-1.5 bg-primary text-primary-foreground px-3 py-2 rounded-md text-xs font-semibold hover:bg-primary/90 transition-colors w-full"
                   >
                     <Icon name="IndianRupee" size={12} />

@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import EnquireLink from '@/components/EnquireLink';
 import dynamic from 'next/dynamic';
 import Header from '@/components/Header';
 import JsonLdScript from '@/components/JsonLdScript';
@@ -133,10 +134,10 @@ export default function MatlabProjectsPage() {
                 <Icon name="ChatBubbleLeftRightIcon" size={16} />
                 WhatsApp Your Requirement
               </a>
-              <Link href="/contact?project=MATLAB%20simulation%20project" rel="nofollow" className="btn-ghost inline-flex items-center justify-center gap-2 px-8 py-3.5 text-sm font-medium">
+              <EnquireLink project="MATLAB simulation project" className="btn-ghost inline-flex items-center justify-center gap-2 px-8 py-3.5 text-sm font-medium">
                 <Icon name="DocumentTextIcon" size={16} />
                 Get a Free Quote
-              </Link>
+              </EnquireLink>
             </div>
           </div>
         </section>

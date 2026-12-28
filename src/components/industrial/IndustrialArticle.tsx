@@ -190,7 +190,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
             </div>
             {a.clientBuilds && <ClientBuilds ids={a.clientBuilds} />}
             <Body content={a.content} images={a.images} />
-            {a.proof && <WorkshopProof variant={a.proof} />}
+            {a.proof && <WorkshopProof variant={a.proof} skip={a.images.filter((_, n) => a.content.includes(`[[image:${n}]]`)).map((im) => im.src)} />}
 
             <section aria-labelledby="ia-faq" className="mt-14">
               <h2 id="ia-faq" className="text-xl font-bold text-foreground mb-6">Frequently asked questions</h2>

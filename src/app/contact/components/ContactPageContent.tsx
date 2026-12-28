@@ -1,9 +1,10 @@
 'use client';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Icon from '@/components/ui/AppIcon';
 import { trackEvent } from '@/lib/analytics';
 import { submitLead, LEAD_ERROR } from '@/lib/submitLead';
+import { ENQUIRY_KEY } from '@/components/EnquireLink';
 
 interface FormData {
   name: string; phone: string; email: string; userType: string;
@@ -17,6 +18,18 @@ export default function ContactPageContent() {
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [serverError, setServerError] = useState('');
+
+  // Prefill from the project the visitor clicked (or an old ?project= link).
+  useEffect(() => {
+    let project = new URLSearchParams(window.location.search).get('project') || '';
+    try {
+      project = sessionStorage.getItem(ENQUIRY_KEY) || project;
+      sessionStorage.removeItem(ENQUIRY_KEY);
+    } catch {
+      // Storage blocked: keep whatever the URL gave us.
+    }
+    if (project) setForm((f) => (f.message ? f : { ...f, message: `I'm interested in: ${project.slice(0, 150)}. ` }));
+  }, []);
 
   const validate = () => {
     const e: Partial<FormData> = {};

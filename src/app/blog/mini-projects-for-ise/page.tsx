@@ -321,7 +321,7 @@ export default function IseMiniProjectsPage() {
                     WhatsApp for Guidance
                   </a>
                   <Link
-                    href="/pricing"
+                    href="/contact"
                     className="inline-flex items-center gap-2 border border-border text-foreground text-sm font-medium px-5 py-2.5 rounded hover:bg-card transition-colors"
                   >
                     <Icon name="Tag" size={15} />
@@ -339,7 +339,7 @@ export default function IseMiniProjectsPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/blog/mini-projects-for-cse" className="text-primary hover:underline">
+                    <Link href="/blog/mini-project-ideas-cse-2026" className="text-primary hover:underline">
                       → Mini Projects for CSE Students
                     </Link>
                   </li>
@@ -375,7 +375,7 @@ export default function IseMiniProjectsPage() {
                   </p>
                   <div className="space-y-2">
                     <Link
-                      href="/pricing"
+                      href="/mini-projects"
                       className="block text-center bg-primary text-primary-foreground text-xs font-semibold px-3 py-2 rounded hover:opacity-90 transition-opacity"
                     >
                       View Pricing

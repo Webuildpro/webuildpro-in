@@ -66,7 +66,9 @@ function Clip({ id, label }: { id: string; label: string }) {
   );
 }
 
-export default function WorkshopProof({ variant }: { variant: 'full' | 'compact' }) {
+/** skip = image paths already shown in the article body, so no photo appears twice on a page. */
+export default function WorkshopProof({ variant, skip = [] }: { variant: 'full' | 'compact'; skip?: string[] }) {
+  const shown = photos.filter((p) => !skip.some((src) => src.startsWith(`${IMG}${p.id}-`)));
   if (variant === 'compact') {
     return (
       <section aria-labelledby="ws-proof" className="mt-12 rounded border border-primary/30 bg-primary/5 p-5">
@@ -80,7 +82,7 @@ export default function WorkshopProof({ variant }: { variant: 'full' | 'compact'
           <Link href={CASE_STUDY_HREF} className="text-accent underline">See the photos, videos and what students built</Link>.
         </p>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          {photos.slice(0, 3).map((p) => <Photo key={p.id} {...p} />)}
+          {shown.slice(0, 3).map((p) => <Photo key={p.id} {...p} />)}
           <Clip {...videos[0]} />
         </div>
       </section>
@@ -98,7 +100,7 @@ export default function WorkshopProof({ variant }: { variant: 'full' | 'compact'
         dashboard — with our engineers guiding every bench. These are unedited photos and clips from the workshop.
       </p>
       <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 mb-6">
-        {photos.map((p) => <Photo key={p.id} {...p} />)}
+        {shown.map((p) => <Photo key={p.id} {...p} />)}
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
         {videos.map((v) => <Clip key={v.id} {...v} />)}

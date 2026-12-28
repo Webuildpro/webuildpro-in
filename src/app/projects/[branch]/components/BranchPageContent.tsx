@@ -1,6 +1,7 @@
 'use client';
 import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
+import EnquireLink from '@/components/EnquireLink';
 import AppImage from '@/components/ui/AppImage';
 import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
@@ -147,14 +148,12 @@ function ProjectAccordion({ project, branch }: { project: Project; branch: strin
           </div>
 
           <div className="flex flex-col sm:flex-row gap-3">
-            <Link
-              href={`/contact?project=${encodeURIComponent(project.title)}`}
-              rel="nofollow"
+            <EnquireLink project={project.title}
               className="btn-primary flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold"
             >
               <Icon name="DocumentTextIcon" size={14} />
               Enquire About This Project
-            </Link>
+            </EnquireLink>
             <a
               href={`https://wa.me/919538208573?text=${waMessage}`}
               target="_blank"

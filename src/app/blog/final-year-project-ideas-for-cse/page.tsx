@@ -206,7 +206,7 @@ export default function CSEFinalYearProjectsPage() {
             <div className="border-t border-border pt-6">
               <p className="text-sm font-semibold text-foreground mb-3">Related Reading</p>
               <ul className="space-y-1.5">
-                <li><Link href="/blog/mini-projects-for-cse" className="text-sm text-primary hover:underline">Mini Project Ideas for CSE Students →</Link></li>
+                <li><Link href="/blog/mini-project-ideas-cse-2026" className="text-sm text-primary hover:underline">Mini Project Ideas for CSE Students →</Link></li>
                 <li><Link href="/blog/final-year-project-ideas-for-aiml" className="text-sm text-primary hover:underline">Final Year Projects for AIML Students →</Link></li>
                 <li><Link href="/blog/final-year-project-ideas-for-ise" className="text-sm text-primary hover:underline">Final Year Projects for ISE Students →</Link></li>
               </ul>
@@ -233,7 +233,7 @@ export default function CSEFinalYearProjectsPage() {
                 <p className="text-sm font-bold text-foreground mb-1">🎓 Final Year Project Help</p>
                 <p className="text-xs text-muted-foreground mb-3">IEEE paper + working demo + full documentation. Bangalore's most trusted project centre.</p>
                 <div className="space-y-2">
-                  <Link href="/pricing" className="flex items-center justify-center gap-1.5 bg-primary text-primary-foreground text-xs font-semibold px-3 py-2 rounded hover:bg-primary/90 transition-colors w-full">
+                  <Link href="/blog/final-year-project-cost-bangalore-2026" className="flex items-center justify-center gap-1.5 bg-primary text-primary-foreground text-xs font-semibold px-3 py-2 rounded hover:bg-primary/90 transition-colors w-full">
                     <Icon name="IndianRupee" size={12} /> View Pricing
                   </Link>
                   <a href={waGeneral} target="_blank" rel="noopener noreferrer"

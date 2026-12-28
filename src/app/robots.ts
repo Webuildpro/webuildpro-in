@@ -25,8 +25,9 @@ const AI_AND_SEARCH_BOTS = [
   'CCBot',
 ];
 
-// Only private or parameterised URLs are blocked. /_next/ stays crawlable so bots can render CSS/JS.
-const disallow = ['/api/', '/*?*'];
+// URLs with tracking tags (?utm_source= etc.) must stay crawlable so Google can read their canonical tag.
+// Only the API and Next.js internal prefetch files (?_rsc=) are blocked.
+const disallow = ['/api/', '/*?_rsc='];
 
 export default function robots(): MetadataRoute.Robots {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';

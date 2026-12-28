@@ -1,6 +1,7 @@
 'use client';
 import React, { useState } from 'react';
 import Link from 'next/link';
+import EnquireLink from '@/components/EnquireLink';
 import Icon from '@/components/ui/AppIcon';
 import SubExtras from '@/components/SubExtras';
 import type { SubCategory, SubProject, Difficulty } from '@/lib/data/subcategories/civil';
@@ -22,7 +23,6 @@ function ProjectAccordion({ project }: { project: SubProject }) {
   const waMessage = encodeURIComponent(
     `Hi WEBUILDPRO, I'm interested in the project: "${project.title}". Can you send me a quote?`
   );
-  const enquireHref = `/contact?project=${encodeURIComponent(project.title)}`;
 
   return (
     <div
@@ -70,14 +70,12 @@ function ProjectAccordion({ project }: { project: SubProject }) {
             </span>
           </div>
           <div className="flex flex-col sm:flex-row gap-3">
-            <Link
-              href={enquireHref}
-              rel="nofollow"
+            <EnquireLink project={project.title}
               className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-primary-foreground text-sm font-semibold px-4 py-2 rounded transition-colors"
             >
               <Icon name="DocumentTextIcon" size={14} />
               Enquire
-            </Link>
+            </EnquireLink>
             <a
               href={`https://wa.me/919538208573?text=${waMessage}`}
               target="_blank"

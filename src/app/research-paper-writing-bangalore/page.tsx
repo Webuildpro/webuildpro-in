@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import EnquireLink from '@/components/EnquireLink';
 import dynamic from 'next/dynamic';
 import Header from '@/components/Header';
 import JsonLdScript from '@/components/JsonLdScript';
@@ -132,10 +133,10 @@ export default function ResearchPaperWritingPage() {
                 <Icon name="ChatBubbleLeftRightIcon" size={16} />
                 Send Paper Details on WhatsApp
               </a>
-              <Link href="/contact?project=Research%20paper%20writing" rel="nofollow" className="btn-ghost inline-flex items-center justify-center gap-2 px-8 py-3.5 text-sm font-medium">
+              <EnquireLink project="Research paper writing" className="btn-ghost inline-flex items-center justify-center gap-2 px-8 py-3.5 text-sm font-medium">
                 <Icon name="DocumentTextIcon" size={16} />
                 Get a Free Quote
-              </Link>
+              </EnquireLink>
             </div>
           </div>
         </section>

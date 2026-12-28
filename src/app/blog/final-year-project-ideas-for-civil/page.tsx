@@ -220,7 +220,7 @@ export default function CivilFinalYearProjectsPage() {
                 <p className="text-sm font-bold text-foreground mb-1">🏗️ Civil Project Support</p>
                 <p className="text-xs text-muted-foreground mb-3">STAAD.Pro, ETABS, PLAXIS + full report + IEEE paper. Bangalore's trusted civil project centre.</p>
                 <div className="space-y-2">
-                  <Link href="/pricing" className="flex items-center justify-center gap-1.5 bg-primary text-primary-foreground text-xs font-semibold px-3 py-2 rounded hover:bg-primary/90 transition-colors w-full">
+                  <Link href="/blog/final-year-project-cost-bangalore-2026" className="flex items-center justify-center gap-1.5 bg-primary text-primary-foreground text-xs font-semibold px-3 py-2 rounded hover:bg-primary/90 transition-colors w-full">
                     <Icon name="IndianRupee" size={12} /> View Pricing
                   </Link>
                   <a href={waGeneral} target="_blank" rel="noopener noreferrer"
