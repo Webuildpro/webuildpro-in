@@ -83,6 +83,11 @@ const C = {
       "path": "/internships"
     },
     {
+      "name": "Paid Courses",
+      "summary": "Embedded systems, IoT, PCB design, robotics, full stack and Python/ML courses. Offline in Bangalore from ₹10,000, online from ₹2,000. Certificate on completion. Not free.",
+      "path": "/courses"
+    },
+    {
       "name": "MATLAB and Simulation Projects",
       "summary": "IEEE-based MATLAB, Simulink, Proteus, LTspice, NS-3 and Vivado simulation projects with code, result graphs, report, PPT and viva support.",
       "path": "/matlab-projects-bangalore"

@@ -5,6 +5,7 @@ import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
 import FaqSection from '@/app/components/FaqSection';
 import { submitLead, LEAD_ERROR } from '@/lib/submitLead';
+import { COURSE_OPTIONS, PROGRAMME_OPTIONS, programmeTrack } from '@/lib/data/course-options';
 
 const tracks = [
   { title: 'Embedded Systems & IoT', icon: 'CpuChipIcon' as const, description: 'Microcontrollers, sensor integration, MQTT, cloud dashboards and real IoT deployments.' },
@@ -36,7 +37,7 @@ const differentiators = [
 ];
 
 const BRANCH_OPTIONS = ['CSE / ISE / AI-ML / BCA / MCA', 'ECE', 'EEE', 'Mechanical', 'Civil', 'Other'];
-const YEAR_OPTIONS = ['1st Year', '2nd Year', '3rd Year', '4th Year', 'Diploma', 'M.Tech', 'Graduated'];
+const YEAR_OPTIONS = ['1st Year', '2nd Year', '3rd Year', '4th Year', 'Diploma', 'M.Tech', 'Graduated', 'Working Professional'];
 const TRACK_OPTIONS = [
   'Embedded Systems & IoT',
   'Drone Technology',
@@ -54,6 +55,8 @@ interface FormState {
   college: string;
   branch: string;
   year: string;
+  programme: string;
+  course: string;
   track: string;
   duration: string;
   startDate: string;
@@ -69,6 +72,8 @@ const EMPTY_FORM: FormState = {
   college: '',
   branch: '',
   year: '',
+  programme: 'Internship only',
+  course: '',
   track: '',
   duration: '',
   startDate: '',
@@ -94,6 +99,9 @@ export default function InternshipsContent({ faqs }: InternshipsContentProps) {
     formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }, []);
 
+  const wantsCourse = form.programme !== 'Internship only';
+  const wantsInternship = form.programme !== 'Course only';
+
   const validate = (): Record<string, string> => {
     const e: Record<string, string> = {};
     if (!form.name.trim()) e.name = 'Required';
@@ -102,8 +110,9 @@ export default function InternshipsContent({ faqs }: InternshipsContentProps) {
     if (!form.college.trim()) e.college = 'Required';
     if (!form.branch) e.branch = 'Required';
     if (!form.year) e.year = 'Required';
-    if (!form.track) e.track = 'Required';
-    if (!form.duration) e.duration = 'Required';
+    if (wantsCourse && !form.course) e.course = 'Required';
+    if (wantsInternship && !form.track) e.track = 'Required';
+    if (wantsInternship && !form.duration) e.duration = 'Required';
     if (!form.mode) e.mode = 'Required';
     return e;
   };
@@ -134,8 +143,9 @@ export default function InternshipsContent({ faqs }: InternshipsContentProps) {
           college: form.college,
           branch: form.branch,
           year: form.year,
-          track: form.track,
-          duration: form.duration,
+          // Packed into the existing sheet columns, so the spreadsheet script needs no change.
+          track: programmeTrack(form.programme, form.course, form.track),
+          duration: wantsInternship ? form.duration : 'Course batch',
           startDate: form.startDate,
           mode: form.mode,
           motivation: form.motivation,
@@ -428,8 +438,35 @@ export default function InternshipsContent({ faqs }: InternshipsContentProps) {
                   </div>
                 </div>
 
+                {/* Programme: internship, course or both */}
+                <div className={`grid grid-cols-1 gap-4 mb-4 ${wantsCourse ? 'sm:grid-cols-2' : ''}`}>
+                  <div>
+                    <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="i-programme">
+                      I want to join <span className="text-primary">*</span>
+                    </label>
+                    <select id="i-programme" value={form.programme} onChange={set('programme')} className={`${ic('programme')} cursor-pointer`}>
+                      {PROGRAMME_OPTIONS.map((p) => <option key={p} value={p}>{p}</option>)}
+                    </select>
+                  </div>
+                  {wantsCourse && (
+                    <div>
+                      <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="i-course">
+                        Course <span className="text-primary">*</span>
+                      </label>
+                      <select id="i-course" value={form.course} onChange={set('course')} className={`${ic('course')} cursor-pointer`}>
+                        <option value="">Select…</option>
+                        {COURSE_OPTIONS.map((c) => <option key={c} value={c}>{c}</option>)}
+                      </select>
+                      {errors.course && <p className="text-xs text-primary mt-1">{errors.course}</p>}
+                    </div>
+                  )}
+                  <p className="text-xs text-muted-foreground sm:col-span-full">
+                    These are paid programmes. Courses start from ₹2,000 online and ₹10,000 offline. <Link href="/courses" className="text-accent underline">See courses</Link>
+                  </p>
+                </div>
+
                 {/* Row 5: Track */}
-                <div className="mb-4">
+                <div className={wantsInternship ? 'mb-4' : 'hidden'}>
                   <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="i-track">
                     Internship Track <span className="text-primary">*</span>
                   </label>
@@ -447,7 +484,7 @@ export default function InternshipsContent({ faqs }: InternshipsContentProps) {
 
                 {/* Row 6: Duration + Start Date */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-                  <div>
+                  <div className={wantsInternship ? '' : 'hidden'}>
                     <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="i-duration">
                       Duration <span className="text-primary">*</span>
                     </label>
@@ -482,7 +519,7 @@ export default function InternshipsContent({ faqs }: InternshipsContentProps) {
                     Mode <span className="text-primary">*</span>
                   </span>
                   <div className="flex flex-col sm:flex-row gap-3">
-                    {['In-person (Bangalore lab)', 'Hybrid'].map((option) => (
+                    {['In-person (Bangalore lab)', 'Online', 'Hybrid'].map((option) => (
                       <label
                         key={option}
                         className={`flex items-center gap-2.5 px-4 py-3 rounded border cursor-pointer text-sm transition-colors ${
@@ -509,7 +546,7 @@ export default function InternshipsContent({ faqs }: InternshipsContentProps) {
                 {/* Row 8: Motivation */}
                 <div className="mb-6">
                   <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="i-motivation">
-                    Why this track? <span className="text-muted-foreground font-normal">(optional)</span>
+                    What do you want to learn? <span className="text-muted-foreground font-normal">(optional)</span>
                   </label>
                   <textarea
                     id="i-motivation"

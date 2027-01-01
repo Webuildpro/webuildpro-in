@@ -5,12 +5,15 @@ import Icon from '@/components/ui/AppIcon';
 import { trackEvent } from '@/lib/analytics';
 import { submitLead, LEAD_ERROR } from '@/lib/submitLead';
 import { ENQUIRY_KEY } from '@/components/EnquireLink';
+import { COURSE_OPTIONS } from '@/lib/data/course-options';
+
+const SERVICES = ['Project', 'Course', 'Internship', 'Internship + Course', 'College workshop', 'Industrial prototype', 'Other'];
 
 interface FormData {
   name: string; phone: string; email: string; userType: string;
-  branch: string; college: string; message: string; deadline: string; honeypot: string;
+  service: string; course: string; branch: string; college: string; message: string; deadline: string; honeypot: string;
 }
-const initialForm: FormData = { name: '', phone: '', email: '', userType: '', branch: '', college: '', message: '', deadline: '', honeypot: '' };
+const initialForm: FormData = { name: '', phone: '', email: '', userType: '', service: '', course: '', branch: '', college: '', message: '', deadline: '', honeypot: '' };
 
 export default function ContactPageContent() {
   const [form, setForm] = useState<FormData>(initialForm);
@@ -31,6 +34,8 @@ export default function ContactPageContent() {
     if (project) setForm((f) => (f.message ? f : { ...f, message: `I'm interested in: ${project.slice(0, 150)}. ` }));
   }, []);
 
+  const wantsCourse = form.service === 'Course' || form.service === 'Internship + Course';
+
   const validate = () => {
     const e: Partial<FormData> = {};
     if (!form.name.trim()) e.name = 'Required';
@@ -38,7 +43,9 @@ export default function ContactPageContent() {
     if (!form.email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) e.email = 'Enter a valid email address';
     if (!form.userType) e.userType = 'Required';
     if (!form.branch) e.branch = 'Required';
-    if (!form.message.trim()) e.message = 'Required';
+    if (!form.service) e.service = 'Required';
+    if (wantsCourse && !form.course) e.course = 'Required';
+    if (!wantsCourse && !form.message.trim()) e.message = 'Required';
     return e;
   };
 
@@ -51,7 +58,9 @@ export default function ContactPageContent() {
     setServerError('');
     setLoading(true);
 
-    const payload = { ...form, sourcePage: '/contact' };
+    // Service and course go at the start of the message: the sheet has no column for them.
+    const { service, course, ...rest } = form;
+    const payload = { ...rest, message: `[${service}${wantsCourse ? `: ${course}` : ''}] ${form.message}`.trim(), sourcePage: '/contact' };
     const ok = await submitLead('/api/contact', payload);
     setLoading(false);
     if (!ok) {
@@ -59,7 +68,7 @@ export default function ContactPageContent() {
       return;
     }
     setSuccess(true);
-    trackEvent('contact_form_submit', { page: '/contact', branch: form.branch, userType: form.userType });
+    trackEvent('contact_form_submit', { page: '/contact', service: form.service, branch: form.branch, userType: form.userType });
   };
 
   const ic = (field: keyof FormData) => `input-base w-full px-4 py-3 text-sm ${errors[field] ? 'border-primary' : ''}`;
@@ -131,6 +140,27 @@ export default function ContactPageContent() {
                   {errors.email && <p className="text-xs text-primary mt-1">{errors.email}</p>}
                 </div>
 
+                <div className={`grid grid-cols-1 gap-4 mb-4 ${wantsCourse ? 'sm:grid-cols-2' : ''}`}>
+                  <div>
+                    <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="service">What do you need? *</label>
+                    <select id="service" value={form.service} onChange={(e) => setForm({ ...form, service: e.target.value })} className={`${ic('service')} cursor-pointer`}>
+                      <option value="">Select…</option>
+                      {SERVICES.map((s) => <option key={s}>{s}</option>)}
+                    </select>
+                    {errors.service && <p className="text-xs text-primary mt-1">{errors.service}</p>}
+                  </div>
+                  {wantsCourse && (
+                    <div>
+                      <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="course">Course (paid) *</label>
+                      <select id="course" value={form.course} onChange={(e) => setForm({ ...form, course: e.target.value })} className={`${ic('course')} cursor-pointer`}>
+                        <option value="">Select…</option>
+                        {COURSE_OPTIONS.map((c) => <option key={c}>{c}</option>)}
+                      </select>
+                      {errors.course && <p className="text-xs text-primary mt-1">{errors.course}</p>}
+                    </div>
+                  )}
+                </div>
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                   <div>
                     <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="userType">I am a… *</label>
@@ -172,7 +202,7 @@ export default function ContactPageContent() {
                 </div>
 
                 <div className="mb-6">
-                  <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="message">Project Requirement / Message *</label>
+                  <label className="block text-xs font-medium text-muted-foreground mb-1.5" htmlFor="message">Requirement / Message {wantsCourse ? '(optional)' : '*'}</label>
                   <textarea id="message" rows={5} placeholder="Describe your project requirement, domain and any specific components or constraints…" value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className={`${ic('message')} resize-none`} />
                   {errors.message && <p className="text-xs text-primary mt-1">{errors.message}</p>}
                 </div>

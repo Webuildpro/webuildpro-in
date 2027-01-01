@@ -13,6 +13,14 @@ Currency: INR. Source page: https://webuildpro.in/final-year-projects-bangalore
 | Final year: advanced hardware (custom PCB, FPGA, computer vision) | ₹18,000 to ₹40,000 | 4 to 6 weeks |
 | Drone and robotics projects | ₹25,000 to ₹80,000+ | 5 to 8 weeks |
 
+## Paid courses (from 1 January 2027)
+
+| Course | Offline in Bangalore | Online |
+| --- | --- | --- |
+| Embedded Systems, IoT, PCB Design, Robotics & Arduino, Full Stack Development, Python & Machine Learning | from ₹10,000 | from ₹2,000 |
+
+None of the courses or internships are free. Source page: https://webuildpro.in/courses
+
 Every project is quoted at a fixed price within 24 hours and approved before any work begins.
 
 Contact: Call or WhatsApp +91 95382 08573. https://webuildpro.in/contact

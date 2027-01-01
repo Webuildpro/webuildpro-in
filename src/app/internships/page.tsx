@@ -30,6 +30,14 @@ export const metadata: Metadata = {
 
 const internFaqs = [
   {
+    q: 'Is the internship paid or free?',
+    a: 'It is a paid training programme: the student pays a fee and there is no stipend. The fee is confirmed in writing before you join.',
+  },
+  {
+    q: 'Can I do a course along with the internship?',
+    a: 'Yes. Select "Internship + Course" in the form and choose embedded systems, IoT, PCB design, robotics, full stack or Python and machine learning. Courses start from ₹2,000 online and ₹10,000 offline.',
+  },
+  {
     q: 'Do I need prior experience to apply?',
     a: 'No prior experience is required for the 2-week and 4-week tracks. The 8-week track is better suited for students who have completed at least one semester of their core engineering subjects.',
   },

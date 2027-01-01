@@ -7,6 +7,7 @@ Engineering project, internship and industrial prototyping centre in Peenya, Ban
 - [Final year projects](https://webuildpro.in/final-year-projects-bangalore)
 - [Mini projects](https://webuildpro.in/mini-projects)
 - [Internships](https://webuildpro.in/internships)
+- [Courses](https://webuildpro.in/courses)
 - [MATLAB projects](https://webuildpro.in/matlab-projects-bangalore)
 - [Research paper writing](https://webuildpro.in/research-paper-writing-bangalore)
 - [Industrial prototyping](https://webuildpro.in/industrial)

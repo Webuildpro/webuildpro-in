@@ -9,14 +9,15 @@ const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
 import LazyPageExtras from '@/components/LazyPageExtras';
 
 import Icon from '@/components/ui/AppIcon';
+import { courses } from '@/lib/data/courses';
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: 'Engineering Internship Centre in Bangalore',
+  title: 'Internship in Bangalore for Engineering Students',
   description:
-    'Hands-on engineering internships in Bangalore. Build real hardware and software projects in our Peenya lab and earn a verifiable certificate. Online & offline.',
+    'Offline and online internship in Bangalore for engineering students: BE, BTech, diploma, BCA. Embedded, IoT, robotics, PCB, AI. Paid training with certificate.',
   alternates: {
     canonical: `${BASE_URL}/internship-bangalore`,
   },
@@ -32,6 +33,22 @@ const pageFaqs = [
   {
     q: 'What makes WEBUILDPRO the best internship centre in Bangalore?',
     a: 'Every intern works on a real build in our Peenya lab — not a simulation or a tutorial. You leave with a working project you built yourself, a portfolio document, and a verifiable completion certificate.',
+  },
+  {
+    q: 'Is there an offline internship in Bangalore for engineering students?',
+    a: 'Yes. WEBUILDPRO runs offline internships at Peenya 2nd Stage, Bengaluru 560058, in embedded systems, IoT, robotics, PCB design, drones and AI/ML. You work on a physical build with a mentor. Online and hybrid options are also available.',
+  },
+  {
+    q: 'Is this internship free, or does it have a stipend?',
+    a: 'It is neither free nor a stipend job. This is a paid training internship: the student pays a programme fee, builds a project with a mentor and receives a certificate. You get the fee in writing before you join.',
+  },
+  {
+    q: 'Can I take an internship and a course together?',
+    a: 'Yes. Choose "Internship + Course" in the application form. You learn the subject first and then apply it in an internship project. Courses start from ₹2,000 online and ₹10,000 offline; the combined fee is confirmed before you join.',
+  },
+  {
+    q: 'Can BTech 1st and 2nd year, diploma and BCA students apply?',
+    a: 'Yes. BE, BTech, diploma, BCA, MCA and BSc students from any year can apply. First and second year students usually start with Arduino, basic electronics or Python, and the mentor sets the project to match.',
   },
   {
     q: 'Can I do the internship online?',
@@ -119,7 +136,7 @@ export default function InternshipBangalorePage() {
           <header className="mb-12">
             <span className="micro-label block mb-3">// ENGINEERING INTERNSHIP · BANGALORE</span>
             <h1 className="text-hero-lg font-bold text-foreground mb-6 leading-tight">
-              Engineering Internship Centre in Bangalore
+              Internship in Bangalore for Engineering Students (Offline and Online)
             </h1>
             <p className="text-muted-foreground text-base leading-relaxed mb-6">
               WEBUILDPRO is the best internship centre in Bangalore for engineering students — a real lab in Peenya, Bengaluru, where every intern works on a real build. No simulations, no tutorials, no attendance certificates. You leave with a working project, a portfolio document, and a verifiable completion certificate. Online, offline and hybrid options available for students across India.
@@ -238,6 +255,22 @@ export default function InternshipBangalorePage() {
                 View full internship details and apply
               </Link>
             </div>
+          </section>
+
+          {/* Course + internship */}
+          <section className="mb-14 bg-card border border-primary/30 rounded p-6" aria-labelledby="course-plus-heading">
+            <h2 id="course-plus-heading" className="text-section-xl font-bold text-foreground mb-3">New to the subject? Take the internship with a course</h2>
+            <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+              If you have never written firmware or a web app, start with a paid course and finish with an internship project. Courses start from ₹2,000 online and ₹10,000 offline in Bangalore.
+            </p>
+            <div className="grid sm:grid-cols-2 gap-3 mb-5">
+              {courses.map((c) => (
+                <Link key={c.slug} href={`/courses/${c.slug}`} className="text-sm text-accent hover:text-accent/80 underline transition-colors">
+                  {c.h1}
+                </Link>
+              ))}
+            </div>
+            <Link href="/courses" className="btn-ghost inline-flex items-center gap-2 px-6 py-3 text-sm font-medium">See all courses and fees</Link>
           </section>
 
           {/* Branch-wise internship pages (keyword map: internship for <branch> students) */}

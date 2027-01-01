@@ -2,6 +2,7 @@ export const dynamic = 'force-static';
 
 import type { MetadataRoute } from 'next';
 import { blogArticles } from '@/lib/data/blog';
+import { courses, COURSES_UPDATED } from '@/lib/data/courses';
 import { civilSubCategories } from '@/lib/data/subcategories/civil';
 import { cseSubCategories } from '@/lib/data/subcategories/cse';
 import { eeeSubCategories } from '@/lib/data/subcategories/eee';
@@ -54,7 +55,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/faq', 0.9, 'weekly'),
     page('/project-centre-bangalore', 0.9, 'weekly'),
     page('/final-year-projects-bangalore', 0.9, 'weekly'),
-    page('/internship-bangalore', 0.9, 'weekly'),
+    page('/internship-bangalore', 0.9, 'weekly', new Date(COURSES_UPDATED)),
+    page('/courses', 0.9, 'weekly', new Date(COURSES_UPDATED)),
+    ...courses.map((c) => page(`/courses/${c.slug}`, 0.9, 'weekly', new Date(COURSES_UPDATED))),
     page('/projects', 0.9, 'weekly'),
     page('/mini-projects', 0.9, 'weekly'),
     page('/internships', 0.9, 'weekly'),

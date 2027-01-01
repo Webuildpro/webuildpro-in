@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { courses } from '@/lib/data/courses';
 import Header from '@/components/Header';
 import dynamic from 'next/dynamic';
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
@@ -28,6 +29,9 @@ const mainPages = [
   { label: 'MATLAB & Simulink Projects in Bangalore', href: '/matlab-projects-bangalore' },
   { label: 'Research Paper Writing in Bangalore', href: '/research-paper-writing-bangalore' },
   { label: 'Engineering Internship in Bangalore', href: '/internships' },
+  { label: 'Internship in Bangalore for Engineering Students', href: '/internship-bangalore' },
+  { label: 'Courses in Bangalore', href: '/courses' },
+  ...courses.map((c) => ({ label: c.h1, href: `/courses/${c.slug}` })),
   { label: 'About WEBUILDPRO India — Engineering Company in Bangalore', href: '/about' },
   { label: 'Contact — Project Centre Near Me Bangalore', href: '/contact' },
   { label: 'Blog — Engineering Guides and Insights', href: '/blog' },
