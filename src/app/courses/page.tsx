@@ -8,7 +8,7 @@ import EnrolForm from '@/components/EnrolForm';
 import FaqSection from '@/components/FaqSection';
 import JsonLdScript from '@/components/JsonLdScript';
 import LazyPageExtras from '@/components/LazyPageExtras';
-import { breadcrumbSchema, courseVideoSchema, SITE_URL } from '@/lib/jsonld';
+import { breadcrumbSchema, courseVideoSchemas, SITE_URL } from '@/lib/jsonld';
 import { courses } from '@/lib/data/courses';
 
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
@@ -45,7 +45,7 @@ export default function CoursesPage() {
     <>
       <JsonLdScript
         nodes={[
-          courseVideoSchema(),
+          ...courseVideoSchemas('hub'),
           breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Courses', url: '/courses' }]),
           {
             '@type': 'ItemList',
@@ -91,7 +91,7 @@ export default function CoursesPage() {
             </div>
           </section>
 
-          <CourseVideo />
+          <CourseVideo page="hub" />
 
           <section className="mb-14" aria-labelledby="fees-heading">
             <h2 id="fees-heading" className="text-section-xl font-bold text-foreground mb-4">Course fees in Bangalore and online</h2>

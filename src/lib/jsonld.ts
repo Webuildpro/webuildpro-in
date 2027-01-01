@@ -2,6 +2,8 @@
 // so search engines and AI answer engines resolve one consistent WEBUILDPRO entity
 // (same name, address, phone, hours and profiles everywhere).
 
+import { courseMedia, MAIN_VIDEO, mediaFor, type CourseMedia } from '@/lib/data/course-media';
+
 export const SITE_URL = 'https://webuildpro.in';
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -365,20 +367,28 @@ export function reviewsSchema() {
   }));
 }
 
-/** The silent teaching clip shown on every course page (components/CourseVideo.tsx). */
-export function courseVideoSchema() {
-  return {
+/** VideoObject nodes for the real teaching and student clips shown on a course page. */
+export function courseVideoSchemas(page: string) {
+  const node = (name: string, description: string, file: string, poster: string, duration: string) => ({
     '@type': 'VideoObject',
-    '@id': `${SITE_URL}/courses#video`,
-    name: 'How WEBUILDPRO teaches hands-on engineering courses in Bangalore',
-    description:
-      'A WEBUILDPRO trainer explains the logic of a bottle filling machine on a whiteboard, with clips of an online student’s Arduino assignment, a student drone project and a college workshop.',
-    thumbnailUrl: [`${SITE_URL}/images/courses/hands-on-course-session-poster.webp`],
-    contentUrl: `${SITE_URL}/videos/courses/hands-on-course-session.mp4`,
+    '@id': `${SITE_URL}/videos/courses/${file}.mp4`,
+    name,
+    description,
+    thumbnailUrl: [`${SITE_URL}/images/courses/${poster}.webp`],
+    contentUrl: `${SITE_URL}/videos/courses/${file}.mp4`,
     uploadDate: '2027-01-01T19:30:00+05:30',
-    duration: 'PT29S',
+    duration,
     publisher: { '@id': ORG_ID },
-  };
+  });
+  const cards: CourseMedia[] = (mediaFor[page] ?? []).map((key) => courseMedia[key]);
+  return [
+    node(
+      'How WEBUILDPRO teaches hands-on engineering courses in Bangalore',
+      'A trainer explains a bottle filling machine on a whiteboard, with clips of students coding, uploading programs and showing their projects.',
+      MAIN_VIDEO.file, MAIN_VIDEO.poster, MAIN_VIDEO.duration
+    ),
+    ...cards.flatMap((m) => (m.video ? [node(m.title, m.text, m.file, `${m.file}-poster`, m.video.duration)] : [])),
+  ];
 }
 
 /** Wraps one or more nodes into a single @graph document. */

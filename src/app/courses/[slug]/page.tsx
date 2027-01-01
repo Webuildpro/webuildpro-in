@@ -10,7 +10,7 @@ import FaqSection from '@/components/FaqSection';
 import JsonLdScript from '@/components/JsonLdScript';
 import LazyPageExtras from '@/components/LazyPageExtras';
 import MoreGuides from '@/components/MoreGuides';
-import { breadcrumbSchema, courseVideoSchema, ORG_ID, SITE_URL } from '@/lib/jsonld';
+import { breadcrumbSchema, courseVideoSchemas, ORG_ID, SITE_URL } from '@/lib/jsonld';
 import { courses, FEE_OFFLINE, FEE_ONLINE, getCourse } from '@/lib/data/courses';
 
 const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
@@ -61,7 +61,7 @@ export default async function CoursePage({ params }: Params) {
     <>
       <JsonLdScript
         nodes={[
-          courseVideoSchema(),
+          ...courseVideoSchemas(course.slug),
           breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Courses', url: '/courses' }, { name: course.h1, url: path }]),
           {
             '@type': 'Course',
@@ -111,7 +111,7 @@ export default async function CoursePage({ params }: Params) {
             <p className="text-xs text-muted-foreground mt-3">This is a paid course. Fees shown are starting fees. The final fee depends on depth, duration and hardware, and is confirmed in writing before you pay.</p>
           </section>
 
-          <CourseVideo />
+          <CourseVideo page={course.slug} />
 
           <section className="mb-14" aria-labelledby="how">
             <h2 id="how" className={H2}>How the course is taught</h2>
