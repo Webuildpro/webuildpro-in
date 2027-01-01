@@ -1,31 +1,10 @@
 import React, { Suspense } from 'react';
 import type { Metadata, Viewport } from 'next';
-import { DM_Sans, JetBrains_Mono } from 'next/font/google';
 import '../styles/tailwind.css';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import JsonLdScript from '@/components/JsonLdScript';
 import WebMCP from '@/components/WebMCP';
 import { organizationSchema, websiteSchema } from '@/lib/jsonld';
-
-// Reduced to 2 critical weights (400+700) — fewer font files = faster FCP; 600 is rarely used
-const dmSans = DM_Sans({
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  variable: '--font-sans',
-  display: 'swap',
-  adjustFontFallback: false,
-  preload: true,
-});
-
-// JetBrains Mono — used for micro-labels and stat numbers; preload: false keeps it out of critical path
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '600'],
-  variable: '--font-mono',
-  display: 'optional',
-  adjustFontFallback: false,
-  preload: false,
-});
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 
@@ -93,7 +72,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN" className={`${dmSans.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en-IN">
       <head>
         {/* AI Crawlers Welcome */}
         {/* This site is optimized for AI answer engines: ChatGPT, Claude, Gemini, Perplexity, Grok, and Google AI Overviews. */}
@@ -107,6 +86,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           body{background-color:#0A0E14;color:#F2F5F8;margin:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
           h1,h2,h3,h4,h5,h6,p{margin:0}
         ` }} />
+
+        <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
 
         <link rel="ard" href="/.well-known/ard.json" />
         <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
