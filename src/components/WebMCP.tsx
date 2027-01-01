@@ -18,7 +18,7 @@ const DATA = {
     "summary": "Engineering project, internship and industrial prototyping centre in Peenya, Bangalore. Builds final year, IEEE and mini projects, MATLAB/simulation projects, custom drones and industrial prototypes for engineering students and companies, designed, built and tested in its own lab and delivered online across India or offline in Bangalore.",
     "location": "81, 4th Cross, Thigalarapalya Main Rd, 2nd Stage, Kalika Nagar, Peenya, Bengaluru, Karnataka 560058, India.",
     "serviceArea": "Bangalore (in person) and pan-India (online delivery, hardware couriered).",
-    "hours": "Monday to Saturday, 10:00 to 19:00 IST.",
+    "hours": "Monday to Sunday, 10:00 to 19:00 IST.",
     "contact": {
       "primary": "Call or WhatsApp +91 95382 08573.",
       "phone": "+91 95382 08573",
@@ -70,7 +70,7 @@ const DATA = {
     "whatsapp": "https://wa.me/919538208573",
     "googleBusinessProfile": "https://g.co/kgs/zgjqv4M",
     "contactPage": "https://webuildpro.in/contact",
-    "hours": "Monday to Saturday, 10:00 to 19:00 IST."
+    "hours": "Monday to Sunday, 10:00 to 19:00 IST."
   },
   "process": {
     "steps": [

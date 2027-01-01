@@ -234,7 +234,7 @@ export default function Footer() {
                   WhatsApp Us
                 </a>
                 <p className="text-sm text-muted-foreground">
-                  Mon–Sat, 10 AM – 7 PM IST
+                  Mon–Sun, 10 AM – 7 PM IST
                 </p>
               </address>
             </div>

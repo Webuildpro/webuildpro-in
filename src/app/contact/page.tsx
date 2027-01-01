@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: 'Contact Our Project Centre in Bangalore',
   description:
-    'Contact WEBUILDPRO in Peenya, Bangalore. Call or WhatsApp +91 95382 08573 for a fixed project quote within 24 hours. Open Mon–Sat, 10 AM – 7 PM.',
+    'Contact WEBUILDPRO in Peenya, Bangalore. Call or WhatsApp +91 95382 08573 for a fixed project quote within 24 hours. Open Mon–Sun, 10 AM – 7 PM.',
   alternates: {
     canonical: `${BASE_URL}/contact`,
   },

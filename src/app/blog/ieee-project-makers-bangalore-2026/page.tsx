@@ -328,7 +328,7 @@ export default function IeeeProjectMakersBangalorePage() {
                   <p className="text-sm text-muted-foreground">
                     81, 4th Cross, Thigalarapalya Main Rd, 2nd Stage, Kalika Nagar, Peenya, Bengaluru – 560058
                   </p>
-                  <p className="text-sm text-muted-foreground mt-1">Mon–Sat · 10 AM – 7 PM IST</p>
+                  <p className="text-sm text-muted-foreground mt-1">Mon–Sun · 10 AM – 7 PM IST</p>
                   <p className="text-sm text-muted-foreground">📞 +91 95382 08573</p>
                 </div>
               </section>
@@ -478,7 +478,7 @@ export default function IeeeProjectMakersBangalorePage() {
                     },
                     {
                       q: 'Can I visit the lab to see the project being built?',
-                      a: 'Absolutely. Our lab is open Mon–Sat, 10 AM – 7 PM at Peenya 2nd Stage, Bengaluru. You\'re welcome to visit and see your project in progress. If you\'re from outside Bangalore, we send progress videos on WhatsApp.',
+                      a: 'Absolutely. Our lab is open Mon–Sun, 10 AM – 7 PM at Peenya 2nd Stage, Bengaluru. You\'re welcome to visit and see your project in progress. If you\'re from outside Bangalore, we send progress videos on WhatsApp.',
                     },
                     {
                       q: 'Do you build IEEE projects for students outside Bangalore?',
@@ -514,7 +514,7 @@ export default function IeeeProjectMakersBangalorePage() {
                 <WhatsAppCTA label="WhatsApp us for a free quote →" className="mx-auto" />
                 <p className="text-xs text-muted-foreground mt-3">
                   Or call us: <a href="tel:+919538208573" className="text-primary hover:underline">+91 95382 08573</a>
-                  &nbsp;·&nbsp; Mon–Sat, 10 AM – 7 PM IST
+                  &nbsp;·&nbsp; Mon–Sun, 10 AM – 7 PM IST
                 </p>
               </div>
 

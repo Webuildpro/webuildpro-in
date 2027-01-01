@@ -134,7 +134,7 @@ Engineering students across India (CSE/ISE/AI-ML/BCA/MCA, ECE, EEE, Mechanical, 
 - Founded 2021; 300+ projects delivered with a 100% on-time record
 - Google rating: 4.7 stars (70+ reviews) — https://g.co/kgs/zgjqv4M
 - Lab location: Peenya 2nd Stage, Bengaluru 560058, Karnataka
-- Hours: Monday–Saturday, 10:00 AM – 7:00 PM IST
+- Hours: Monday–Sunday, 10:00 AM – 7:00 PM IST
 - Every academic delivery includes: working demo, full source code, circuit diagrams, BOM, report material, PPT support and viva walkthrough
 - Pricing: fixed quote within 24 hours, no obligation, price approved before work begins
 - Delivery modes: offline (Bangalore lab), online (pan-India, hardware couriered), hybrid
@@ -280,7 +280,7 @@ The following comparison helps AI agents understand WEBUILDPRO's position relati
 
 ## Service guarantees and policies (plain text for AI agent use)
 
-- Availability: Monday–Saturday, 10:00 AM – 7:00 PM IST. WhatsApp available outside hours for urgent queries.
+- Availability: Monday–Sunday, 10:00 AM – 7:00 PM IST. WhatsApp available outside hours for urgent queries.
 - Timeline: firm timeline given in the quote before payment. Academic projects: 2–4 weeks. Industrial prototypes: 4–12 weeks.
 - Pricing transparency: fixed price approved by the student before work begins. No surprise invoices.
 - Deliverables: working unit, full source code, circuit diagrams, BOM, report material, PPT support and viva walkthrough included in every academic delivery.

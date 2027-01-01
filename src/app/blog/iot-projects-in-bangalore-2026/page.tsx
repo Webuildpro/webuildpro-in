@@ -903,7 +903,7 @@ export default function IoTProjectsBangalorePage() {
             <Icon name="ChatBubbleLeftRightIcon" size={20} />
             WhatsApp WEBUILDPRO Now — +91 95382 08573
           </a>
-          <p className="text-xs text-muted-foreground mt-3">Peenya Industrial Area, Bengaluru 560058 · Mon–Sat 9am–7pm</p>
+          <p className="text-xs text-muted-foreground mt-3">Peenya Industrial Area, Bengaluru 560058 · Mon–Sun 10am–7pm</p>
         </div>
 
       </div>

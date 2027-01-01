@@ -212,7 +212,7 @@ export default function IndustrialArticle({ a }: { a: IndustrialArticleData }) {
                 <a href={`tel:${PHONE}`} className="flex items-center gap-2 text-sm text-foreground font-semibold mb-3 hover:text-primary"><Icon name="PhoneIcon" size={16} className="text-primary" />95382 08573</a>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground mb-3 hover:text-primary"><Icon name="ChatBubbleLeftRightIcon" size={16} className="text-primary" />WhatsApp</a>
                 <a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground mb-3 hover:text-primary"><Icon name="StarIcon" size={16} className="text-primary" />Google reviews (4.7★)</a>
-                <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="flex items-start gap-2 text-sm text-muted-foreground hover:text-primary"><Icon name="MapPinIcon" size={16} className="text-primary flex-shrink-0 mt-0.5" /><span>Peenya 2nd Stage, Bengaluru 560058 · Mon–Sat 10–7</span></a>
+                <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="flex items-start gap-2 text-sm text-muted-foreground hover:text-primary"><Icon name="MapPinIcon" size={16} className="text-primary flex-shrink-0 mt-0.5" /><span>Peenya 2nd Stage, Bengaluru 560058 · Mon–Sun 10–7</span></a>
               </div>
               {headings.length > 3 && (
                 <nav aria-label="On this page" className="bg-card border border-border rounded p-5 hidden lg:block">

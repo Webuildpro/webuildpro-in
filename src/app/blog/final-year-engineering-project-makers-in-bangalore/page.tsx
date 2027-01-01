@@ -370,7 +370,7 @@ export default function FinalYearProjectMakersBangalorePage() {
                   },
                   {
                     q: 'Where can I find engineering project makers near me in Bangalore?',
-                    a: 'WEBUILDPRO is at Peenya 2nd Stage, Bengaluru 560058, and is open Monday to Saturday, 10 AM to 7 PM. Students come from Yeshwanthpur, Rajajinagar, Vijayanagar, Nagarbhavi, Yelahanka and Hebbal. If you are further away, the project can be delivered online and couriered.',
+                    a: 'WEBUILDPRO is at Peenya 2nd Stage, Bengaluru 560058, and is open Monday to Sunday, 10 AM to 7 PM. Students come from Yeshwanthpur, Rajajinagar, Vijayanagar, Nagarbhavi, Yelahanka and Hebbal. If you are further away, the project can be delivered online and couriered.',
                   },
                   {
                     q: 'Is there an electronics or hardware project maker near me?',

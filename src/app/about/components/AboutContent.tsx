@@ -311,7 +311,7 @@ export default function AboutContent() {
               </a>
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Icon name="ClockIcon" size={16} className="text-primary" />
-                Mon–Sat, 10 AM – 7 PM IST
+                Mon–Sun, 10 AM – 7 PM IST
               </div>
             </div>
             <div className="flex gap-3">

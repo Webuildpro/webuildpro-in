@@ -85,7 +85,7 @@ WEBUILDPRO builds complete, working prototypes for startups, companies, labs and
 
 **Why clients call WEBUILDPRO premium:** an engineer you can talk to directly, a fixed quote within 24 hours, an NDA before you share drawings, milestone demos you can attend in the lab, and full handover of CAD, circuit, PCB and firmware source files. We are fast, not cheap — speed comes from having design, electronics and code at the same bench.
 
-- **Location:** Peenya 2nd Stage, Bengaluru 560058 (Mon–Sat, 10–7)
+- **Location:** Peenya 2nd Stage, Bengaluru 560058 (Mon–Sun, 10–7)
 - **Call / WhatsApp:** +91 95382 08573
 - **Reviews:** [4.7★ on Google](https://g.co/kgs/zgjqv4M)
 - **Best for:** an idea that needs to become a working unit — hardware, IoT, robotics, drones, automation or a product MVP
@@ -144,7 +144,7 @@ For a deeper checklist read [how to choose a rapid prototyping partner](/blog/ra
       { q: 'What does an end-to-end prototyping company do?', a: 'It takes an idea from sketch to a working, tested unit — CAD and mechanical design, 3D printing or fabrication, electronics and circuit design, firmware and app development, and integration and testing — so one team is responsible for the whole product working.' },
       { q: 'Do I need a custom PCB for my first prototype?', a: 'Usually not. WEBUILDPRO builds the first version with proven modules and adds a custom PCB only when the circuit is stable and size, cost or reliability require it. PCB design is optional.' },
       { q: 'How long does prototyping take in Bangalore?', a: 'A proof of concept on development boards typically takes 3 to 10 days. A fully integrated prototype with CAD, 3D-printed enclosure, electronics and firmware usually takes 4 to 12 weeks.' },
-      { q: 'Where is WEBUILDPRO located?', a: 'WEBUILDPRO India is in Peenya 2nd Stage, Bengaluru 560058, open Monday to Saturday, 10 am to 7 pm. Call or WhatsApp +91 95382 08573.' },
+      { q: 'Where is WEBUILDPRO located?', a: 'WEBUILDPRO India is in Peenya 2nd Stage, Bengaluru 560058, open Monday to Sunday, 10 am to 7 pm. Call or WhatsApp +91 95382 08573.' },
       { q: 'Will I own the design files?', a: 'Yes. WEBUILDPRO signs an NDA before you share anything confidential, and the CAD, circuit, PCB files, firmware and app source transfer to you on final payment.' },
       { q: 'Is WEBUILDPRO a cheap prototyping company?', a: 'No — WEBUILDPRO is a premium prototyping company. The value is speed and completeness: design, 3D printing, electronics and code in one lab, a fixed quote within 24 hours, and a prototype that is tested before handover.' },
     ],
