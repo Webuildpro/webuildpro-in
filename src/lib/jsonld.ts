@@ -365,6 +365,22 @@ export function reviewsSchema() {
   }));
 }
 
+/** The silent teaching clip shown on every course page (components/CourseVideo.tsx). */
+export function courseVideoSchema() {
+  return {
+    '@type': 'VideoObject',
+    '@id': `${SITE_URL}/courses#video`,
+    name: 'How WEBUILDPRO teaches hands-on engineering courses in Bangalore',
+    description:
+      'A WEBUILDPRO trainer explains the logic of a bottle filling machine on a whiteboard, with clips of an online student’s Arduino assignment, a student drone project and a college workshop.',
+    thumbnailUrl: [`${SITE_URL}/images/courses/hands-on-course-session-poster.webp`],
+    contentUrl: `${SITE_URL}/videos/courses/hands-on-course-session.mp4`,
+    uploadDate: '2027-01-01T19:30:00+05:30',
+    duration: 'PT29S',
+    publisher: { '@id': ORG_ID },
+  };
+}
+
 /** Wraps one or more nodes into a single @graph document. */
 export function graph(...nodes: object[]) {
   return { '@context': 'https://schema.org', '@graph': nodes };
