@@ -9,12 +9,14 @@ import LazyPageExtras from '@/components/LazyPageExtras';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
 import BlogPostingJsonLd from '@/components/BlogPostingJsonLd';
 import FaqSection from '@/components/FaqSection';
+import IdeaTable from '@/components/IdeaTable';
 import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
 
 const FAQS = [
+  { q: "What are easy final year projects for mechanical engineering students?", a: "A pedal operated water pump, mini hydraulic scissor lift, solar grass cutter, pneumatic punching machine and motorised screw jack are easy final year projects. They use standard parts, can be fabricated in a small workshop and give clear results to measure." },
+  { q: "What are good automation projects for mechanical engineering students?", a: "A belt conveyor with object counting, a pneumatic punching machine with sensor trigger, a pick and place arm and an automatic bottle filling station are good automation projects because they combine mechanism design with basic control." },
   { q: "What are the best final year projects for mechanical engineering?", a: "Good mechanical final year projects combine design, analysis and a working model — for example a pneumatic sheet metal cutter, regenerative braking system, solar-powered vehicle, robotic arm, or CFD/FEA-validated design improvements." },
-  { q: "What are some easy mechanical engineering final year projects?", a: "Easier but solid options include a pedal-operated washing machine, automatic side stand retrieval, mini hydraulic press, solar grass cutter and a pneumatic punching machine." },
   { q: "Do mechanical projects include CAD and analysis?", a: "Yes. Projects can include SolidWorks/CATIA models, ANSYS FEA or CFD analysis, and a fabricated working model, along with the report." },
   { q: "Can mechanical students do robotics or automation projects?", a: "Yes — robotic arms, conveyor automation and drone frames are increasingly popular mechanical projects and match mechatronics job roles." },
   { q: "How much does a mechanical final year project cost?", a: "Final year projects at WEBUILDPRO typically cost ₹12,000–₹20,000 including hardware (where needed), report, PPT and viva walkthrough; advanced or research-heavy projects can go higher. You get a fixed quote before work starts — WhatsApp +91 95382 08573." },
@@ -22,10 +24,10 @@ const FAQS = [
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'final-year-project-ideas-for-mechanical';
-const PAGE_TITLE = 'Final Year Projects for Mechanical Engineering (2026–27): 18 Ideas';
-const PAGE_DESCRIPTION = '18 final year project ideas for Mechanical Engineering students in Bangalore: CFD, FEA, robotics and renewable energy, with CAD, simulation and report support.';
+const PAGE_TITLE = 'Final Year Projects for Mechanical Engineering (2026–27): 30 Ideas';
+const PAGE_DESCRIPTION = '30 final year project ideas for mechanical engineering students: 12 easy working models plus CFD, FEA, robotics, automation and renewable energy topics, with CAD and report support.';
 const PAGE_DATE = '2026-10-01';
-const PAGE_MODIFIED = '2026-12-04';
+const PAGE_MODIFIED = '2027-01-01';
 const WA_BASE = 'https://wa.me/919538208573?text=';
 
 function FinalYearProjectCard({ title, description, techStack, difficulty }: { title: string; description: string; techStack: string; difficulty: 'Intermediate' | 'Advanced' }) {
@@ -66,6 +68,7 @@ export const metadata: Metadata = {
 };
 
 const tocItems = [
+  { id: 'easy', label: 'Easy Final Year Projects' },
   { id: 'cfd', label: 'CFD & Thermal Analysis' },
   { id: 'fea', label: 'Structural FEA' },
   { id: 'robotics', label: 'Robotics & Automation' },
@@ -110,8 +113,8 @@ export default function MechanicalFinalYearProjectsPage() {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-10">
           <article className="lg:col-span-3">
             <header className="mb-8">
-              <h1 className="text-3xl font-bold text-foreground mb-3">Final Year Projects for Mechanical Engineering Students: 18 Ideas (2026)</h1>
-              <p className="text-muted-foreground text-base leading-relaxed">Mechanical Engineering final year projects in 2026 must go beyond textbook theory — they should integrate CAD modelling, simulation (CFD/FEA), physical prototyping, and data analysis. This guide presents 30+ project ideas that are genuinely challenging, publishable in IEEE/ASME journals, and aligned with what Tata, L&T, ISRO, Bosch, and other top recruiters look for in fresh ME graduates.</p>
+              <h1 className="text-3xl font-bold text-foreground mb-3">Final Year Projects for Mechanical Engineering Students: 30 Ideas (2026–27)</h1>
+              <p className="text-muted-foreground text-base leading-relaxed">Mechanical Engineering final year projects in 2026 must go beyond textbook theory — they should integrate CAD modelling, simulation (CFD/FEA), physical prototyping, and data analysis. This guide presents 30 project ideas (12 easy working models and 18 advanced topics) that are genuinely challenging, publishable in IEEE/ASME journals, and aligned with what Tata, L&T, ISRO, Bosch, and other top recruiters look for in fresh ME graduates.</p>
             </header>
 
             <nav className="lg:hidden bg-card border border-border rounded-lg p-4 mb-8">
@@ -122,6 +125,32 @@ export default function MechanicalFinalYearProjectsPage() {
                 ))}
               </ul>
             </nav>
+
+            <CircuitDivider />
+
+            <IdeaTable
+              id="easy"
+              heading="Easy final year projects for mechanical engineering"
+              intro="These 12 projects use common workshop processes and parts that are easy to buy. Each one gives you a working model, simple calculations for the report and something you can measure on demo day."
+              headers={['Project', 'Main parts', 'What you calculate or measure']}
+              rows={[
+                ['Pedal operated water pump', 'Cycle frame, centrifugal pump, chain', 'Flow rate against pedal speed'],
+                ['Automatic side stand retrieval', 'Sprocket, lifter, spring', 'Lifting force and clearance'],
+                ['Mini hydraulic scissor lift', 'Cylinder, hand pump, MS frame', 'Load capacity and lift height'],
+                ['Solar grass cutter', 'Solar panel, battery, DC motor, blade', 'Run time per charge'],
+                ['Pneumatic paper or sheet punching machine', 'Pneumatic cylinder, 5/2 valve, die', 'Punching force'],
+                ['Quick return mechanism shaping model', 'Crank, slotted lever, ram', 'Cutting to return time ratio'],
+                ['Motorised screw jack', 'Lead screw, DC motor, 12 V supply', 'Torque and efficiency'],
+                ['Belt conveyor with object counting', 'Roller, belt, geared motor, IR sensor', 'Belt speed and count accuracy'],
+                ['Peltier mini refrigerator', 'Peltier module, heat sink, fan', 'Temperature drop and COP'],
+                ['Regenerative braking demonstrator', 'Wheel, motor as generator, capacitor', 'Energy recovered per stop'],
+                ['Vertical axis wind turbine model', 'Savonius blades, DC generator', 'Power against wind speed'],
+                ['Foot step power generator', 'Springs, rack and pinion, dynamo', 'Energy per step'],
+              ]}
+              more={{ href: '/blog/final-year-project-ideas-for-mechanical-engineering-students', label: 'See 25 more buildable mechanical ideas' }}
+            />
+
+            <CircuitDivider />
 
             <section id="cfd" className="mb-10">
               <h2 className="text-xl font-bold text-foreground mb-4">CFD & Thermal Analysis Projects</h2>
@@ -176,7 +205,7 @@ export default function MechanicalFinalYearProjectsPage() {
             {/* Bottom CTA — CTA #2 */}
             <div className="bg-accent/5 border border-accent/20 rounded-lg p-6 mb-10">
               <h3 className="text-lg font-bold text-foreground mb-2">Need Help with Your Mechanical Final Year Project?</h3>
-              <p className="text-sm text-muted-foreground mb-4">WeBuildPro provides end-to-end Mechanical project support — ANSYS/SolidWorks simulation, fabrication, technical report writing, and IEEE paper guidance. Bangalore's trusted project centre since 2019.</p>
+              <p className="text-sm text-muted-foreground mb-4">WeBuildPro provides end-to-end Mechanical project support — ANSYS/SolidWorks simulation, fabrication, technical report writing, and IEEE paper guidance. Bangalore's trusted project centre since 2021.</p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/projects" className="inline-flex items-center gap-1.5 bg-primary text-primary-foreground text-sm font-semibold px-4 py-2 rounded hover:bg-primary/90 transition-colors">
                   <Icon name="FolderOpen" size={14} /> View Projects
@@ -209,6 +238,9 @@ export default function MechanicalFinalYearProjectsPage() {
               heading="More mechanical project guides"
               links={[
                 { href: '/blog/final-year-project-ideas-for-mechanical-engineering-students', label: 'Final year project ideas for mechanical engineering students' },
+                { href: '/blog/mini-projects-for-mechanical', label: 'Mini projects for mechanical engineering' },
+                { href: '/blog/funding-for-engineering-student-projects', label: 'Funding for engineering student projects' },
+                { href: '/blog/mechanical-projects-for-ms-abroad', label: 'Mechanical projects for MS abroad applications' },
               ]}
             />
 

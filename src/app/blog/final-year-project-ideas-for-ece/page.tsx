@@ -8,6 +8,7 @@ import LazyPageExtras from '@/components/LazyPageExtras';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
 import BlogPostingJsonLd from '@/components/BlogPostingJsonLd';
 import FaqSection from '@/components/FaqSection';
+import MoreGuides from '@/components/MoreGuides';
 
 import { getBlogArticle } from '@/lib/data/blog';
 import Icon from '@/components/ui/AppIcon';
@@ -15,6 +16,8 @@ import CircuitDivider from '@/components/CircuitDivider';
 import { notFound } from 'next/navigation';
 const FAQS = [
   { q: "What is the best final year project for ECE students?", a: "ECE panels value working hardware: IoT health monitoring, LoRa-based smart agriculture, a CAN-bus vehicle monitor, gesture-controlled robots, or a VLSI design with FPGA implementation. Choose one with a clear live demo." },
+  { q: "What are innovative project ideas for ECE students?", a: "Innovative ECE ideas for 2026–27 include an ESP-NOW disaster communication mesh, an energy meter that identifies appliances, a LoRa farm node with measured battery life, an on-device gesture controller using TinyML and a cold-chain logger that works offline. Innovation comes from the measured result, not from adding more sensors." },
+  { q: "What are good major project ideas for ECE final year?", a: "CAN bus vehicle monitoring, a battery management system, a vibration-based fault detector with FFT, a vision-guided robotic arm and a smart grid energy node are good ECE major projects because they have a strong hardware core and clear results." },
   { q: "Which domain is best for an ECE final year project — IoT, embedded or VLSI?", a: "IoT and embedded systems are the most demo-friendly and match most core job roles. VLSI suits students targeting chip design careers. Communication and biomedical projects are good if your college has the right lab equipment." },
   { q: "Do ECE final year projects include hardware?", a: "Yes. WEBUILDPRO builds and tests the hardware in our Peenya, Bangalore lab, and provides the circuit diagram, code, report and PPT." },
   { q: "Can I get an ECE major project delivered outside Bangalore?", a: "Yes. Projects are couriered fully tested pan-India, with setup and viva walkthrough over a video call." },
@@ -27,7 +30,7 @@ const PAGE_TITLE = 'ECE Project Ideas (2026–27): 40+ Final Year Projects for E
 const PAGE_DESCRIPTION =
   '40+ ECE project ideas for final year students (2026–27) — IoT, embedded, robotics, VLSI, drones & biomedical ECE projects with circuit, code and report. Built in Bangalore.';
 const PAGE_DATE = '2026-08-01';
-const PAGE_MODIFIED = '2026-12-04';
+const PAGE_MODIFIED = '2027-01-01';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -592,6 +595,19 @@ export default function ECEProjectIdeasPage() {
                 </ul>
               </div>
               <FaqSection faqs={FAQS} />
+              <MoreGuides
+                heading="More ECE project guides"
+                links={[
+                  { href: '/blog/stm32-projects-for-final-year', label: 'STM32 and ESP32 projects for final year' },
+                  { href: '/blog/ece-projects-for-first-year-students', label: 'ECE projects for first year students' },
+                  { href: '/blog/final-year-projects-for-ece-2027', label: 'ECE final year projects 2027' },
+                  { href: '/projects/ece/embedded-systems-projects-in-bangalore', label: 'Embedded systems projects in Bangalore' },
+                  { href: '/blog/iot-ece-eee-projects-for-ms-abroad', label: 'IoT, ECE and EEE projects for MS abroad' },
+                  { href: '/blog/funding-for-engineering-student-projects', label: 'Funding for engineering student projects' },
+                  { href: '/courses/embedded-systems-course-in-bangalore', label: 'Embedded systems course in Bangalore' },
+                  { href: '/courses/iot-course-in-bangalore', label: 'IoT course in Bangalore' },
+                ]}
+              />
             </article>
 
             {/* Table of contents */}

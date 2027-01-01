@@ -20,7 +20,7 @@ const PAGE_TITLE = '30+ Mini Project Ideas for ECE Students (2026–27)';
 const PAGE_DESCRIPTION =
   '30+ simple, working mini project ideas for ECE students in Bangalore. Arduino, IoT, sensors & communication — with source code & guidance. 1st–6th sem.';
 const PAGE_DATE = '2026-08-03';
-const PAGE_MODIFIED = '2026-12-04';
+const PAGE_MODIFIED = '2027-01-01';
 const PAGE_UPDATED_LABEL = 'December 2026';
 
 export const metadata: Metadata = {
@@ -627,6 +627,8 @@ export default function MiniProjectIdeasECEPage() {
               <MoreGuides
                 heading="More ECE mini project guides"
                 links={[
+                  { href: '/blog/ece-projects-for-first-year-students', label: 'ECE projects for first year students' },
+                  { href: '/blog/stm32-projects-for-final-year', label: 'STM32 and ESP32 projects' },
                   { href: '/blog/simple-mini-projects-for-ece-3rd-year-students', label: 'Simple mini projects for ECE 3rd year students' },
                   { href: '/blog/simple-mini-projects-for-ece-2nd-year-students', label: 'Simple mini projects for ECE 2nd year students' },
                   { href: '/blog/simple-mini-projects-for-ece-students-with-low-cost', label: 'Low cost mini projects for ECE students' },
@@ -660,6 +662,7 @@ export default function MiniProjectIdeasECEPage() {
                   { href: '/blog/iot-projects-in-bangalore-2026', label: 'IoT projects in Bangalore: 50+ ideas and cost' },
                   { href: '/blog/internship-for-ece-students-bangalore', label: 'Internship for ECE students in Bangalore' },
                   { href: '/blog/internship-for-eee-students-bangalore', label: 'Internship for EEE students in Bangalore' },
+                  { href: '/courses/embedded-systems-course-in-bangalore', label: 'Embedded systems course in Bangalore' },
                   { href: '/blog/embedded-systems-internship-bangalore', label: 'Embedded systems internship in Bangalore' },
                 ]}
               />

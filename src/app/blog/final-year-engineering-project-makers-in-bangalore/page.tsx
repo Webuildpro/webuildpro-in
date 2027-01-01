@@ -369,6 +369,22 @@ export default function FinalYearProjectMakersBangalorePage() {
                     a: 'Yes — send your idea or IEEE paper on WhatsApp for a 24-hour quote.',
                   },
                   {
+                    q: 'Where can I find engineering project makers near me in Bangalore?',
+                    a: 'WEBUILDPRO is at Peenya 2nd Stage, Bengaluru 560058, and is open Monday to Saturday, 10 AM to 7 PM. Students come from Yeshwanthpur, Rajajinagar, Vijayanagar, Nagarbhavi, Yelahanka and Hebbal. If you are further away, the project can be delivered online and couriered.',
+                  },
+                  {
+                    q: 'Is there an electronics or hardware project maker near me?',
+                    a: 'Yes. We build Arduino, ESP32, Raspberry Pi, robotics, IoT and PCB based projects as well as software projects. WhatsApp your topic for a fixed quote, or book a visit first.',
+                  },
+                  {
+                    q: 'What should I check before choosing a project maker?',
+                    a: 'Ask to see a working project, confirm who builds it, get the price and delivery date in writing, and check that code, circuit diagram, report and viva walkthrough are included.',
+                  },
+                  {
+                    q: 'Can I visit before I pay?',
+                    a: 'Yes. WhatsApp +91 95382 08573 to fix a time so that the right person is there. You get a fixed quote before any work starts.',
+                  },
+                  {
                     q: 'Do you make mini projects too?',
                     a: 'Yes, for 1st–6th semester students at fixed affordable pricing.',
                   },

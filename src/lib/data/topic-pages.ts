@@ -127,7 +127,7 @@ Diploma projects are judged mostly on a working model and how clearly you explai
     description:
       'BCA final year project topics for 2026–27 — web, Python, Java, Android & AI projects with source code, report and viva prep. BCA minor project ideas too. WEBUILDPRO Bangalore.',
     datePublished: UPDATED,
-    dateModified: '2026-12-04',
+    dateModified: '2027-01-01',
     readTime: '9 min read',
     tags: ['BCA Projects', 'Final Year Projects', 'Source Code', 'Python', 'Web Development'],
     content: `
@@ -188,6 +188,14 @@ Pick a project that has real users (students, shopkeepers, clinics), at least 3�
 
 BCA projects at WEBUILDPRO typically cost ₹3,500–₹12,000 depending on scope. See the [cost guide](/blog/final-year-project-cost-bangalore-2026) for details.
 
+## BCA project topics list: 30 quick titles
+
+- **Web:** online voting system, library portal, gym management, hotel booking, tuition centre management, second-hand book store
+- **Python:** attendance by face recognition, weather dashboard, PDF question answering, spam filter, stock price viewer, resume parser
+- **Java:** banking system, payroll, inventory control, bus pass system, quiz server, hospital records
+- **Android:** expense tracker, notes with reminders, campus map, lost and found, medicine reminder, habit tracker
+- **Data and AI:** sales dashboard, movie recommender, loan approval predictor, sentiment analysis, disease predictor, chatbot
+
 ## New BCA project topics for 2026–27
 
 BCA final year project topics that colleges are accepting this year, with a modern feature that makes each stand out:
@@ -211,6 +219,7 @@ BCA final year project topics that colleges are accepting this year, with a mode
     `.trim(),
     faqs: [
       { q: 'What are the best BCA final year project topics for 2026–27?', a: 'Strong BCA final year project topics for 2026–27 include an online exam system with an AI question bank, a job portal with resume matching, a college chatbot that answers from college PDFs, a hostel management system with QR attendance and a blood bank finder app.' },
+      { q: 'How do I choose a BCA project topic for final year?', a: 'Choose a topic in the language you know best, with two user roles, three to five modules and a database you can explain. Check that nobody in your batch has the same title and that you can show a full user flow in five minutes.' },
       { q: 'Which language is best for a BCA final year project?', a: 'Python and PHP/MySQL are the safest choices for BCA final year projects — both are easy to set up for the demo and easy to explain in viva. Choose MERN or Flutter if you want a project that also strengthens your placement profile.' },
       { q: 'Do BCA final year projects come with source code?', a: 'Yes. WEBUILDPRO delivers the full source code, sets it up on your laptop, and walks you through every module so you can explain and modify it during viva.' },
       { q: 'How many modules should a BCA project have?', a: 'Aim for 3 to 5 modules with at least two user roles (for example admin and user). That gives enough depth for the report and a confident live demo.' },

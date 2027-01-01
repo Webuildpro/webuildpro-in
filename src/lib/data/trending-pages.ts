@@ -29,7 +29,7 @@ export const trendingArticles: BlogArticle[] = [
     description:
       'What is a capstone project? 58 capstone project ideas for CSE, IT, ECE, EEE, Mechanical, Civil & AIML students — with examples, how to choose, and how capstones are evaluated.',
     datePublished: D,
-    dateModified: '2026-12-04',
+    dateModified: '2027-01-01',
     readTime: '13 min read',
     tags: ['Capstone Project', 'Final Year Projects', 'Project Ideas', 'Engineering'],
     content: `
@@ -142,7 +142,9 @@ A **capstone project** and a **final year project** are usually the same thing i
 `.trim(),
     faqs: [
       { q: 'What is an example of a capstone project?', a: 'A campus AI help-desk agent that answers student queries and routes tickets, a pothole-mapping system from dash-cam video, or a rooftop solar sizing tool for homes are good capstone examples — each solves a real problem end to end with measurable results.' },
-      { q: 'Is a capstone project the same as a final year project?', a: 'In most Indian engineering colleges, yes. "Capstone" is the term used by autonomous colleges and newer AICTE curricula for the final, integrative project of the degree.' },
+      { q: 'What are easy capstone project ideas?', a: 'An attendance system with QR codes, a smart irrigation controller, a clinic appointment portal, a plastic bottle sorting conveyor and a rooftop solar sizing tool are easier capstone ideas. Each has a clear user, needs common parts or software and can be finished in one semester.' },
+      { q: 'What are good capstone project titles?', a: 'Good titles name the problem and the method, for example: "Vibration Based Fault Detection for Small Motors Using STM32", "Campus Help Desk Agent Using Retrieval Augmented Generation" or "Pothole Mapping from Dash Camera Video". Avoid titles that only say "Smart System Using IoT".' },
+      { q: 'What is a mini capstone project?', a: 'A mini capstone is a shorter version done before the final year, usually in one semester. It follows the same steps of problem, design, build, test and report, but with a smaller scope and team.' },
       { q: 'What is a capstone project in engineering?', a: 'A capstone project is the final integrative project of a degree, where students combine design, analysis, implementation and documentation to solve one real problem end to end. In most Indian engineering colleges it is the final year major project.' },
       { q: 'Is a capstone project the same as a final year project?', a: 'In most Indian colleges, yes. Some autonomous colleges and new AICTE curricula call the final year major project the capstone project, and evaluate it across several reviews.' },
       { q: 'How do I choose a good capstone project?', a: 'Start from a real problem, match the scope to your team size and timeline, make sure it can be demonstrated live, and plan measurable results. Picking skills relevant to the job you want also makes it a strong resume item.' },

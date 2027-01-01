@@ -76,7 +76,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       'Trusted final year engineering project makers in Bangalore for BE, BTech, ME, MTech & Diploma — CSE, ECE, EEE, Mechanical, Civil. Built & tested by WEBUILDPRO. WhatsApp 9538208573.',
     datePublished: '2026-08-07',
-    dateModified: '2026-12-04',
+    dateModified: '2027-01-01',
     readTime: '10 min read',
     tags: ['Project Makers', 'Final Year Projects', 'Engineering Projects', 'Bangalore', 'All Branches'],
     content: `Trusted final year engineering project makers in Bangalore for BE, BTech, ME, MTech & Diploma — CSE, ECE, EEE, Mechanical, Civil. WEBUILDPRO builds every project in-house, tests before delivery, and provides source code, documentation and a viva walkthrough.`,
@@ -146,7 +146,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '30+ simple mini project ideas for CSE students: web, Python, AI/ML and app projects with tech stack, difficulty and semester picks. Updated Nov 2026.',
     datePublished: '2026-08-03',
-    dateModified: '2026-12-04',
+    dateModified: '2027-01-01',
     readTime: '13 min read',
     tags: ['CSE Projects', 'Mini Projects', 'Python', 'Web Dev', 'AI ML'],
     content: `Mini project ideas for CSE students covering web development, Python, AI/ML, app development and utility system projects for 1st–6th semester. Built and delivered in Bangalore by WEBUILDPRO.`,
@@ -157,7 +157,7 @@ export const blogArticles: BlogArticle[] = [
     description:
       '30+ simple, working mini project ideas for ECE students in Bangalore. Arduino, IoT, sensors & communication — with source code & guidance. 1st–6th sem.',
     datePublished: '2026-08-03',
-    dateModified: '2026-12-04',
+    dateModified: '2027-01-01',
     readTime: '12 min read',
     tags: ['ECE Projects', 'Mini Projects', 'Arduino', 'IoT'],
     content: `Mini project ideas for ECE students covering IoT, Arduino, communication, robotics and power projects for 1st–6th semester. Built and delivered in Bangalore by WEBUILDPRO.`,
@@ -168,7 +168,7 @@ export const blogArticles: BlogArticle[] = [
     seoTitle: '40+ Final Year Project Ideas for ECE (2026)',
     description: 'Explore 40+ final year project ideas for ECE students in 2026 — grouped by domain (IoT, Embedded, Robotics, VLSI, Biomedical & more) with descriptions, tech stack and difficulty. WEBUILDPRO builds these in Bangalore.',
     datePublished: '2026-08-01',
-    dateModified: '2026-12-04',
+    dateModified: '2027-01-01',
     readTime: '14 min read',
     tags: ['ECE Projects', 'Final Year Projects', 'Engineering Bangalore'],
     content: `

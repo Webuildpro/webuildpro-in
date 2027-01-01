@@ -18,7 +18,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: 'Mini Projects in Bangalore for Engineering Students',
+  title: 'Mini Projects for Engineering Students in Bangalore',
   description:
     'Mini projects for 1st–6th semester engineering students in Bangalore, from ₹3,500. Working models with code, report & demo support. Online & offline.',
   alternates: {
@@ -40,6 +40,14 @@ export const metadata: Metadata = {
 };
 
 const miniProjectFaqs = [
+  {
+    q: 'What are good mini project ideas for engineering students?',
+    a: 'CSE: expense tracker, library system or resume parser. ECE: smart irrigation, RFID lock or gas leak alarm. EEE: solar tracker or overload protection. Mechanical: conveyor with counting or mini hydraulic lift. Civil: water quality monitor or crack width gauge. Pick one you can demonstrate in under five minutes.',
+  },
+  {
+    q: 'What is the difference between a mini project and a minor project?',
+    a: 'Most colleges use the two names for the same thing: a small project done before the final year. Some universities use minor project for a larger, credit-bearing project in the third year. Check the credits and review pattern in your syllabus.',
+  },
   {
     q: 'How much do mini projects cost?',
     a: 'Our mini projects start from ₹3,500 and go up to ₹8,000 depending on the complexity and components involved. Every price listed is transparent — no hidden charges. You get the working project, source code, circuit diagram and basic documentation.',

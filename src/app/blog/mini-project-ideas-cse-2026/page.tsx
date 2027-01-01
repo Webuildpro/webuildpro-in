@@ -19,9 +19,9 @@ const SLUG = 'mini-project-ideas-cse-2026';
 const PAGE_TITLE = 'Mini Project Ideas for CSE Students (2026–27): 30+ Simple & Minor Topics';
 const PAGE_H1 = '30+ Mini Project Ideas for CSE Students (2026–27): Simple, Minor & With Source Code';
 const PAGE_DESCRIPTION =
-  '30+ mini project & minor project ideas for CSE students — simple web, Python, AI/ML and app projects with source code, tech stack and semester picks (3rd–6th sem). Updated Dec 2026.';
+  '30+ mini project & minor project ideas for CSE students — simple web, Python, AI/ML and app projects with source code, tech stack and semester picks (3rd–6th sem). Updated Jan 2027.';
 const PAGE_DATE = '2026-08-03';
-const PAGE_MODIFIED = '2026-12-04';
+const PAGE_MODIFIED = '2027-01-01';
 const PAGE_UPDATED_LABEL = 'December 2026';
 
 export const metadata: Metadata = {
@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 
 const faqs = [
   { q: "What are some simple mini project ideas for CSE students?", a: "Good simple CSE mini projects include a to-do app with login, a student result portal, a URL shortener, an expense tracker with charts, a weather app using an API, and a quiz app with leaderboard. Each can be built in 2–3 weeks and demos reliably." },
+  { q: "What is an industry oriented mini project for CSE students?", a: "It is a mini project built for a real type of business user, with roles, realistic data, testing and deployment. Examples are an invoice data extractor, warehouse stock with barcode scanning and a service ticket system with an SLA timer." },
   { q: "What is the best mini project for CSE 3rd year students?", a: "For 3rd year (5th–6th semester), pick a project with a database and at least one smart feature — for example a face recognition attendance system, a fake news detector, a movie recommender, or a full-stack job portal. These show more depth than basic CRUD apps." },
   { q: "What are good minor project ideas for CSE?", a: "Minor projects and mini projects mean the same thing in most universities. Strong minor project ideas for CSE are a chatbot for college FAQs, a resume screener using NLP, a library management system, a phishing URL detector, and a hostel management web app." },
   { q: "Do these CSE mini projects come with source code?", a: "Yes. WEBUILDPRO delivers every mini project with full source code, sets it up on your laptop, and explains each module so you can modify and defend it in viva." },
@@ -552,6 +553,7 @@ export default function MiniProjectIdeasCSEPage() {
               <MoreGuides
                 heading="More CSE mini and final year project guides"
                 links={[
+                  { href: '/blog/industry-oriented-mini-project-for-cse-students', label: 'Industry oriented mini project topics for CSE' },
                   { href: '/blog/mini-project-ideas-for-cse-students-3rd-year', label: 'Mini project ideas for CSE students, 3rd year' },
                   { href: '/blog/mini-project-ideas-for-cse-students-2nd-year', label: 'Mini project ideas for CSE students, 2nd year' },
                   { href: '/blog/mini-project-ideas-for-cse-students-5th-sem', label: 'Mini project ideas for CSE students, 5th sem' },
@@ -590,6 +592,7 @@ export default function MiniProjectIdeasCSEPage() {
                   { href: '/blog/mini-projects-for-aeronautical', label: 'Mini project ideas for Aeronautical students' },
                   { href: '/blog/machine-learning-projects-for-final-year', label: 'Machine learning projects for final year' },
                   { href: '/blog/best-ai-based-final-year-project-ideas-2026', label: 'Best AI based final year project ideas' },
+                  { href: '/courses/full-stack-development-course-in-bangalore', label: 'Full stack development course in Bangalore' },
                   { href: '/blog/internship-for-cse-students-bangalore', label: 'Internship for CSE students in Bangalore' },
                   { href: '/faq', label: 'Project and internship FAQ' },
                 ]}

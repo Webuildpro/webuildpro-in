@@ -238,3 +238,33 @@ Keyword Planner, India, Dec 2025-Nov 2026 (checked 2026-12-23):
 | technical seminar report / seminar report format / technical seminar ppt | 100-1K / 100-1K / 10-100 | technical-seminar-report-format |
 | technical seminar for engineering students, technical seminar in bangalore, ai seminar for students, ai workshop for employees, tech talk topics | no data shown | matching page |
 | cyber security seminar | 100-1K | not targeted: outside what we teach |
+
+## Courses in Bangalore (added 2027-01-01)
+
+All paid: from ₹10,000 offline, from ₹2,000 online. No volumes recorded yet (Keyword Planner not checked). One owner per subject; don't write blog posts on "<subject> course in Bangalore".
+
+| Cluster | Owner |
+| --- | --- |
+| courses in bangalore (embedded / iot / coding hub) | /courses |
+| embedded systems course / training / classes in bangalore | /courses/embedded-systems-course-in-bangalore |
+| iot course / iot training in bangalore / iot courses for beginners | /courses/iot-course-in-bangalore |
+| pcb design course / pcb training in bangalore | /courses/pcb-design-course-in-bangalore |
+| robotics course / robotics training in bangalore / arduino classes near me | /courses/robotics-arduino-course-in-bangalore |
+| full stack / mern / coding course in bangalore | /courses/full-stack-development-course-in-bangalore |
+| python / machine learning course in bangalore | /courses/python-machine-learning-course-in-bangalore |
+
+PLC course: not targeted (not a course we run).
+
+## Query-gap pages (added 2027-01-01, from Search Console)
+
+| Cluster | Owner |
+| --- | --- |
+| stm32 projects for final year / esp32 project ideas 2027 | /blog/stm32-projects-for-final-year |
+| industrial / industry oriented mini project for cse | /blog/industry-oriented-mini-project-for-cse-students |
+| ece projects for first year / bee projects btech 1st year | /blog/ece-projects-for-first-year-students |
+| project ideas for b.tech robotics & ai students | /blog/robotics-and-ai-project-ideas-for-btech-students |
+| funding for engineering projects / funded projects | /blog/funding-for-engineering-student-projects |
+| easy final year projects for mechanical engineering | section on /blog/final-year-project-ideas-for-mechanical |
+| electrical design ideas 2026 | section on /blog/final-year-project-ideas-for-eee |
+| internship in bangalore for engineering students / offline internship | /internship-bangalore |
+| iot development company in bangalore | /blog/iot-product-development-company-bangalore |

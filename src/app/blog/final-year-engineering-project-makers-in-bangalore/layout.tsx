@@ -4,11 +4,11 @@ import BlogPostingJsonLd from '@/components/BlogPostingJsonLd';
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'final-year-engineering-project-makers-in-bangalore';
-const PAGE_TITLE = 'Best Final Year Project Makers in Bangalore';
+const PAGE_TITLE = 'Engineering Project Makers in Bangalore Near You';
 const PAGE_DESCRIPTION =
-  "Bangalore's trusted final year & engineering project makers — CSE, ECE, EEE, Mechanical, Civil. 300+ built, tested & delivered. Real makers, not resellers. WhatsApp us.";
+  "Looking for project makers near you in Bangalore? Final year & mini projects for CSE, ECE, EEE, Mechanical & Civil, built and tested in Peenya. 300+ delivered. Fixed quote in 24 hours.";
 const PAGE_DATE = '2026-08-07';
-const PAGE_MODIFIED = '2026-12-04';
+const PAGE_MODIFIED = '2027-01-01';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),

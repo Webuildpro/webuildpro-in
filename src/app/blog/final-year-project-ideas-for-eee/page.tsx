@@ -8,10 +8,14 @@ import LazyPageExtras from '@/components/LazyPageExtras';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
 import BlogPostingJsonLd from '@/components/BlogPostingJsonLd';
 import FaqSection from '@/components/FaqSection';
+import IdeaTable from '@/components/IdeaTable';
+import MoreGuides from '@/components/MoreGuides';
 import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
 
 const FAQS = [
+  { q: "What are good electrical design ideas for 2026 and 2027?", a: "Good electrical design ideas include a rooftop solar system for a hostel, an EV charging bay for a campus, a power factor correction panel, energy-efficient classroom lighting and a home energy monitor board. Each can be completed as calculations, a simulation and a small prototype." },
+  { q: "Which are the best major projects for electrical engineering?", a: "EV battery management, grid-tied solar inverters, smart energy metering with theft detection and sensorless motor drives are strong major projects because they combine power electronics, control and measurable results." },
   { q: "What are the best final year projects for EEE students?", a: "Strong EEE final year projects include solar MPPT charge controllers, EV battery management systems, wireless EV charging demos, smart grid load monitoring, and PLC-based industrial automation." },
   { q: "What are good electrical engineering final year project topics in 2026?", a: "Renewable energy integration, EV charging and battery management, power electronics converters, smart energy metering with IoT, and protection systems for transformers and motors are the most relevant electrical topics in 2026." },
   { q: "Do EEE projects include simulation and hardware?", a: "Most do. We typically pair a MATLAB/Simulink simulation with a working hardware prototype, so you can show both theory and a live demo." },
@@ -21,10 +25,10 @@ const FAQS = [
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'final-year-project-ideas-for-eee';
-const PAGE_TITLE = 'Final Year Projects for EEE (2026–27): 16 Electrical Project & Design Ideas';
-const PAGE_DESCRIPTION = '16 electrical engineering project & design ideas for EEE final year (2026–27): power electronics, EV charging, solar, smart grid — with hardware, MATLAB simulation & IEEE paper support.';
+const PAGE_TITLE = 'Final Year Projects for EEE (2026–27): 26 Electrical Design Ideas';
+const PAGE_DESCRIPTION = '26 electrical engineering project & design ideas for EEE final year (2026–27): power electronics, EV charging, solar, smart grid — with hardware, MATLAB simulation & IEEE paper support.';
 const PAGE_DATE = '2026-10-01';
-const PAGE_MODIFIED = '2026-12-04';
+const PAGE_MODIFIED = '2027-01-01';
 const WA_BASE = 'https://wa.me/919538208573?text=';
 
 function FinalYearProjectCard({ title, description, techStack, difficulty }: { title: string; description: string; techStack: string; difficulty: 'Intermediate' | 'Advanced' }) {
@@ -65,6 +69,7 @@ export const metadata: Metadata = {
 };
 
 const tocItems = [
+  { id: 'electrical-design-ideas', label: 'Electrical Design Ideas 2026–27' },
   { id: 'renewable', label: 'Renewable Energy Systems' },
   { id: 'power-electronics', label: 'Power Electronics & Drives' },
   { id: 'smart-grid', label: 'Smart Grid & Metering' },
@@ -109,8 +114,8 @@ export default function EEEFinalYearProjectsPage() {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-10">
           <article className="lg:col-span-3">
             <header className="mb-8">
-              <h1 className="text-3xl font-bold text-foreground mb-3">Final Year Projects for EEE Students: 16 Electrical Project Ideas (2026)</h1>
-              <p className="text-muted-foreground text-base leading-relaxed">Electrical and Electronics Engineering final year projects must combine power system theory, power electronics hardware, and digital control — ideally with renewable energy integration or EV charging as the application. This guide presents 30+ project ideas across renewable energy, smart grid, EV technology, industrial automation, and advanced machine drives — each designed for IEEE publication and impressing BESCOM, Siemens, ABB, and BHEL interviewers.</p>
+              <h1 className="text-3xl font-bold text-foreground mb-3">Final Year Projects for EEE Students: 26 Electrical Project and Design Ideas (2026–27)</h1>
+              <p className="text-muted-foreground text-base leading-relaxed">Electrical and Electronics Engineering final year projects must combine power system theory, power electronics hardware, and digital control — ideally with renewable energy integration or EV charging as the application. This guide presents 26 project ideas across renewable energy, smart grid, EV technology, industrial automation, and advanced machine drives — each designed for IEEE publication and impressing BESCOM, Siemens, ABB, and BHEL interviewers.</p>
             </header>
 
             <nav className="lg:hidden bg-card border border-border rounded-lg p-4 mb-8">
@@ -121,6 +126,30 @@ export default function EEEFinalYearProjectsPage() {
                 ))}
               </ul>
             </nav>
+
+            <CircuitDivider />
+
+            <IdeaTable
+              id="electrical-design-ideas"
+              heading="Electrical design ideas for 2026 and 2027"
+              intro="Need a design-focused topic instead of a large hardware rig? These ten can be completed as a calculation, a simulation and a small prototype."
+              headers={['Design idea', 'What you design', 'Tool']}
+              rows={[
+                ['Rooftop solar system for a hostel', 'Panel, inverter and cable sizing', 'PVsyst or a spreadsheet'],
+                ['Energy-efficient classroom lighting', 'Lux levels and circuit layout', 'DIALux'],
+                ['EV charging bay for a small campus', 'Load, protection and cable design', 'AutoCAD Electrical'],
+                ['Power factor correction panel', 'Capacitor bank and switching steps', 'MATLAB/Simulink'],
+                ['Distribution transformer monitor', 'Sensing and alert circuit', 'KiCad, ESP32'],
+                ['Street lighting with fault location', 'Feeder layout and sensing', 'Proteus, LoRa'],
+                ['Solar water pump for one acre', 'Pump, panel and controller sizing', 'MATLAB'],
+                ['Earthing design for a small substation', 'Grid spacing and step voltage', 'MATLAB or ETAP'],
+                ['Home energy monitor board', 'Current sensing PCB', 'KiCad'],
+                ['DC microgrid for a rural shop', 'Bus voltage, battery and protection', 'Simulink'],
+              ]}
+              more={{ href: '/blog/matlab-projects-for-eee', label: 'MATLAB and Simulink projects for EEE' }}
+            />
+
+            <CircuitDivider />
 
             <section id="renewable" className="mb-10">
               <h2 className="text-xl font-bold text-foreground mb-4">Renewable Energy Systems Projects</h2>
@@ -199,6 +228,17 @@ export default function EEEFinalYearProjectsPage() {
               </ul>
             </div>
             <FaqSection faqs={FAQS} />
+            <MoreGuides
+              heading="More electrical project guides"
+              links={[
+                { href: '/blog/final-year-projects-for-eee-2027', label: 'EEE final year projects 2027' },
+                { href: '/blog/control-system-projects-using-matlab', label: 'Control system projects using MATLAB' },
+                { href: '/blog/solar-ev-charging-station-project', label: 'Solar EV charging station project' },
+                { href: '/blog/stm32-projects-for-final-year', label: 'STM32 and ESP32 projects for final year' },
+                { href: '/project-list/eee', label: 'EEE project list' },
+                { href: '/courses/pcb-design-course-in-bangalore', label: 'PCB design course in Bangalore' },
+              ]}
+            />
           </article>
 
           <aside className="hidden lg:block lg:col-span-1">

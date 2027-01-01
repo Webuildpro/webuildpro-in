@@ -8,6 +8,8 @@ import LazyPageExtras from '@/components/LazyPageExtras';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
 import BlogPostingJsonLd from '@/components/BlogPostingJsonLd';
 import FaqSection from '@/components/FaqSection';
+import IdeaTable from '@/components/IdeaTable';
+import MoreGuides from '@/components/MoreGuides';
 import Icon from '@/components/ui/AppIcon';
 import CircuitDivider from '@/components/CircuitDivider';
 
@@ -21,10 +23,10 @@ const FAQS = [
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://webuildpro.in';
 const SLUG = 'final-year-project-ideas-for-cse';
-const PAGE_TITLE = 'Final Year Projects for CSE (2026–27): 21 Major Project Ideas with Source Code';
-const PAGE_DESCRIPTION = '21 final year & major project ideas for CSE / computer science students — AI/ML, agentic AI, full-stack, cybersecurity, cloud & blockchain, with source code, report and IEEE paper support.';
+const PAGE_TITLE = 'Final Year Projects for CSE (2026–27): 41 Major Project Ideas';
+const PAGE_DESCRIPTION = '41 final year & major project ideas for CSE / computer science students — AI/ML, agentic AI, full-stack, cybersecurity, cloud & blockchain, with source code, report and IEEE paper support.';
 const PAGE_DATE = '2026-10-01';
-const PAGE_MODIFIED = '2026-12-04';
+const PAGE_MODIFIED = '2027-01-01';
 const WA_BASE = 'https://wa.me/919538208573?text=';
 
 function FinalYearProjectCard({ title, description, techStack, difficulty }: { title: string; description: string; techStack: string; difficulty: 'Intermediate' | 'Advanced' }) {
@@ -65,6 +67,7 @@ export const metadata: Metadata = {
 };
 
 const tocItems = [
+  { id: 'major-topics', label: 'Major Project Topics at a Glance' },
   { id: 'web-cloud', label: 'Full-Stack & Cloud Apps' },
   { id: 'ai-ml', label: 'AI & ML Systems' },
   { id: 'cybersecurity', label: 'Cybersecurity Projects' },
@@ -109,8 +112,8 @@ export default function CSEFinalYearProjectsPage() {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-10">
           <article className="lg:col-span-3">
             <header className="mb-8">
-              <h1 className="text-3xl font-bold text-foreground mb-3">Final Year Projects for CSE Students: 21 Project Ideas (2026)</h1>
-              <p className="text-muted-foreground text-base leading-relaxed">Your final year project is the capstone of your B.Tech journey — it must demonstrate real-world problem-solving, technical depth, and innovation. This guide covers 21 industry-relevant final year project ideas for Computer Science Engineering students, ranging from full-stack platforms to AI-powered systems, each crafted to meet VTU/university standards and support IEEE paper publication.</p>
+              <h1 className="text-3xl font-bold text-foreground mb-3">Final Year Projects for CSE Students: 41 Major Project Ideas (2026–27)</h1>
+              <p className="text-muted-foreground text-base leading-relaxed">Your final year project is the capstone of your B.Tech journey — it must demonstrate real-world problem-solving, technical depth, and innovation. This guide covers 41 industry-relevant final year project ideas for Computer Science Engineering students, ranging from full-stack platforms to AI-powered systems, each crafted to meet VTU/university standards and support IEEE paper publication.</p>
             </header>
 
             {/* Mobile TOC */}
@@ -122,6 +125,40 @@ export default function CSEFinalYearProjectsPage() {
                 ))}
               </ul>
             </nav>
+
+            <CircuitDivider />
+
+            <IdeaTable
+              id="major-topics"
+              heading="Major project topics for CSE final year at a glance"
+              intro="Twenty more topics for quick shortlisting. Pick one where you already know the main language and can name the user. The detailed write-ups follow below."
+              headers={['Major project topic', 'Domain', 'Main stack', 'Level']}
+              rows={[
+                ['College chatbot that cites its sources', 'Generative AI', 'Python, RAG, vector database', 'Medium'],
+                ['Multi-agent research assistant', 'Agentic AI', 'Python, LLM API, tool calling', 'Hard'],
+                ['Exam paper evaluator with rubric', 'Generative AI', 'Python, FastAPI, React', 'Medium'],
+                ['Sign language to text converter', 'Computer vision', 'MediaPipe, TensorFlow', 'Medium'],
+                ['Pothole mapping from phone video', 'Computer vision', 'YOLO, Flutter, maps', 'Medium'],
+                ['Kannada speech to notes app', 'NLP', 'Speech model, Flask', 'Medium'],
+                ['Deepfake image detector', 'AI security', 'PyTorch, Flask', 'Hard'],
+                ['Credit card fraud detection with explanations', 'Machine learning', 'scikit-learn, SHAP', 'Medium'],
+                ['Crop price forecast dashboard', 'Data science', 'Python, time series, Streamlit', 'Easy'],
+                ['Student dropout risk predictor', 'Data science', 'Python, Flask', 'Easy'],
+                ['Placement portal with skill matching', 'Web development', 'MERN', 'Medium'],
+                ['Online judge for coding tests', 'Web development', 'React, Docker, queues', 'Hard'],
+                ['Hyperlocal service booking platform', 'Web development', 'Next.js, PostgreSQL', 'Medium'],
+                ['Campus carpool app', 'Mobile app', 'Flutter, Firebase, maps', 'Medium'],
+                ['Offline-first field survey app', 'Mobile app', 'Kotlin, SQLite sync', 'Medium'],
+                ['Phishing site detector extension', 'Cybersecurity', 'JavaScript, Python ML', 'Medium'],
+                ['Password-less login with passkeys', 'Cybersecurity', 'Node.js, WebAuthn', 'Medium'],
+                ['Land record verification on blockchain', 'Blockchain', 'Solidity, React', 'Hard'],
+                ['Serverless image processing pipeline', 'Cloud', 'AWS Lambda, S3', 'Medium'],
+                ['Smart parking with live availability', 'IoT and cloud', 'ESP32, MQTT, React', 'Medium'],
+              ]}
+              more={{ href: '/blog/final-year-projects-for-cse-2027', label: 'See the separate list written for the 2027 batch' }}
+            />
+
+            <CircuitDivider />
 
             <section id="web-cloud" className="mb-10">
               <h2 className="text-xl font-bold text-foreground mb-4">Full-Stack & Cloud Application Projects</h2>
@@ -212,6 +249,19 @@ export default function CSEFinalYearProjectsPage() {
               </ul>
             </div>
             <FaqSection faqs={FAQS} />
+            <MoreGuides
+              heading="More CSE project guides"
+              links={[
+                { href: '/blog/industry-oriented-mini-project-for-cse-students', label: 'Industry oriented mini project topics for CSE' },
+                { href: '/blog/final-year-projects-for-computer-science-with-source-code', label: 'Computer science projects with source code' },
+                { href: '/projects/cse/cybersecurity-projects-in-bangalore', label: 'Cybersecurity projects in Bangalore' },
+                { href: '/blog/machine-learning-projects-for-final-year', label: 'Machine learning projects for final year' },
+                { href: '/blog/mini-projects-for-aiml', label: 'Mini projects for AIML students' },
+                { href: '/blog/ai-ml-projects-for-ms-in-computer-science-abroad', label: 'AI and ML projects for MS in computer science' },
+                { href: '/courses/full-stack-development-course-in-bangalore', label: 'Full stack development course in Bangalore' },
+                { href: '/courses/python-machine-learning-course-in-bangalore', label: 'Python and machine learning course in Bangalore' },
+              ]}
+            />
           </article>
 
           {/* Sidebar */}
